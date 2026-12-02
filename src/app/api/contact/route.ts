@@ -17,7 +17,22 @@ const MAIL_TO = process.env.MAIL_TO || process.env.SMTP_USER;
 
 export async function POST(request: NextRequest) {
   try {
-    const formData = await request.json();
+    const raw = await request.json();
+    // Экранирование ввода посетителя перед вставкой в HTML письма (своя разметка в письмо не попадает).
+    const esc = (v: unknown) =>
+      typeof v === 'string'
+        ? v.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
+        : v;
+    const formData: Record<string, any> = {};
+    for (const [k, v] of Object.entries(raw ?? {})) formData[k] = esc(v);
+    // Лид запуска α-Cloud 10.12.2026 (владелец 02.12): компания, страна, почта — на info@alfa-can.com.
+    const isLaunchLead = formData.launchLead === 'cloud-2026-12-10';
+    if (isLaunchLead) {
+      if (!formData.company || !formData.country || !formData.email) {
+        return NextResponse.json({ error: 'Missing required fields' }, { status: 400 });
+      }
+      formData.companyName = formData.company;
+    }
 
     // Валидация для обычной формы контакта
     const isContactForm = 'name' in formData && 'message' in formData;
@@ -46,7 +61,9 @@ export async function POST(request: NextRequest) {
     }
 
     // Отправка email
-    const subject = isLeadForm
+    const subject = isLaunchLead
+      ? `Лид α-Cloud (запуск 10.12.2026): ${formData.company}, ${formData.country}`
+      : isLeadForm
       ? `Новый лид из чат-бота: ${formData.firstName} ${formData.lastName}`
       : `Новая заявка: ${formData.name}`;
 
@@ -66,7 +83,7 @@ export async function POST(request: NextRequest) {
         </head>
         <body>
           <div class="header">
-            <h1>🤖 Новый лид из чат-бота GuardianAI</h1>
+            <h1>${isLaunchLead ? '🚀 Лид α-Cloud (Guardian Cloud) — запуск 10.12.2026' : '🤖 Новый лид из чат-бота GuardianAI'}</h1>
           </div>
           <div class="content">
             <div class="field">
@@ -88,7 +105,11 @@ export async function POST(request: NextRequest) {
             <div class="field">
               <div class="label">🏢 Компания:</div>
               <div class="value">${formData.companyName || 'Не указано'}</div>
-            </div>
+            </div>${isLaunchLead ? `
+            <div class="field">
+              <div class="label">🌍 Страна:</div>
+              <div class="value">${formData.country}</div>
+            </div>` : ''}
             <div class="field">
               <div class="label">💼 Должность:</div>
               <div class="value">${formData.position || 'Не указано'}</div>
@@ -154,7 +175,7 @@ export async function POST(request: NextRequest) {
 
     await transporter.sendMail({
       from: MAIL_FROM,
-      to: MAIL_TO,
+      to: isLaunchLead ? 'info@alfa-can.com' : MAIL_TO,
       subject,
       html: htmlContent,
     });

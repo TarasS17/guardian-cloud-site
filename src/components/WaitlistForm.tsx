@@ -13,10 +13,12 @@ type Status = 'idle' | 'sending' | 'ok' | 'error';
  *  'updates' — подписка на новости о разработках (главная, сбор лидов).
  *  'registration' — регистрация в Cloud временно закрыта (баннер в CloudCta):
  *                   сообщим, когда откроется. */
-export type WaitlistVariant = 'launch' | 'updates' | 'registration';
+/** 'cloudLaunch' — Cloud закрыт до запуска 10.12.2026 (владелец 02.12): компания, страна, почта → лид на info@alfa-can.com. */
+export type WaitlistVariant = 'launch' | 'updates' | 'registration' | 'cloudLaunch';
 
 interface Copy {
   emailPh: string; namePh: string; btn: string; sending: string; ok: string; err: string; note: string;
+  companyPh?: string; countryPh?: string;
 }
 
 const COPY: Record<WaitlistVariant, Record<string, Copy>> = {
@@ -78,6 +80,23 @@ const COPY: Record<WaitlistVariant, Record<string, Copy>> = {
     ar: { emailPh: 'بريدك الإلكتروني', namePh: 'الاسم (اختياري)', btn: 'أبلغني', sending: 'جارٍ الإرسال…', ok: 'تم. سنكتب لك بمجرد إعادة فتح التسجيل.', err: 'تعذر الإرسال. حاول مرة أخرى.', note: '' },
     el: { emailPh: 'Το e-mail σας', namePh: 'Όνομα (προαιρετικό)', btn: 'Ειδοποιήστε με', sending: 'Αποστολή…', ok: 'Έγινε. Θα σας γράψουμε μόλις ανοίξουν ξανά οι εγγραφές.', err: 'Αποτυχία αποστολής. Δοκιμάστε ξανά.', note: '' },
   },
+  cloudLaunch: {
+    ru: { companyPh: 'Компания', countryPh: 'Страна', emailPh: 'Почта', namePh: '', btn: 'OK', sending: '…', ok: 'Готово. Мы сообщим вам лично перед запуском.', err: 'Не отправилось. Попробуйте ещё раз.', note: '' },
+    en: { companyPh: 'Company', countryPh: 'Country', emailPh: 'E-mail', namePh: '', btn: 'OK', sending: '…', ok: 'Done. We will contact you personally before the launch.', err: 'Couldn\'t send. Please try again.', note: '' },
+    zh: { companyPh: '公司', countryPh: '國家', emailPh: '電子郵件', namePh: '', btn: 'OK', sending: '…', ok: '完成。上線前我們會親自與您聯繫。', err: '發送失敗，請重試。', note: '' },
+    fr: { companyPh: 'Entreprise', countryPh: 'Pays', emailPh: 'E-mail', namePh: '', btn: 'OK', sending: '…', ok: 'C\u2019est noté. Nous vous contacterons personnellement avant le lancement.', err: 'Échec de l\'envoi. Réessayez.', note: '' },
+    de: { companyPh: 'Unternehmen', countryPh: 'Land', emailPh: 'E-Mail', namePh: '', btn: 'OK', sending: '…', ok: 'Erledigt. Wir melden uns vor dem Start persönlich bei Ihnen.', err: 'Senden fehlgeschlagen. Bitte erneut versuchen.', note: '' },
+    es: { companyPh: 'Empresa', countryPh: 'País', emailPh: 'Correo', namePh: '', btn: 'OK', sending: '…', ok: 'Hecho. Te contactaremos personalmente antes del lanzamiento.', err: 'No se pudo enviar. Inténtalo de nuevo.', note: '' },
+    it: { companyPh: 'Azienda', countryPh: 'Paese', emailPh: 'E-mail', namePh: '', btn: 'OK', sending: '…', ok: 'Fatto. Ti contatteremo personalmente prima del lancio.', err: 'Invio non riuscito. Riprova.', note: '' },
+    ja: { companyPh: '会社名', countryPh: '国', emailPh: 'メールアドレス', namePh: '', btn: 'OK', sending: '…', ok: '完了です。ローンチ前に個別にご連絡します。', err: '送信できませんでした。もう一度お試しください。', note: '' },
+    uk: { companyPh: 'Компанія', countryPh: 'Країна', emailPh: 'Пошта', namePh: '', btn: 'OK', sending: '…', ok: 'Готово. Ми повідомимо вас особисто перед запуском.', err: 'Не вдалося надіслати. Спробуйте ще раз.', note: '' },
+    sr: { companyPh: 'Компанија', countryPh: 'Земља', emailPh: 'Е-пошта', namePh: '', btn: 'OK', sending: '…', ok: 'Готово. Јавићемо вам се лично пре покретања.', err: 'Слање није успело. Покушајте поново.', note: '' },
+    pt: { companyPh: 'Empresa', countryPh: 'País', emailPh: 'E-mail', namePh: '', btn: 'OK', sending: '…', ok: 'Feito. Contactamo-lo pessoalmente antes do lançamento.', err: 'Não foi possível enviar. Tente novamente.', note: '' },
+    hi: { companyPh: 'कंपनी', countryPh: 'देश', emailPh: 'ईमेल', namePh: '', btn: 'OK', sending: '…', ok: 'हो गया। लॉन्च से पहले हम आपसे व्यक्तिगत रूप से संपर्क करेंगे।', err: 'भेज नहीं सका। कृपया पुनः प्रयास करें।', note: '' },
+    tr: { companyPh: 'Şirket', countryPh: 'Ülke', emailPh: 'E-posta', namePh: '', btn: 'OK', sending: '…', ok: 'Tamam. Lansmandan önce sizinle bizzat iletişime geçeceğiz.', err: 'Gönderilemedi. Lütfen tekrar deneyin.', note: '' },
+    ar: { companyPh: 'الشركة', countryPh: 'الدولة', emailPh: 'البريد الإلكتروني', namePh: '', btn: 'OK', sending: '…', ok: 'تم. سنتواصل معك شخصيًا قبل الإطلاق.', err: 'تعذر الإرسال. حاول مرة أخرى.', note: '' },
+    el: { companyPh: 'Εταιρεία', countryPh: 'Χώρα', emailPh: 'E-mail', namePh: '', btn: 'OK', sending: '…', ok: 'Έγινε. Θα επικοινωνήσουμε μαζί σας προσωπικά πριν από την κυκλοφορία.', err: 'Αποτυχία αποστολής. Δοκιμάστε ξανά.', note: '' },
+  },
   updates: {
     ru: {
       emailPh: 'Ваш email', namePh: 'Имя (необязательно)', btn: 'Подписаться', sending: 'Отправляю…',
@@ -118,25 +137,41 @@ export default function WaitlistForm({
   const c = set[locale] ?? set.en;
   const [email, setEmail] = useState('');
   const [name, setName] = useState('');
+  const [company, setCompany] = useState('');
+  const [country, setCountry] = useState('');
+  const launch = variant === 'cloudLaunch';
   const [status, setStatus] = useState<Status>('idle');
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!email.trim() || status === 'sending') return;
+    if (launch && (!company.trim() || !country.trim())) return;
     setStatus('sending');
     try {
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          firstName: name.trim() || email.split('@')[0],
-          lastName: '',
-          email: email.trim(),
-          businessSphere:
-            variant === 'updates'
-              ? 'Newsletter — product updates (home page)'
-              : 'Waitlist — pre-registration (Product Hunt)',
-        }),
+        body: JSON.stringify(
+          launch
+            ? {
+                firstName: company.trim(),
+                lastName: '',
+                email: email.trim(),
+                company: company.trim(),
+                country: country.trim(),
+                launchLead: 'cloud-2026-12-10',
+                businessSphere: 'α-Cloud (Guardian Cloud) — launch 10.12.2026, personal invitation to test',
+              }
+            : {
+                firstName: name.trim() || email.split('@')[0],
+                lastName: '',
+                email: email.trim(),
+                businessSphere:
+                  variant === 'updates'
+                    ? 'Newsletter — product updates (home page)'
+                    : 'Waitlist — pre-registration (Product Hunt)',
+              },
+        ),
       });
       setStatus(res.ok ? 'ok' : 'error');
     } catch {
@@ -149,6 +184,20 @@ export default function WaitlistForm({
       <div className={`text-center ${className}`}>
         <p className="text-lg font-medium text-cyan-300">✓ {c.ok}</p>
       </div>
+    );
+  }
+
+  if (launch) {
+    return (
+      <form onSubmit={submit} className={`mx-auto flex w-full max-w-md flex-col gap-3 ${className}`}>
+        <input type="text" required maxLength={200} value={company} onChange={(e) => setCompany(e.target.value)} placeholder={c.companyPh} className="w-full rounded-lg border border-white/15 bg-white/5 px-4 py-3 text-white placeholder-white/40 outline-none transition focus:border-cyan-500" />
+        <input type="text" required maxLength={100} value={country} onChange={(e) => setCountry(e.target.value)} placeholder={c.countryPh} className="w-full rounded-lg border border-white/15 bg-white/5 px-4 py-3 text-white placeholder-white/40 outline-none transition focus:border-cyan-500" />
+        <input type="email" required maxLength={200} value={email} onChange={(e) => setEmail(e.target.value)} placeholder={c.emailPh} className="w-full rounded-lg border border-white/15 bg-white/5 px-4 py-3 text-white placeholder-white/40 outline-none transition focus:border-cyan-500" />
+        <button type="submit" disabled={status === 'sending'} className="rounded-lg bg-cyan-500 px-6 py-3 font-bold text-gray-900 transition-colors hover:bg-cyan-400 disabled:opacity-60">
+          {status === 'sending' ? c.sending : c.btn}
+        </button>
+        {status === 'error' && <p className="text-sm text-red-400">{c.err}</p>}
+      </form>
     );
   }
 
