@@ -54,7 +54,7 @@ const DATA: Record<string, Data> = {
         { name: 'Full package', price: '$1,715', unit: 'once' },
       ] },
     ],
-    grandfather: 'Every server includes ITDR · SIEM · RAG. Enterprise (unlimited, on-prem, air-gapped) is calculated individually. Existing fixed-tier customers keep their price through 30.10.2026.',
+    grandfather: 'Every server includes ITDR · SIEM · RAG. Enterprise (unlimited, on-prem, inside your perimeter) is calculated individually. Existing fixed-tier customers keep their price through 30.10.2026.',
   },
   ru: {
     h: 'Оплата по факту (PAYG)',
@@ -95,7 +95,7 @@ const DATA: Record<string, Data> = {
         { name: 'Полный пакет', price: '$1,715', unit: 'разово' },
       ] },
     ],
-    grandfather: 'На каждом сервере включены ITDR · SIEM · RAG. Enterprise (безлимит, on-prem, air-gapped) считается индивидуально. Клиенты на фикс-тирах сохраняют свою цену до 30.10.2026.',
+    grandfather: 'На каждом сервере включены ITDR · SIEM · RAG. Enterprise (безлимит, on-prem, в вашем периметре) считается индивидуально. Клиенты на фикс-тирах сохраняют свою цену до 30.10.2026.',
   },
   es: {
     h: 'Pago por uso (PAYG)',
@@ -136,7 +136,7 @@ const DATA: Record<string, Data> = {
         { name: 'Paquete completo', price: '$1,715', unit: 'única vez' },
       ] },
     ],
-    grandfather: 'Cada servidor incluye ITDR · SIEM · RAG. Enterprise (ilimitado, on-prem, air-gapped) se calcula individualmente. Los clientes con tarifas fijas mantienen su precio hasta el 30.10.2026.',
+    grandfather: 'Cada servidor incluye ITDR · SIEM · RAG. Enterprise (ilimitado, on-prem, dentro de su perímetro) se calcula individualmente. Los clientes con tarifas fijas mantienen su precio hasta el 30.10.2026.',
   },
   uk: {
     h: 'Оплата за фактом (PAYG)',
@@ -177,7 +177,7 @@ const DATA: Record<string, Data> = {
         { name: 'Повний пакет', price: '$1,715', unit: 'разово' },
       ] },
     ],
-    grandfather: 'На кожному сервері включені ITDR · SIEM · RAG. Enterprise (безліміт, on-prem, air-gapped) рахується індивідуально. Клієнти на фікс-тарифах зберігають свою ціну до 30.10.2026.',
+    grandfather: 'На кожному сервері включені ITDR · SIEM · RAG. Enterprise (безліміт, on-prem, у вашому периметрі) рахується індивідуально. Клієнти на фікс-тарифах зберігають свою ціну до 30.10.2026.',
   },
   sr: {
     h: 'Plaćanje po korišćenju (PAYG)',
@@ -218,7 +218,7 @@ const DATA: Record<string, Data> = {
         { name: 'Potpuni paket', price: '$1,715', unit: 'jednokratno' },
       ] },
     ],
-    grandfather: 'Svaki server uključuje ITDR · SIEM · RAG. Enterprise (neograničeno, on-prem, air-gapped) obračunava se individualno. Klijenti na fiksnim tarifama zadržavaju svoju cenu do 30.10.2026.',
+    grandfather: 'Svaki server uključuje ITDR · SIEM · RAG. Enterprise (neograničeno, on-prem, unutar vašeg perimetra) obračunava se individualno. Klijenti na fiksnim tarifama zadržavaju svoju cenu do 30.10.2026.',
   },
   de: {
     h: 'Pay-as-you-go',
@@ -259,7 +259,7 @@ const DATA: Record<string, Data> = {
         { name: 'Komplettpaket', price: '$1,715', unit: 'einmalig' },
       ] },
     ],
-    grandfather: 'Jeder Server enthält ITDR · SIEM · RAG. Enterprise (unbegrenzt, On-Prem, air-gapped) wird individuell berechnet. Bestandskunden mit Festtarifen behalten ihren Preis bis zum 30.10.2026.',
+    grandfather: 'Jeder Server enthält ITDR · SIEM · RAG. Enterprise (unbegrenzt, On-Prem, innerhalb Ihres Perimeters) wird individuell berechnet. Bestandskunden mit Festtarifen behalten ihren Preis bis zum 30.10.2026.',
   },
   fr: {
     h: 'Paiement à l’usage (PAYG)',
@@ -300,7 +300,7 @@ const DATA: Record<string, Data> = {
         { name: 'Pack complet', price: '$1,715', unit: 'une fois' },
       ] },
     ],
-    grandfather: 'Chaque serveur inclut ITDR · SIEM · RAG. Enterprise (illimité, on-prem, air-gapped) est calculé individuellement. Les clients aux forfaits fixes conservent leur prix jusqu’au 30.10.2026.',
+    grandfather: 'Chaque serveur inclut ITDR · SIEM · RAG. Enterprise (illimité, on-prem, dans votre périmètre) est calculé individuellement. Les clients aux forfaits fixes conservent leur prix jusqu’au 30.10.2026.',
   },
   it: {
     h: 'Paga in base al consumo (PAYG)',
@@ -341,7 +341,7 @@ const DATA: Record<string, Data> = {
         { name: 'Pacchetto completo', price: '$1,715', unit: 'una tantum' },
       ] },
     ],
-    grandfather: 'Ogni server include ITDR · SIEM · RAG. Enterprise (illimitato, on-prem, air-gapped) è calcolato individualmente. I clienti con tariffe fisse mantengono il loro prezzo fino al 30.10.2026.',
+    grandfather: 'Ogni server include ITDR · SIEM · RAG. Enterprise (illimitato, on-prem, all’interno del vostro perimetro) è calcolato individualmente. I clienti con tariffe fisse mantengono il loro prezzo fino al 30.10.2026.',
   },
   pt: {
     h: 'Pague conforme o uso (PAYG)',
@@ -382,7 +382,7 @@ const DATA: Record<string, Data> = {
         { name: 'Pacote completo', price: '$1,715', unit: 'única vez' },
       ] },
     ],
-    grandfather: 'Cada servidor inclui ITDR · SIEM · RAG. Enterprise (ilimitado, on-prem, air-gapped) é calculado individualmente. Clientes com tarifas fixas mantêm seu preço até 30.10.2026.',
+    grandfather: 'Cada servidor inclui ITDR · SIEM · RAG. Enterprise (ilimitado, on-prem, dentro do seu perímetro) é calculado individualmente. Clientes com tarifas fixas mantêm seu preço até 30.10.2026.',
   },
   tr: {
     h: 'Kullandıkça öde (PAYG)',
@@ -423,7 +423,7 @@ const DATA: Record<string, Data> = {
         { name: 'Tam paket', price: '$1,715', unit: 'tek seferlik' },
       ] },
     ],
-    grandfather: 'Her sunucu ITDR · SIEM · RAG içerir. Enterprise (sınırsız, şirket içi, air-gapped) ayrı hesaplanır. Sabit tarifedeki mevcut müşteriler fiyatlarını 30.10.2026’ya kadar korur.',
+    grandfather: 'Her sunucu ITDR · SIEM · RAG içerir. Enterprise (sınırsız, şirket içi, çevrenizin içinde) ayrı hesaplanır. Sabit tarifedeki mevcut müşteriler fiyatlarını 30.10.2026’ya kadar korur.',
   },
   zh: {
     h: '按用量付费',
@@ -464,7 +464,7 @@ const DATA: Record<string, Data> = {
         { name: '完整套餐', price: '$1,715', unit: '一次性' },
       ] },
     ],
-    grandfather: '每台服务器均含 ITDR · SIEM · RAG。Enterprise（无上限、本地部署、隔离）单独计价。固定套餐的现有客户在 2026.10.30 前保留其价格。',
+    grandfather: '每台服务器均含 ITDR · SIEM · RAG。Enterprise（无上限、本地部署、位于您的边界内）单独计价。固定套餐的现有客户在 2026.10.30 前保留其价格。',
   },
   ja: {
     h: '従量課金（PAYG）',
@@ -505,7 +505,7 @@ const DATA: Record<string, Data> = {
         { name: 'フルパッケージ', price: '$1,715', unit: '1回' },
       ] },
     ],
-    grandfather: '各サーバーにITDR · SIEM · RAGを含みます。Enterprise（無制限・オンプレミス・エアギャップ）は個別に算定。固定プランの既存顧客は2026.10.30まで価格を維持します。',
+    grandfather: '各サーバーにITDR · SIEM · RAGを含みます。Enterprise（無制限・オンプレミス・お客様の境界内）は個別に算定。固定プランの既存顧客は2026.10.30まで価格を維持します。',
   },
   hi: {
     h: 'उपयोग अनुसार भुगतान (PAYG)',
@@ -546,7 +546,7 @@ const DATA: Record<string, Data> = {
         { name: 'पूर्ण पैकेज', price: '$1,715', unit: 'एकबार' },
       ] },
     ],
-    grandfather: 'हर सर्वर में ITDR · SIEM · RAG शामिल है। Enterprise (असीमित, ऑन-प्रेम, एयर-गैप्ड) की गणना व्यक्तिगत रूप से होती है। फिक्स्ड-टियर के मौजूदा ग्राहक 30.10.2026 तक अपना मूल्य बनाए रखते हैं।',
+    grandfather: 'हर सर्वर में ITDR · SIEM · RAG शामिल है। Enterprise (असीमित, ऑन-प्रेम, आपकी परिधि के भीतर) की गणना व्यक्तिगत रूप से होती है। फिक्स्ड-टियर के मौजूदा ग्राहक 30.10.2026 तक अपना मूल्य बनाए रखते हैं।',
   },
   ar: {
     h: 'الدفع حسب الاستخدام (PAYG)',
@@ -587,7 +587,7 @@ const DATA: Record<string, Data> = {
         { name: 'الحزمة الكاملة', price: '$1,715', unit: 'مرة واحدة' },
       ] },
     ],
-    grandfather: 'كل خادم يشمل ITDR · SIEM · RAG. تُحسب Enterprise (غير محدود، محلي، معزول) بشكل فردي. يحتفظ عملاء الباقات الثابتة بسعرهم حتى 30.10.2026.',
+    grandfather: 'كل خادم يشمل ITDR · SIEM · RAG. تُحسب Enterprise (غير محدود، محلي، داخل محيطك) بشكل فردي. يحتفظ عملاء الباقات الثابتة بسعرهم حتى 30.10.2026.',
   },
   el: {
     h: 'Πληρωμή με τη χρήση (PAYG)',
@@ -628,7 +628,7 @@ const DATA: Record<string, Data> = {
         { name: 'Πλήρες πακέτο', price: '$1,715', unit: 'εφάπαξ' },
       ] },
     ],
-    grandfather: 'Κάθε διακομιστής περιλαμβάνει ITDR · SIEM · RAG. Το Enterprise (απεριόριστο, on-prem, air-gapped) υπολογίζεται ξεχωριστά. Οι υπάρχοντες πελάτες σταθερών πλάνων διατηρούν την τιμή τους έως τις 30.10.2026.',
+    grandfather: 'Κάθε διακομιστής περιλαμβάνει ITDR · SIEM · RAG. Το Enterprise (απεριόριστο, on-prem, εντός της περιμέτρου σας) υπολογίζεται ξεχωριστά. Οι υπάρχοντες πελάτες σταθερών πλάνων διατηρούν την τιμή τους έως τις 30.10.2026.',
   },
 };
 

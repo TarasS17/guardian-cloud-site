@@ -3,6 +3,7 @@
 import { useLocale } from '@/lib/i18n/LocaleContext';
 import VideoBackground from '@/components/VideoBackground';
 import StatusBadge from '@/components/StatusBadge';
+import { MODEL_FAMILIES } from '@/lib/modelFamilies';
 
 type Intro = { sub: string; paras: string[] };
 
@@ -159,6 +160,7 @@ export default function AiModelsIntro() {
           {t.paras.map((p, i) => (
             <p key={i}>{p}</p>
           ))}
+          <p>{MODEL_FAMILIES[locale] ?? MODEL_FAMILIES.en}</p>
         </div>
       </section>
     </>

@@ -377,7 +377,7 @@
             "Banques et institutions financières",
             "Centres de données et hébergeurs",
             "Organisations gouvernementales",
-            "Entreprises avec réseaux fermés"
+            "Entreprises qui veulent notre module dans leur propre périmètre"
           ],
           "paymentModel": [
             "Configuration initiale : 3 000 $ (unique)",
@@ -386,7 +386,7 @@
           "includes": [
             "Tout de la formule Large Companies",
             "Installation sur vos serveurs (isolation complète)",
-            "Fonctionnement air-gapped (hors ligne)",
+            "Notre module à l'intérieur de votre périmètre",
             "Votre logo à la place du nôtre (marque blanche)",
             "Réglage de l'IA spécifiquement pour votre entreprise"
           ],

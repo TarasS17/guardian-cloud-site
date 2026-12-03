@@ -377,7 +377,7 @@
             "Bancos e instituições financeiras",
             "Data centers e fornecedores de alojamento",
             "Organizações governamentais",
-            "Empresas com redes fechadas"
+            "Empresas que querem o nosso módulo dentro do seu perímetro"
           ],
           "paymentModel": [
             "Configuração inicial: $3.000 (pagamento único)",
@@ -386,7 +386,7 @@
           "includes": [
             "Tudo do plano Large Companies",
             "Instalação nos seus servidores (isolamento total)",
-            "Funcionamento air-gapped (offline)",
+            "O nosso módulo dentro do seu perímetro",
             "O seu logótipo em vez do nosso (white-label)",
             "Afinação da IA especificamente para a sua empresa"
           ],

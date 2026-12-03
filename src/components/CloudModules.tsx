@@ -257,7 +257,7 @@ const MODULES: Module[] = [
         tagline:
           'Intrusion detection & response plus malware defense — detection shields, an AI officer, doctrine and rules of engagement.',
         points: [
-          'Three detection shields (root / credential / privilege abuse)',
+          '7 detection shields (credentials, privileges, root, network, processes, audit, exfiltration)',
           'AI officer reasoning → confirmed-threat verdict and containment',
           'Built-in malware defense: scheduled ClamAV, quarantine-not-delete',
           'Graduated, human-governed rules of engagement',
@@ -267,7 +267,7 @@ const MODULES: Module[] = [
         tagline:
           'Обнаружение вторжений и реагирование плюс защита от вредоносного ПО — щиты-детекторы, AI-офицер, доктрина и правила применения.',
         points: [
-          'Три щита-детектора (root / учётные данные / эскалация привилегий)',
+          '7 щитов-детекторов (учётные данные, привилегии, root, сеть, процессы, аудит, утечки)',
           'Рассуждение AI-офицера → вердикт «подтверждённая угроза» и сдерживание',
           'Встроенная защита от вредоносов: плановый ClamAV, карантин вместо удаления',
           'Ступенчатые правила применения под контролем человека',
@@ -276,7 +276,7 @@ const MODULES: Module[] = [
       zh: {
         tagline: '入侵偵測與回應，外加惡意軟體防禦——偵測護盾、AI 安全官、知識庫與交戰守則。',
         points: [
-          '三重偵測護盾（root／憑證／權限濫用）',
+          '7 重偵測護盾（憑證、權限、root、網路、行程、稽核、外洩）',
           'AI 安全官推理 → 確認威脅判定與圍堵',
           '內建惡意軟體防禦：排程 ClamAV，隔離而非刪除',
           '分級、由人類掌控的交戰守則',
@@ -286,7 +286,7 @@ const MODULES: Module[] = [
         tagline:
           'Détection et réponse aux intrusions, plus défense antimalware — boucliers de détection, un officier IA, doctrine et règles d\'engagement.',
         points: [
-          "Trois boucliers de détection (root / identifiants / abus de privilèges)",
+          "7 boucliers de détection (identifiants, privilèges, root, réseau, processus, audit, exfiltration)",
           'Raisonnement de l\'officier IA → verdict de menace confirmée et confinement',
           'Défense antimalware intégrée : ClamAV planifié, mise en quarantaine plutôt que suppression',
           "Règles d'engagement graduées, sous contrôle humain",
@@ -296,7 +296,7 @@ const MODULES: Module[] = [
         tagline:
           'Angriffserkennung und -reaktion sowie Malware-Abwehr — Erkennungsschilde, ein KI-Offizier, Doktrin und Einsatzregeln.',
         points: [
-          'Drei Erkennungsschilde (Root / Zugangsdaten / Rechte-Missbrauch)',
+          '7 Erkennungsschilde (Zugangsdaten, Rechte, Root, Netzwerk, Prozesse, Audit, Exfiltration)',
           'KI-Offizier-Reasoning → Verdikt „bestätigte Bedrohung“ und Eindämmung',
           'Integrierte Malware-Abwehr: geplantes ClamAV, Quarantäne statt Löschen',
           'Abgestufte, vom Menschen kontrollierte Einsatzregeln',
@@ -306,7 +306,7 @@ const MODULES: Module[] = [
         tagline:
           'Detección y respuesta a intrusiones más defensa antimalware — escudos de detección, un oficial de IA, doctrina y reglas de enfrentamiento.',
         points: [
-          'Tres escudos de detección (root / credenciales / abuso de privilegios)',
+          '7 escudos de detección (credenciales, privilegios, root, red, procesos, auditoría, exfiltración)',
           'Razonamiento del oficial de IA → veredicto de amenaza confirmada y contención',
           'Defensa antimalware integrada: ClamAV programado, cuarentena en lugar de eliminación',
           'Reglas de enfrentamiento graduales, gobernadas por humanos',
@@ -316,7 +316,7 @@ const MODULES: Module[] = [
         tagline:
           "Rilevamento e risposta alle intrusioni più difesa antimalware — scudi di rilevamento, un ufficiale IA, dottrina e regole d'ingaggio.",
         points: [
-          'Tre scudi di rilevamento (root / credenziali / abuso di privilegi)',
+          '7 scudi di rilevamento (credenziali, privilegi, root, rete, processi, audit, esfiltrazione)',
           'Ragionamento dell\'ufficiale IA → verdetto di minaccia confermata e contenimento',
           'Difesa antimalware integrata: ClamAV programmato, quarantena anziché eliminazione',
           "Regole d'ingaggio graduate, governate dall'uomo",
@@ -326,7 +326,7 @@ const MODULES: Module[] = [
         tagline:
           '侵入検知・対応に加えマルウェア防御 — 検知シールド、AIオフィサー、ドクトリン、交戦規則。',
         points: [
-          '3つの検知シールド（root／認証情報／権限乱用）',
+          '7つの検知シールド（認証情報、権限、root、ネットワーク、プロセス、監査、情報流出）',
           'AIオフィサーの推論 → 脅威確定の判定と封じ込め',
           '組み込みマルウェア防御：定期的なClamAV実行、削除ではなく隔離',
           '段階的で、人間が統制する交戦規則',
@@ -336,7 +336,7 @@ const MODULES: Module[] = [
         tagline:
           'Виявлення вторгнень і реагування плюс захист від шкідливого ПЗ — щити виявлення, AI-офіцер, доктрина та правила застосування.',
         points: [
-          'Три щити виявлення (root / облікові дані / зловживання привілеями)',
+          '7 щитів виявлення (облікові дані, привілеї, root, мережа, процеси, аудит, витік)',
           'Міркування AI-офіцера → вердикт «підтверджена загроза» та стримування',
           'Вбудований захист від шкідливого ПЗ: плановий ClamAV, карантин замість видалення',
           'Ступеневі правила застосування під контролем людини',
@@ -346,7 +346,7 @@ const MODULES: Module[] = [
         tagline:
           'Detekcija upada i odgovor, uz odbranu od malvera — detekcioni štitovi, AI oficir, doktrina i pravila angažovanja.',
         points: [
-          'Tri detekciona štita (root / kredencijali / zloupotreba privilegija)',
+          '7 detekcionih štitova (kredencijali, privilegije, root, mreža, procesi, audit, eksfiltracija)',
           'Rasuđivanje AI oficira → presuda o potvrđenoj pretnji i obuzdavanje',
           'Ugrađena odbrana od malvera: planirani ClamAV, karantin umesto brisanja',
           'Stepenasta pravila angažovanja pod ljudskom kontrolom',
@@ -356,7 +356,7 @@ const MODULES: Module[] = [
         tagline:
           'Detecção e resposta a intrusões, além de defesa contra malware — escudos de detecção, um oficial de IA, doutrina e regras de engajamento.',
         points: [
-          'Três escudos de detecção (root / credenciais / abuso de privilégios)',
+          '7 escudos de detecção (credenciais, privilégios, root, rede, processos, auditoria, exfiltração)',
           'Raciocínio do oficial de IA → veredito de ameaça confirmada e contenção',
           'Defesa integrada contra malware: ClamAV agendado, quarentena em vez de exclusão',
           'Regras de engajamento graduais, governadas por humanos',
@@ -366,7 +366,7 @@ const MODULES: Module[] = [
         tagline:
           'घुसपैठ का पता लगाना और प्रतिक्रिया, साथ ही मैलवेयर से सुरक्षा — डिटेक्शन शील्ड, एक AI ऑफिसर, सिद्धांत (doctrine) और एंगेजमेंट के नियम।',
         points: [
-          'तीन डिटेक्शन शील्ड (root / क्रेडेंशियल / प्रिविलेज दुरुपयोग)',
+          '7 डिटेक्शन शील्ड (क्रेडेंशियल, विशेषाधिकार, root, नेटवर्क, प्रोसेस, ऑडिट, डेटा-निकासी)',
           'AI ऑफिसर का तर्क → पुष्टि-की-गई धमकी का निर्णय और नियंत्रण',
           'बिल्ट-इन मैलवेयर सुरक्षा: शेड्यूल्ड ClamAV, हटाने के बजाय क्वारंटीन',
           'क्रमिक, मानव-नियंत्रित एंगेजमेंट के नियम',
@@ -376,7 +376,7 @@ const MODULES: Module[] = [
         tagline:
           'Saldırı tespiti ve müdahalesi ile birlikte kötü amaçlı yazılım savunması — tespit kalkanları, bir AI subayı, doktrin ve angajman kuralları.',
         points: [
-          'Üç tespit kalkanı (root / kimlik bilgisi / yetki suistimali)',
+          '7 tespit kalkanı (kimlik bilgisi, yetki, root, ağ, süreçler, denetim, veri sızıntısı)',
           'AI subayı muhakemesi → doğrulanmış tehdit kararı ve izolasyon',
           'Yerleşik kötü amaçlı yazılım savunması: zamanlanmış ClamAV, silme yerine karantina',
           'Kademeli, insan kontrolündeki angajman kuralları',
@@ -386,7 +386,7 @@ const MODULES: Module[] = [
         tagline:
           'كشف الاختراقات والاستجابة لها بالإضافة إلى الدفاع ضد البرمجيات الخبيثة — دروع كشف، ضابط ذكاء اصطناعي، عقيدة وقواعد اشتباك.',
         points: [
-          'ثلاثة دروع كشف (الجذر / بيانات الاعتماد / إساءة استخدام الصلاحيات)',
+          '7 دروع كشف (بيانات الاعتماد، الصلاحيات، الجذر، الشبكة، العمليات، التدقيق، تسريب البيانات)',
           'استدلال الضابط الذكي ← حكم بتهديد مؤكد واحتواء',
           'دفاع مدمج ضد البرمجيات الخبيثة: فحص ClamAV مجدول، الحجر الصحي بدلًا من الحذف',
           'قواعد اشتباك متدرجة يحكمها البشر',
@@ -396,7 +396,7 @@ const MODULES: Module[] = [
         tagline:
           'Ανίχνευση και αντιμετώπιση εισβολών, καθώς και άμυνα κατά κακόβουλου λογισμικού — ασπίδες ανίχνευσης, ένας αξιωματικός AI, δόγμα και κανόνες εμπλοκής.',
         points: [
-          'Τρεις ασπίδες ανίχνευσης (root / διαπιστευτήρια / κατάχρηση προνομίων)',
+          '7 ασπίδες ανίχνευσης (διαπιστευτήρια, προνόμια, root, δίκτυο, διεργασίες, έλεγχος, διαρροή)',
           'Συλλογιστική του αξιωματικού AI → επιβεβαιωμένη ετυμηγορία απειλής και συγκράτηση',
           'Ενσωματωμένη άμυνα κατά κακόβουλου λογισμικού: προγραμματισμένο ClamAV, καραντίνα αντί διαγραφής',
           'Διαβαθμισμένοι κανόνες εμπλοκής υπό ανθρώπινο έλεγχο',
@@ -413,7 +413,7 @@ const MODULES: Module[] = [
         tagline:
           'The fleet of specialised models behind the platform — audit officer, ITDR officer, detection shields, cloud specialists, coding models and the doctrine embedder.',
         points: [
-          'A model per job, self-hosted on GPU',
+          'A model per job',
           'Cloud specialists validated at 97% / 94% / 91%',
           'Your telemetry and code stay inside your contour',
         ],
@@ -422,7 +422,7 @@ const MODULES: Module[] = [
         tagline:
           'Флот специализированных моделей за платформой — офицер аудита, офицер ITDR, щиты-детекторы, облачные специалисты, кодинг-модели и эмбеддер доктрины.',
         points: [
-          'Своя модель под каждую задачу, на собственных GPU',
+          'Своя модель под каждую задачу',
           'Облачные специалисты с точностью 97% / 94% / 91%',
           'Ваша телеметрия и код остаются внутри вашего контура',
         ],
@@ -431,7 +431,7 @@ const MODULES: Module[] = [
         tagline:
           '平台背後的專用模型艦隊——稽核安全官、ITDR 安全官、偵測護盾、雲端專家、編碼模型與知識庫嵌入模型。',
         points: [
-          '每項任務專屬一個模型，自建於 GPU 上',
+          '每項任務專屬一個模型',
           '雲端專家經驗證達 97%／94%／91%',
           '您的遙測資料與程式碼留在您的安全邊界內',
         ],
@@ -440,7 +440,7 @@ const MODULES: Module[] = [
         tagline:
           'La flotte de modèles spécialisés derrière la plateforme — officier d\'audit, officier ITDR, boucliers de détection, spécialistes cloud, modèles de codage et l\'embedder de doctrine.',
         points: [
-          'Un modèle par tâche, auto-hébergé sur GPU',
+          'Un modèle par tâche',
           'Spécialistes cloud validés à 97 % / 94 % / 91 %',
           'Vos télémétries et votre code restent à l\'intérieur de votre périmètre',
         ],
@@ -449,7 +449,7 @@ const MODULES: Module[] = [
         tagline:
           'Die Flotte spezialisierter Modelle hinter der Plattform — Audit-Offizier, ITDR-Offizier, Erkennungsschilde, Cloud-Spezialisten, Coding-Modelle und der Doktrin-Embedder.',
         points: [
-          'Ein Modell pro Aufgabe, selbst gehostet auf GPU',
+          'Ein Modell pro Aufgabe',
           'Cloud-Spezialisten validiert mit 97 % / 94 % / 91 %',
           'Ihre Telemetrie und Ihr Code bleiben innerhalb Ihrer Kontur',
         ],
@@ -458,7 +458,7 @@ const MODULES: Module[] = [
         tagline:
           'La flota de modelos especializados detrás de la plataforma — oficial de auditoría, oficial ITDR, escudos de detección, especialistas de nube, modelos de programación y el embedder de doctrina.',
         points: [
-          'Un modelo por tarea, autoalojado en GPU',
+          'Un modelo por tarea',
           'Especialistas en la nube validados con 97 % / 94 % / 91 %',
           'Su telemetría y código permanecen dentro de su contorno',
         ],
@@ -467,7 +467,7 @@ const MODULES: Module[] = [
         tagline:
           "La flotta di modelli specializzati dietro la piattaforma — ufficiale di audit, ufficiale ITDR, scudi di rilevamento, specialisti cloud, modelli di coding e l'embedder della dottrina.",
         points: [
-          'Un modello per ogni compito, self-hosted su GPU',
+          'Un modello per ogni compito',
           'Specialisti cloud validati al 97% / 94% / 91%',
           'La tua telemetria e il tuo codice restano all\'interno del tuo contorno',
         ],
@@ -476,7 +476,7 @@ const MODULES: Module[] = [
         tagline:
           'プラットフォームを支える専門モデル群 — 監査オフィサー、ITDRオフィサー、検知シールド、クラウドスペシャリスト、コーディングモデル、ドクトリン埋め込みモデル。',
         points: [
-          'タスクごとに専用モデルを自社GPUでホスティング',
+          'タスクごとに専用モデル',
           'クラウドスペシャリストは97%／94%／91%の精度で検証済み',
           'テレメトリとコードはお客様のコントゥア内に留まります',
         ],
@@ -485,7 +485,7 @@ const MODULES: Module[] = [
         tagline:
           'Флот спеціалізованих моделей за платформою — офіцер аудиту, офіцер ITDR, щити виявлення, хмарні спеціалісти, кодинг-моделі та ембедер доктрини.',
         points: [
-          'Окрема модель під кожну задачу, на власних GPU',
+          'Окрема модель під кожну задачу',
           'Хмарні спеціалісти з підтвердженою точністю 97% / 94% / 91%',
           'Ваша телеметрія та код залишаються всередині вашого контуру',
         ],
@@ -494,7 +494,7 @@ const MODULES: Module[] = [
         tagline:
           'Flota specijalizovanih modela iza platforme — oficir za reviziju, ITDR oficir, detekcioni štitovi, cloud specijalisti, modeli za kodiranje i embedder doktrine.',
         points: [
-          'Po jedan model za svaki zadatak, samostalno hostovan na GPU',
+          'Po jedan model za svaki zadatak',
           'Cloud specijalisti validirani sa 97% / 94% / 91%',
           'Vaša telemetrija i kod ostaju unutar vašeg konture',
         ],
@@ -503,7 +503,7 @@ const MODULES: Module[] = [
         tagline:
           'A frota de modelos especializados por trás da plataforma — oficial de auditoria, oficial ITDR, escudos de detecção, especialistas de nuvem, modelos de codificação e o embedder de doutrina.',
         points: [
-          'Um modelo por tarefa, auto-hospedado em GPU',
+          'Um modelo por tarefa',
           'Especialistas de nuvem validados em 97% / 94% / 91%',
           'Sua telemetria e código permanecem dentro do seu contorno',
         ],
@@ -512,7 +512,7 @@ const MODULES: Module[] = [
         tagline:
           'प्लेटफ़ॉर्म के पीछे विशेष मॉडलों का बेड़ा — ऑडिट ऑफिसर, ITDR ऑफिसर, डिटेक्शन शील्ड, क्लाउड स्पेशलिस्ट, कोडिंग मॉडल और डॉक्ट्रिन एम्बेडर।',
         points: [
-          'हर कार्य के लिए एक मॉडल, GPU पर सेल्फ-होस्टेड',
+          'हर कार्य के लिए एक मॉडल',
           'क्लाउड स्पेशलिस्ट 97% / 94% / 91% पर मान्य',
           'आपकी टेलीमेट्री और कोड आपके कॉन्टूर के भीतर ही रहते हैं',
         ],
@@ -521,7 +521,7 @@ const MODULES: Module[] = [
         tagline:
           'Platformun arkasındaki uzman modeller filosu — denetim subayı, ITDR subayı, tespit kalkanları, bulut uzmanları, kodlama modelleri ve doktrin gömme modeli.',
         points: [
-          'Her görev için ayrı bir model, GPU üzerinde kendi barındırdığımız',
+          'Her görev için ayrı bir model',
           'Bulut uzmanları %97 / %94 / %91 doğrulukla doğrulandı',
           'Telemetriniz ve kodunuz kendi çevrenizin içinde kalır',
         ],
@@ -530,7 +530,7 @@ const MODULES: Module[] = [
         tagline:
           'أسطول من النماذج المتخصصة وراء المنصة — ضابط التدقيق، ضابط ITDR، دروع الكشف، متخصصو السحابة، نماذج البرمجة، ومُضمّن العقيدة.',
         points: [
-          'نموذج لكل مهمة، مُستضاف ذاتيًا على GPU',
+          'نموذج لكل مهمة',
           'تم التحقق من متخصصي السحابة بدقة 97% / 94% / 91%',
           'تبقى بيانات القياس عن بُعد والكود الخاص بك داخل محيطك',
         ],
@@ -539,7 +539,7 @@ const MODULES: Module[] = [
         tagline:
           'Ο στόλος εξειδικευμένων μοντέλων πίσω από την πλατφόρμα — αξιωματικός ελέγχου, αξιωματικός ITDR, ασπίδες ανίχνευσης, ειδικοί cloud, μοντέλα κώδικα και ο embedder δόγματος.',
         points: [
-          'Ένα μοντέλο ανά εργασία, self-hosted σε GPU',
+          'Ένα μοντέλο ανά εργασία',
           'Οι ειδικοί cloud επικυρωμένοι στο 97% / 94% / 91%',
           'Η τηλεμετρία και ο κώδικάς σας παραμένουν εντός του δικού σας περιγράμματος',
         ],

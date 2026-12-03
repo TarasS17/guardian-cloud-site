@@ -18,12 +18,12 @@ export default function TopologyMap() {
         {/* nodes */}
         <SvgNode cx={150} cy={150} w={204} h={84} color="#22d3ee" title="Your server" sub="lightweight agent" />
         <SvgNode cx={500} cy={150} w={244} h={96} color="#38bdf8" title="Control plane" sub="queue · officer · doctrine · monitoring · history" big />
-        <SvgNode cx={850} cy={150} w={220} h={84} color="#a855f7" title="AI model fleet" sub="GPU · your region" />
-        <SvgNode cx={500} cy={280} w={360} h={56} color="#f59e0b" title="GLM-5.2 — main brain & validator" sub="self-hosted · generates, validates, tests" />
+        <SvgNode cx={850} cy={150} w={220} h={84} color="#a855f7" title="AI model fleet" sub="specialised models" />
+        <SvgNode cx={500} cy={280} w={360} h={56} color="#f59e0b" title="Main brain & validator" sub="generates, validates, tests" />
 
         {/* chips */}
         <SvgNode cx={210} cy={326} w={180} h={32} color="#34d399" title="Multi-region" />
-        <SvgNode cx={790} cy={326} w={300} h={32} color="#8b5cf6" title="On-prem / air-gapped (Enterprise)" />
+        <SvgNode cx={790} cy={326} w={300} h={32} color="#8b5cf6" title="Enterprise: our module inside your perimeter" />
       </svg>
     </div>
   );

@@ -377,7 +377,7 @@
             "Banken und Finanzinstitute",
             "Rechenzentren und Hosting-Anbieter",
             "Regierungsorganisationen",
-            "Unternehmen mit geschlossenen Netzwerken"
+            "Unternehmen, die unser Modul im eigenen Perimeter brauchen"
           ],
           "paymentModel": [
             "Ersteinrichtung: 3.000 $ (einmalig)",
@@ -386,7 +386,7 @@
           "includes": [
             "Alles aus dem Large-Companies-Plan",
             "Installation auf Ihren Servern (vollständige Isolation)",
-            "Air-Gapped-Betrieb (offline)",
+            "Unser Modul innerhalb Ihres Perimeters",
             "Ihr Logo statt unseres (White-Label)",
             "KI-Feinabstimmung speziell für Ihr Unternehmen"
           ],

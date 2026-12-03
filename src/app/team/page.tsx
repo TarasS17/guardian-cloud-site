@@ -56,24 +56,24 @@ export default function TeamPage() {
       name: 'Qwen',
       company: 'Alibaba Cloud',
       description: locale === 'ru'
-        ? 'за модели, которые работают в нашей системе прямо сейчас: генератор и ревьюер кода, щиты обнаружения, эмбеддинги и реранкер двухстадийного RAG. Большая часть нашего флота ваша.'
-        : 'for the models running in our system right now: the code generator and reviewer, the detection shields, the embeddings and the reranker of our two-stage RAG. Most of our fleet is yours.',
+        ? 'за открытые модели, на которых и у которых мы учимся. Большая часть нашего флота — ваша.'
+        : 'for open models we build on and learn from. Most of our fleet is yours.',
       logo: '/logos/qwen-logo.png'
     },
     {
       name: 'Gemma',
       company: 'Google',
       description: locale === 'ru'
-        ? 'за Gemma-4-26B: на ней работает Falco, оркестратор совета, и на ней же дообучен офицер ITDR. Открытые веса, которые можно учить под собственную доктрину.'
-        : 'for Gemma-4-26B: it carries Falco, the orchestrator of the council, and the ITDR officer is fine-tuned on it. Open weights that can be taught your own doctrine.',
+        ? 'за Gemma-4: открытые веса, которые можно учить под собственную доктрину.'
+        : 'for Gemma-4: open weights that can be taught your own doctrine.',
       logo: ''
     },
     {
       name: 'GLM',
       company: 'Z.ai',
       description: locale === 'ru'
-        ? 'за открытые веса переднего края: GLM-5.2 под лицензией MIT работает внутри нашего периметра и стала мозгом совета там, где данные не имеют права его покидать.'
-        : 'for frontier-grade open weights: GLM-5.2 under the MIT licence runs inside our own perimeter and became the mind of the council where data may not leave it.',
+        ? 'за открытые веса переднего края под лицензией MIT.'
+        : 'for frontier-grade open weights under the MIT licence.',
       logo: '/logos/glm-logo.svg'
     },
     {

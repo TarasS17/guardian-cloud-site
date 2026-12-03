@@ -8,7 +8,7 @@ import ModelCredits from '@/components/ModelCredits';
 export const metadata = {
   title: 'α-Cloud — AI Models',
   description:
-    'The fleet of specialised AI models behind α-Cloud: audit and ITDR officers, detection shields, cloud specialists, coding models and the doctrine embedder — self-hosted on GPU, validated on live infrastructure.',
+    'The fleet of specialised AI models behind α-Cloud: audit and ITDR officers, detection shields, cloud specialists, coding models and the doctrine embedder — validated on live infrastructure.',
 };
 
 export default function AiModelsPage() {

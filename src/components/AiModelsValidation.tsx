@@ -85,16 +85,16 @@ const HEAD: Record<string, { h: string; lead: string; train: string }> = {
 type Row = { model: string; role: string; result: string };
 
 const ROWS: Row[] = [
-  { model: 'Audit Officer · Qwen3-30B-A3B-Thinking-2507', role: 'Initial server audit', result: 'LOW / CRITICAL — correct' },
-  { model: 'ITDR Officer · Gemma-4-26B-A4B', role: 'Intrusion verdict (ROE)', result: '100 / 100 · safety gate 100%' },
-  { model: 'Detection shields · 3× Qwen3-4B-Instruct-2507', role: 'First-line detection', result: '3 / 3 in 726–952 ms' },
-  { model: 'All-Platform specialist · Qwen3-Coder-30B-A3B-Instruct', role: 'Command generation', result: '97.0%' },
+  { model: 'Audit Officer', role: 'Initial server audit', result: 'LOW / CRITICAL — correct' },
+  { model: 'ITDR Officer', role: 'Intrusion verdict (ROE)', result: '100 / 100 · safety gate 100%' },
+  { model: 'Detection shields · original 3 of 7', role: 'First-line detection', result: '3 / 3 · original three-shield run' },
+  { model: 'All-Platform specialist', role: 'Command generation', result: '97.0%' },
   { model: 'Azure specialist', role: 'Command generation', result: '94.0%' },
   { model: 'GCP specialist', role: 'Command generation', result: '91.0%' },
   { model: 'AWS specialist', role: 'Command generation', result: 'in retraining' },
-  { model: 'Coding · Qwen3-Coder gen + Qwen3-Thinking review', role: 'Source-code changes', result: 'generate → security review' },
-  { model: 'Doctrine embedder · Qwen3-VL-Embedding-8B', role: 'Knowledge retrieval', result: 'semantic read — PASS' },
-  { model: 'GLM-5.2 · self-hosted', role: 'Main brain · validator · initial testing', result: 'in-contour · high-risk review' },
+  { model: 'Coding · generation + review', role: 'Source-code changes', result: 'generate → security review' },
+  { model: 'Doctrine embedder', role: 'Knowledge retrieval', result: 'semantic read — PASS' },
+  { model: 'Main brain · validator', role: 'Initial testing · high-risk review', result: 'high-risk review' },
 ];
 
 function resultClass(r: string) {
@@ -247,11 +247,11 @@ export default function AiModelsValidation() {
 
         <p className="mt-8 text-sm text-white/45">
           The AWS specialist is being retrained on a corrected dataset; its number lands here once
-          measured. For closed, on-prem data centers, the{' '}
+          measured. For on-prem deployments, the{' '}
           <Link href="/billing" className="text-cyan-300 underline-offset-2 hover:underline">
             Enterprise tier
           </Link>{' '}
-          runs a lightweight fleet entirely on local hardware — validated at 100% across 400 scenarios.
+          places our module inside your own perimeter.
         </p>
       </div>
     </section>

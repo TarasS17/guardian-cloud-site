@@ -110,19 +110,19 @@ export default function AiModelsFleetMap() {
             <SvgNode cx={500} cy={300} w={252} h={92} color="#22d3ee" title="Model Gateway" sub="routes each task to its model" big />
 
             {/* officers */}
-            <SvgNode cx={300} cy={100} w={216} h={64} color="#8b5cf6" title="Audit Officer" sub="Qwen3-30B-A3B-Thinking" />
-            <SvgNode cx={700} cy={100} w={216} h={64} color="#fb7185" title="ITDR Officer" sub="Gemma-4-26B-A4B" />
+            <SvgNode cx={300} cy={100} w={216} h={64} color="#8b5cf6" title="Audit Officer" sub="initial server audit" />
+            <SvgNode cx={700} cy={100} w={216} h={64} color="#fb7185" title="ITDR Officer" sub="intrusion verdict · ROE" />
 
             {/* shields & specialists */}
-            <SvgNode cx={130} cy={300} w={212} h={64} color="#f59e0b" title="Detection shields" sub="3× Qwen3-4B-Instruct-2507" />
-            <SvgNode cx={870} cy={300} w={216} h={64} color="#4285F4" title="Cloud specialists" sub="Qwen3-Coder-30B-A3B-Instruct" />
+            <SvgNode cx={130} cy={300} w={212} h={64} color="#f59e0b" title="Detection shields" sub="7 shields · real time" />
+            <SvgNode cx={870} cy={300} w={216} h={64} color="#4285F4" title="Cloud specialists" sub="command generation" />
 
             {/* coders & embedder */}
-            <SvgNode cx={300} cy={500} w={216} h={64} color="#34d399" title="Coding models" sub="Coder gen + Thinking review" />
-            <SvgNode cx={700} cy={500} w={216} h={64} color="#38bdf8" title="Doctrine embedder" sub="Qwen3-VL-Embedding-8B + Reranker-2B" />
+            <SvgNode cx={300} cy={500} w={216} h={64} color="#34d399" title="Coding models" sub="generate + security review" />
+            <SvgNode cx={700} cy={500} w={216} h={64} color="#38bdf8" title="Doctrine embedder" sub="embedder + reranker" />
 
             {/* cloud validators */}
-            <SvgNode cx={500} cy={566} w={360} h={48} color="#f59e0b" title="GLM-5.2 — main brain & validator (self-hosted)" />
+            <SvgNode cx={500} cy={566} w={360} h={48} color="#f59e0b" title="Main brain & validator" />
           </svg>
         </div>
       </div>

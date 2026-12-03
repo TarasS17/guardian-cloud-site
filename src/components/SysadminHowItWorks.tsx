@@ -31,7 +31,7 @@ const DATA: Record<string, Data> = {
       { label: 'Multi-region', desc: 'A platform node is deployed in your region, on any major cloud or on-prem. When demand appears in Asia or the Americas, we stand up a stack there, so both your data and your latency stay local.' },
     ],
     topoNote:
-      'For a closed contour, the whole stack deploys inside your own perimeter — the Enterprise tier, a local model fleet, with zero outbound calls.',
+      "For Enterprise, our module is deployed inside your own perimeter — on your infrastructure.",
     stepsH: 'What the system does — step by step',
     steps: [
       { label: 'Onboarding & provisioning', desc: 'You connect a server — it passes the billing gate and registers in a single asset registry with its own token; you choose the mode (full automation or monitoring). The agent is installed, your service history opens, and every action from here is written into it.' },
@@ -57,7 +57,7 @@ const DATA: Record<string, Data> = {
       { label: 'Мульти-регион', desc: 'Узел платформы разворачивается в вашем регионе, на любом крупном облаке или on-prem. Появляется спрос в Азии или Америке, поднимаем стек там, чтобы и данные, и задержки оставались локальными.' },
     ],
     topoNote:
-      'Для закрытого контура весь стек разворачивается прямо в вашем периметре — тариф Enterprise, локальный флот, без единого обращения наружу.',
+      "Для Enterprise наш модуль разворачивается внутри вашего собственного периметра — на вашей инфраструктуре.",
     stepsH: 'Что делает система — по шагам',
     steps: [
       { label: 'Подключение и провижининг', desc: 'Вы подключаете сервер — он проходит billing-гейт, регистрируется в едином реестре с персональным токеном, вы выбираете режим (полная автоматизация или мониторинг). Ставится агент, открывается История обслуживания, и каждое дальнейшее действие пишется в неё.' },
@@ -83,7 +83,7 @@ const DATA: Record<string, Data> = {
       { label: '多區域架構（Multi-Region）', desc: '平台節點會部署在您所在的區域，可選任一主流雲端或地端。當亞洲或美洲出現需求，我們便在當地建立節點，讓您的資料與延遲都保持在本地。' },
     ],
     topoNote:
-      '針對極致安全的「隔離網路環境」，我們支援將完整技術棧完全部署於您的私有邊界內 —— 提供 Enterprise 企業級方案、本地化模型叢集，實現 100% 零外部呼叫通訊。',
+      "Enterprise 方案：我們的模組部署於您自己的邊界之內——運行於您的基礎設施上。",
     stepsH: '系統自動化運作步驟',
     steps: [
       { label: '串接與配置建置（Provisioning）', desc: '您啟動伺服器連接 —— 系統會引導其通過計費閘道（Billing Gate），並使用專屬憑證（Token）註冊至全局統一資產庫中。隨後，您只需選擇所需的維運模式（全自動化或單純監控）。隨著 Agent 的成功安裝，系統將同步開啟「維運歷史」日誌，後續的每一次操作都將被透明記錄。' },
@@ -109,7 +109,7 @@ const DATA: Record<string, Data> = {
       { label: 'Multi-région', desc: 'Un nœud de plateforme est déployé dans votre région, sur n’importe quel grand cloud ou on-prem. Quand la demande apparaît en Asie ou aux Amériques, nous y montons une pile, afin que vos données et votre latence restent locales.' },
     ],
     topoNote:
-      'Pour un contour fermé, toute la pile se déploie à l’intérieur de votre propre périmètre — le palier Enterprise, une flotte de modèles locale, avec zéro appel sortant.',
+      "Pour Enterprise, notre module se déploie à l’intérieur de votre propre périmètre — sur votre infrastructure.",
     stepsH: 'Ce que fait le système — étape par étape',
     steps: [
       { label: 'Intégration & provisionnement', desc: 'Vous connectez un serveur — il passe la porte de facturation et s’enregistre dans un registre d’actifs unique avec son propre jeton ; vous choisissez le mode (automatisation complète ou surveillance). L’agent est installé, votre historique de service s’ouvre, et chaque action à partir de là y est consignée.' },
@@ -135,7 +135,7 @@ const DATA: Record<string, Data> = {
       { label: 'Multi-Region', desc: 'Ein Plattform-Knoten wird in Ihrer Region bereitgestellt, auf jeder großen Cloud oder On-Prem. Entsteht Bedarf in Asien oder Amerika, richten wir dort einen Stack ein, damit sowohl Ihre Daten als auch Ihre Latenz lokal bleiben.' },
     ],
     topoNote:
-      'Für einen geschlossenen Kontur wird der gesamte Stack innerhalb Ihres eigenen Perimeters bereitgestellt — die Enterprise-Stufe, eine lokale Modellflotte, mit null ausgehenden Aufrufen.',
+      "Für Enterprise wird unser Modul innerhalb Ihres eigenen Perimeters bereitgestellt — auf Ihrer Infrastruktur.",
     stepsH: 'Was das System tut — Schritt für Schritt',
     steps: [
       { label: 'Onboarding & Provisionierung', desc: 'Sie verbinden einen Server — er durchläuft das Billing-Gate und registriert sich in einem zentralen Asset-Register mit eigenem Token; Sie wählen den Modus (volle Automatisierung oder Monitoring). Der Agent wird installiert, Ihre Service-Historie öffnet sich, und jede Aktion ab hier wird darin festgehalten.' },
@@ -161,7 +161,7 @@ const DATA: Record<string, Data> = {
       { label: 'Multi-región', desc: 'Se despliega un nodo de la plataforma en su región, en cualquier nube importante u on-prem. Cuando aparece demanda en Asia o América, montamos allí una pila, para que tanto sus datos como su latencia permanezcan locales.' },
     ],
     topoNote:
-      'Para un contorno cerrado, toda la pila se despliega dentro de su propio perímetro: el nivel Enterprise, una flota de modelos local, con cero llamadas salientes.',
+      "Para Enterprise, nuestro módulo se despliega dentro de su propio perímetro — en su infraestructura.",
     stepsH: 'Qué hace el sistema — paso a paso',
     steps: [
       { label: 'Incorporación y aprovisionamiento', desc: 'Conecta un servidor: pasa la puerta de facturación y se registra en un único registro de activos con su propio token; usted elige el modo (automatización total o monitoreo). Se instala el agente, se abre su historial de servicio, y cada acción a partir de ahí queda registrada en él.' },
@@ -187,7 +187,7 @@ const DATA: Record<string, Data> = {
       { label: 'Multi-regione', desc: 'Un nodo della piattaforma viene distribuito nella vostra regione, su qualsiasi cloud principale o on-prem. Quando emerge domanda in Asia o nelle Americhe, allestiamo uno stack lì, così dati e latenza restano locali.' },
     ],
     topoNote:
-      'Per un contorno chiuso, l’intero stack viene distribuito all’interno del vostro perimetro — il livello Enterprise, una flotta di modelli locale, con zero chiamate in uscita.',
+      "Per Enterprise, il nostro modulo viene distribuito all’interno del vostro perimetro — sulla vostra infrastruttura.",
     stepsH: 'Cosa fa il sistema — passo dopo passo',
     steps: [
       { label: 'Onboarding e provisioning', desc: 'Collegate un server — passa il gate di fatturazione e si registra in un registro unico di asset con un proprio token; scegliete la modalità (automazione completa o monitoraggio). L’agente viene installato, si apre la vostra cronologia di servizio, e ogni azione da qui in poi vi viene scritta.' },
@@ -213,7 +213,7 @@ const DATA: Record<string, Data> = {
       { label: 'マルチリージョン', desc: 'プラットフォームノードはあなたのリージョン内に、主要クラウドまたはオンプレミス上にデプロイされます。アジアやアメリカで需要が生まれれば、そこにスタックを立ち上げ、データとレイテンシの両方をローカルに保ちます。' },
     ],
     topoNote:
-      '閉域環境の場合、スタック全体があなた自身の境界内にデプロイされます——Enterpriseティア、ローカルモデルフリート、外部呼び出しゼロで。',
+      "Enterpriseでは、当社のモジュールがお客様自身の境界内——お客様のインフラ上——に展開されます。",
     stepsH: 'システムが行うこと——ステップごとに',
     steps: [
       { label: 'オンボーディングとプロビジョニング', desc: 'サーバーを接続すると、請求ゲートを通過し、独自のトークンで単一の資産レジストリに登録されます。モード（完全自動化またはモニタリング）を選択します。エージェントがインストールされ、サービス履歴が開かれ、以降のすべての操作がそこに記録されます。' },
@@ -239,7 +239,7 @@ const DATA: Record<string, Data> = {
       { label: 'Мульти-регіон', desc: 'Вузол платформи розгортається у вашому регіоні, на будь-якій великій хмарі чи on-prem. З’являється попит в Азії чи Америці — піднімаємо стек там, щоб і дані, і затримки залишалися локальними.' },
     ],
     topoNote:
-      'Для закритого контуру весь стек розгортається прямо у вашому периметрі — тариф Enterprise, локальний флот, без жодного звернення назовні.',
+      "Для Enterprise наш модуль розгортається всередині вашого власного периметра — на вашій інфраструктурі.",
     stepsH: 'Що робить система — покроково',
     steps: [
       { label: 'Підключення та провіжинінг', desc: 'Ви підключаєте сервер — він проходить billing-гейт, реєструється в єдиному реєстрі з персональним токеном, ви обираєте режим (повна автоматизація чи моніторинг). Встановлюється агент, відкривається Історія обслуговування, і кожна подальша дія записується в неї.' },
@@ -265,7 +265,7 @@ const DATA: Record<string, Data> = {
       { label: 'Multi-region', desc: 'Čvor platforme se postavlja u vašem regionu, na bilo kom velikom cloud-u ili on-prem. Kada se pojavi potražnja u Aziji ili Americi, podižemo stek tamo, tako da i podaci i kašnjenje ostaju lokalni.' },
     ],
     topoNote:
-      'Za zatvorenu konturu, ceo stek se postavlja unutar vašeg sopstvenog perimetra — Enterprise nivo, lokalna flota modela, sa nula izlaznih poziva.',
+      "Za Enterprise naš modul se postavlja unutar vašeg sopstvenog perimetra — na vašoj infrastrukturi.",
     stepsH: 'Šta sistem radi — korak po korak',
     steps: [
       { label: 'Onboarding i provisioning', desc: 'Povezujete server — on prolazi kroz billing kapiju i registruje se u jedinstvenom registru resursa sa sopstvenim tokenom; birate režim (potpuna automatizacija ili monitoring). Agent se instalira, otvara se vaša istorija servisa, i svaka naredna radnja se u nju upisuje.' },
@@ -291,7 +291,7 @@ const DATA: Record<string, Data> = {
       { label: 'Multi-região', desc: 'Um nó da plataforma é implantado na sua região, em qualquer cloud principal ou on-prem. Quando surge procura na Ásia ou nas Américas, montamos uma stack lá, para que os seus dados e a sua latência permaneçam locais.' },
     ],
     topoNote:
-      'Para um contorno fechado, toda a stack é implantada dentro do seu próprio perímetro — o nível Enterprise, uma frota de modelos local, com zero chamadas de saída.',
+      "Para Enterprise, o nosso módulo é implementado dentro do seu próprio perímetro — na sua infraestrutura.",
     stepsH: 'O que o sistema faz — passo a passo',
     steps: [
       { label: 'Onboarding e provisionamento', desc: 'Você liga um servidor — ele passa a porta de faturação e regista-se num registo único de ativos com o seu próprio token; escolhe o modo (automação total ou monitorização). O agente é instalado, o seu histórico de serviço abre, e cada ação a partir daqui fica registada nele.' },
@@ -317,7 +317,7 @@ const DATA: Record<string, Data> = {
       { label: 'मल्टी-रीजन', desc: 'एक प्लेटफ़ॉर्म नोड आपके क्षेत्र में, किसी भी प्रमुख क्लाउड या on-prem पर तैनात होता है। जब एशिया या अमेरिका में मांग दिखती है, हम वहां एक स्टैक खड़ा करते हैं, ताकि आपका डेटा और लेटेंसी दोनों स्थानीय रहें।' },
     ],
     topoNote:
-      'बंद कॉन्टूर के लिए, पूरा स्टैक आपकी अपनी परिधि के भीतर तैनात होता है — Enterprise स्तर, एक स्थानीय मॉडल फ्लीट, बिना किसी आउटबाउंड कॉल के।',
+      "Enterprise के लिए हमारा मॉड्यूल आपकी अपनी परिधि के भीतर — आपके इन्फ्रास्ट्रक्चर पर — तैनात होता है।",
     stepsH: 'सिस्टम क्या करता है — चरण दर चरण',
     steps: [
       { label: 'ऑनबोर्डिंग और प्रोविजनिंग', desc: 'आप एक सर्वर कनेक्ट करते हैं — यह बिलिंग गेट पार करता है और अपने टोकन के साथ एक एकल एसेट रजिस्ट्री में पंजीकृत होता है; आप मोड चुनते हैं (पूर्ण स्वचालन या मॉनिटरिंग)। एजेंट स्थापित होता है, आपकी सेवा इतिहास खुलती है, और यहां से हर कार्रवाई उसमें लिखी जाती है।' },
@@ -343,7 +343,7 @@ const DATA: Record<string, Data> = {
       { label: 'Çoklu bölge', desc: 'Bir platform düğümü, herhangi bir büyük bulut veya on-prem üzerinde bölgenizde dağıtılır. Asya veya Amerika’da talep ortaya çıktığında, orada bir yığın kurarız, böylece hem verileriniz hem de gecikmeniz yerel kalır.' },
     ],
     topoNote:
-      'Kapalı bir kontur için, tüm yığın kendi çevrenizin içinde dağıtılır — Enterprise katmanı, yerel bir model filosu ve sıfır giden çağrı ile.',
+      "Enterprise için modülümüz kendi çevrenizin içinde — kendi altyapınızda — konuşlandırılır.",
     stepsH: 'Sistem ne yapar — adım adım',
     steps: [
       { label: 'Onboarding ve provizyon', desc: 'Bir sunucu bağlarsınız — faturalama kapısından geçer ve kendi jetonuyla tek bir varlık kaydına kaydolur; modu seçersiniz (tam otomasyon veya izleme). Ajan kurulur, hizmet geçmişiniz açılır ve buradan itibaren her eylem ona yazılır.' },
@@ -369,7 +369,7 @@ const DATA: Record<string, Data> = {
       { label: 'متعدد المناطق', desc: 'يُنشر عقدة من المنصة في منطقتك، على أي سحابة رئيسية أو بنية محلية. عندما يظهر طلب في آسيا أو الأمريكتين، ننشئ حزمة هناك، بحيث تبقى بياناتك وزمن الاستجابة محليين.' },
     ],
     topoNote:
-      'بالنسبة لكنتور مغلق، تُنشر الحزمة بأكملها داخل محيطك الخاص — مستوى Enterprise، أسطول نماذج محلي، بدون أي مكالمات صادرة.',
+      "في Enterprise تُنشر وحدتنا داخل محيطك الخاص — على بنيتك التحتية.",
     stepsH: 'ما يفعله النظام — خطوة بخطوة',
     steps: [
       { label: 'الإعداد والتزويد', desc: 'تصل خادمًا — يجتاز بوابة الفوترة ويسجَّل في سجل أصول واحد برمز خاص به؛ تختار الوضع (أتمتة كاملة أو مراقبة). يُثبَّت العميل، ويُفتح سجل خدمتك، ويُسجَّل فيه كل إجراء من هنا فصاعدًا.' },
@@ -395,7 +395,7 @@ const DATA: Record<string, Data> = {
       { label: 'Πολλαπλές περιοχές', desc: 'Ένας κόμβος πλατφόρμας αναπτύσσεται στην περιοχή σας, σε οποιοδήποτε μεγάλο cloud ή on-prem. Όταν εμφανίζεται ζήτηση στην Ασία ή στην Αμερική, στήνουμε ένα stack εκεί, ώστε τα δεδομένα και η καθυστέρησή σας να παραμένουν τοπικά.' },
     ],
     topoNote:
-      'Για ένα κλειστό περίγραμμα, ολόκληρο το stack αναπτύσσεται εντός της δικής σας περιμέτρου — το επίπεδο Enterprise, ένας τοπικός στόλος μοντέλων, με μηδέν εξερχόμενες κλήσεις.',
+      "Για το Enterprise, η μονάδα μας αναπτύσσεται εντός της δικής σας περιμέτρου — στη δική σας υποδομή.",
     stepsH: 'Τι κάνει το σύστημα — βήμα προς βήμα',
     steps: [
       { label: 'Onboarding & provisioning', desc: 'Συνδέετε έναν διακομιστή — περνάει την πύλη χρέωσης και καταχωρείται σε ένα ενιαίο μητρώο assets με το δικό του token· επιλέγετε τη λειτουργία (πλήρης αυτοματοποίηση ή monitoring). Ο agent εγκαθίσταται, ανοίγει το ιστορικό υπηρεσίας σας, και κάθε ενέργεια από εδώ και πέρα καταγράφεται σε αυτό.' },

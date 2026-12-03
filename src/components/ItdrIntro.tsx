@@ -18,7 +18,7 @@ const INTRO: Record<string, Intro> = {
     tagline: 'doesn’t just detect — it investigates and responds',
     paras: [
       'ITDR holds the line on your servers around the clock: it catches intrusions, attacks and viruses the moment they appear — and responds on its own, automatically.',
-      'This is not a passive monitor that fires an alert and waits for a human. Three detection shields catch a threat in a fraction of a second, the AI officer reasons about it, checks it against doctrine and returns a verdict — then blocks and repels the attack or removes the virus while you sleep.',
+      'This is not a passive monitor that fires an alert and waits for a human. Seven detection shields catch a threat in real time, the AI officer reasons about it, checks it against doctrine and returns a verdict — then blocks and repels the attack or removes the virus while you sleep.',
       'If a threat goes beyond the standard response, the officer escalates it to a human, preserving every piece of evidence for review.',
       'Attacks don’t wait for business hours. Neither does ITDR.',
     ],
@@ -33,7 +33,7 @@ const INTRO: Record<string, Intro> = {
     tagline: 'не просто детектирует — расследует и противодействует',
     paras: [
       'ITDR держит оборону ваших серверов круглосуточно: замечает вторжения, атаки и вирусы в момент их появления — и отвечает сам, в автоматическом режиме.',
-      'Это не пассивный монитор, который шлёт алерт и ждёт человека. Три щита-детектора ловят угрозу за доли секунды, AI-офицер осмысливает её, сверяется с доктриной и выносит вердикт — а затем блокирует и отражает атаку или уничтожает вирус, пока вы спите.',
+      'Это не пассивный монитор, который шлёт алерт и ждёт человека. Семь щитов-детекторов ловят угрозу в реальном времени, AI-офицер осмысливает её, сверяется с доктриной и выносит вердикт — а затем блокирует и отражает атаку или уничтожает вирус, пока вы спите.',
       'Если угроза выходит за рамки штатной реакции, офицер эскалирует её человеку, сохранив все улики для разбора.',
       'Атаки не ждут рабочего дня. ITDR — тоже.',
     ],
@@ -48,7 +48,7 @@ const INTRO: Record<string, Intro> = {
     tagline: '不只是偵測——更會調查與回應',
     paras: [
       'ITDR 全天候守護您的伺服器：在入侵、攻擊與病毒出現的瞬間就將其捕捉，並以全自動模式自行回應。',
-      '這絕非被動發送告警、等待人工處理的監控工具。三重偵測護盾在須臾之間捕捉威脅，AI 安全官隨即推理研判、比對知識庫並做出裁決——接著在您安睡時攔截並擊退攻擊，或清除病毒。',
+      '這絕非被動發送告警、等待人工處理的監控工具。七重偵測護盾即時捕捉威脅，AI 安全官隨即推理研判、比對知識庫並做出裁決——接著在您安睡時攔截並擊退攻擊，或清除病毒。',
       '若威脅超出標準回應範圍，安全官會將其上報人工，並完整保全所有證據以供調查。',
       '攻擊不會挑上班時間，ITDR 亦然。',
     ],
@@ -63,7 +63,7 @@ const INTRO: Record<string, Intro> = {
     tagline: 'ne se contente pas de détecter — il enquête et répond',
     paras: [
       'ITDR tient la ligne sur vos serveurs 24h/24 : il capte intrusions, attaques et virus dès leur apparition — et réagit seul, automatiquement.',
-      'Ce n’est pas un moniteur passif qui déclenche une alerte et attend un humain. Trois boucliers de détection interceptent une menace en une fraction de seconde, l’officier IA raisonne, vérifie la doctrine et rend un verdict — puis bloque et repousse l’attaque ou supprime le virus pendant que vous dormez.',
+      'Ce n’est pas un moniteur passif qui déclenche une alerte et attend un humain. Sept boucliers de détection interceptent une menace en temps réel, l’officier IA raisonne, vérifie la doctrine et rend un verdict — puis bloque et repousse l’attaque ou supprime le virus pendant que vous dormez.',
       'Si une menace dépasse la réponse standard, l’officier l’escalade vers un humain, en préservant chaque élément de preuve pour examen.',
       'Les attaques n’attendent pas les heures de bureau. ITDR non plus.',
     ],
@@ -78,7 +78,7 @@ const INTRO: Record<string, Intro> = {
     tagline: 'erkennt nicht nur — es untersucht und reagiert',
     paras: [
       'ITDR hält rund um die Uhr die Stellung auf Ihren Servern: Es erkennt Eindringlinge, Angriffe und Viren im Moment ihres Auftretens — und reagiert selbstständig, vollautomatisch.',
-      'Das ist kein passiver Monitor, der einen Alarm auslöst und auf einen Menschen wartet. Drei Erkennungsschilde fangen eine Bedrohung binnen Sekundenbruchteilen ab, der KI-Offizier bewertet sie, prüft sie gegen die Doktrin und fällt ein Urteil — und blockiert dann den Angriff oder entfernt den Virus, während Sie schlafen.',
+      'Das ist kein passiver Monitor, der einen Alarm auslöst und auf einen Menschen wartet. Sieben Erkennungsschilde fangen eine Bedrohung in Echtzeit ab, der KI-Offizier bewertet sie, prüft sie gegen die Doktrin und fällt ein Urteil — und blockiert dann den Angriff oder entfernt den Virus, während Sie schlafen.',
       'Geht eine Bedrohung über die Standardreaktion hinaus, eskaliert der Offizier sie an einen Menschen und bewahrt dabei jedes Beweisstück zur Prüfung auf.',
       'Angriffe warten nicht auf Geschäftszeiten. ITDR auch nicht.',
     ],
@@ -93,7 +93,7 @@ const INTRO: Record<string, Intro> = {
     tagline: 'no solo detecta — investiga y responde',
     paras: [
       'ITDR mantiene la línea en sus servidores las 24 horas: detecta intrusiones, ataques y virus en el instante en que aparecen — y responde por sí solo, de forma automática.',
-      'Esto no es un monitor pasivo que dispara una alerta y espera a un humano. Tres escudos de detección atrapan una amenaza en una fracción de segundo, el oficial de IA la razona, la contrasta con la doctrina y emite un veredicto — luego bloquea y repele el ataque o elimina el virus mientras usted duerme.',
+      'Esto no es un monitor pasivo que dispara una alerta y espera a un humano. Siete escudos de detección atrapan una amenaza en tiempo real, el oficial de IA la razona, la contrasta con la doctrina y emite un veredicto — luego bloquea y repele el ataque o elimina el virus mientras usted duerme.',
       'Si una amenaza supera la respuesta estándar, el oficial la escala a un humano, preservando cada prueba para su revisión.',
       'Los ataques no esperan al horario laboral. ITDR tampoco.',
     ],
@@ -108,7 +108,7 @@ const INTRO: Record<string, Intro> = {
     tagline: 'non si limita a rilevare — indaga e risponde',
     paras: [
       'ITDR presidia i vostri server 24 ore su 24: rileva intrusioni, attacchi e virus nel momento in cui compaiono — e risponde da solo, in automatico.',
-      'Non è un monitor passivo che lancia un avviso e aspetta un umano. Tre scudi di rilevamento catturano una minaccia in una frazione di secondo, l’ufficiale AI la valuta, la confronta con la dottrina e formula un verdetto — poi blocca e respinge l’attacco o rimuove il virus mentre dormite.',
+      'Non è un monitor passivo che lancia un avviso e aspetta un umano. Sette scudi di rilevamento catturano una minaccia in tempo reale, l’ufficiale AI la valuta, la confronta con la dottrina e formula un verdetto — poi blocca e respinge l’attacco o rimuove il virus mentre dormite.',
       'Se una minaccia supera la risposta standard, l’ufficiale la inoltra a un umano, preservando ogni prova per la revisione.',
       'Gli attacchi non aspettano l’orario di lavoro. Nemmeno ITDR.',
     ],
@@ -123,7 +123,7 @@ const INTRO: Record<string, Intro> = {
     tagline: '検知するだけでなく——調査し対応する',
     paras: [
       'ITDRはサーバーを24時間365日守り抜きます。侵入・攻撃・ウイルスが現れた瞬間に検知し、自ら自動的に対応します。',
-      'これはアラートを出して人間を待つだけの受動的な監視ツールではありません。3つの検知シールドが一瞬で脅威を捉え、AIオフィサーが推論し、ドクトリンと照合して判定を下します——そしてあなたが眠っている間に攻撃を遮断・撃退し、ウイルスを除去します。',
+      'これはアラートを出して人間を待つだけの受動的な監視ツールではありません。7つの検知シールドがリアルタイムで脅威を捉え、AIオフィサーが推論し、ドクトリンと照合して判定を下します——そしてあなたが眠っている間に攻撃を遮断・撃退し、ウイルスを除去します。',
       '脅威が標準対応を超える場合、オフィサーはすべての証拠を保全したうえで人間にエスカレーションします。',
       '攻撃は営業時間を待ちません。ITDRも同じです。',
     ],
@@ -138,7 +138,7 @@ const INTRO: Record<string, Intro> = {
     tagline: 'не просто виявляє — розслідує та протидіє',
     paras: [
       'ITDR тримає оборону ваших серверів цілодобово: помічає вторгнення, атаки та віруси в момент їх появи — і відповідає сам, в автоматичному режимі.',
-      'Це не пасивний монітор, який шле алерт і чекає людину. Три щити-детектори ловлять загрозу за частки секунди, AI-офіцер осмислює її, звіряється з доктриною і виносить вердикт — а потім блокує й відбиває атаку або знищує вірус, поки ви спите.',
+      'Це не пасивний монітор, який шле алерт і чекає людину. Сім щитів-детекторів ловлять загрозу в реальному часі, AI-офіцер осмислює її, звіряється з доктриною і виносить вердикт — а потім блокує й відбиває атаку або знищує вірус, поки ви спите.',
       'Якщо загроза виходить за межі штатної реакції, офіцер ескалує її людині, зберігши всі докази для розгляду.',
       'Атаки не чекають робочого дня. ITDR — теж.',
     ],
@@ -153,7 +153,7 @@ const INTRO: Record<string, Intro> = {
     tagline: 'ne samo da detektuje — istražuje i odgovara',
     paras: [
       'ITDR drži liniju odbrane vaših servera 24 sata dnevno: uočava upade, napade i viruse u trenutku pojave — i reaguje sam, potpuno automatski.',
-      'Ovo nije pasivni monitor koji šalje upozorenje i čeka čoveka. Tri detekciona štita hvataju pretnju za delić sekunde, AI oficir je analizira, proverava prema doktrini i donosi presudu — a zatim blokira i odbija napad ili uklanja virus dok vi spavate.',
+      'Ovo nije pasivni monitor koji šalje upozorenje i čeka čoveka. Sedam detekcionih štitova hvata pretnju u realnom vremenu, AI oficir je analizira, proverava prema doktrini i donosi presudu — a zatim blokira i odbija napad ili uklanja virus dok vi spavate.',
       'Ako pretnja prevaziđe standardni odgovor, oficir je eskalira čoveku, čuvajući svaki dokaz za pregled.',
       'Napadi ne čekaju radno vreme. Ni ITDR ne čeka.',
     ],
@@ -168,7 +168,7 @@ const INTRO: Record<string, Intro> = {
     tagline: 'não se limita a detetar — investiga e responde',
     paras: [
       'O ITDR mantém a linha de defesa dos seus servidores 24 horas por dia: deteta intrusões, ataques e vírus no momento em que surgem — e responde sozinho, de forma automática.',
-      'Isto não é um monitor passivo que dispara um alerta e espera por um humano. Três escudos de deteção capturam uma ameaça numa fração de segundo, o oficial de IA raciocina sobre ela, verifica-a face à doutrina e emite um veredito — depois bloqueia e repele o ataque ou remove o vírus enquanto dorme.',
+      'Isto não é um monitor passivo que dispara um alerta e espera por um humano. Sete escudos de deteção capturam uma ameaça em tempo real, o oficial de IA raciocina sobre ela, verifica-a face à doutrina e emite um veredito — depois bloqueia e repele o ataque ou remove o vírus enquanto dorme.',
       'Se uma ameaça ultrapassar a resposta padrão, o oficial escala-a para um humano, preservando todas as provas para análise.',
       'Os ataques não esperam pelo horário comercial. O ITDR também não.',
     ],
@@ -183,7 +183,7 @@ const INTRO: Record<string, Intro> = {
     tagline: 'सिर्फ पहचानता नहीं — जांच करता है और प्रतिक्रिया देता है',
     paras: [
       'ITDR आपके सर्वर की चौबीसों घंटे रक्षा करता है: घुसपैठ, हमले और वायरस को प्रकट होते ही पकड़ लेता है — और स्वतः, स्वचालित रूप से जवाब देता है।',
-      'यह कोई निष्क्रिय मॉनिटर नहीं है जो अलर्ट भेजकर इंसान का इंतज़ार करे। तीन डिटेक्शन शील्ड सेकंड के एक अंश में खतरे को पकड़ लेते हैं, AI अधिकारी उस पर विचार करता है, सिद्धांत (doctrine) से मिलान करता है और निर्णय देता है — फिर आपके सोते समय हमले को रोकता और पीछे धकेलता है या वायरस को हटा देता है।',
+      'यह कोई निष्क्रिय मॉनिटर नहीं है जो अलर्ट भेजकर इंसान का इंतज़ार करे। सात डिटेक्शन शील्ड खतरे को रियल-टाइम में पकड़ लेते हैं, AI अधिकारी उस पर विचार करता है, सिद्धांत (doctrine) से मिलान करता है और निर्णय देता है — फिर आपके सोते समय हमले को रोकता और पीछे धकेलता है या वायरस को हटा देता है।',
       'यदि खतरा मानक प्रतिक्रिया की सीमा से आगे बढ़ जाए, तो अधिकारी हर सबूत को सुरक्षित रखते हुए इसे किसी इंसान तक पहुंचाता है।',
       'हमले कार्यालय समय का इंतज़ार नहीं करते। ITDR भी नहीं करता।',
     ],
@@ -198,7 +198,7 @@ const INTRO: Record<string, Intro> = {
     tagline: 'yalnızca tespit etmez — soruşturur ve müdahale eder',
     paras: [
       'ITDR sunucularınızı 7/24 korur: sızmaları, saldırıları ve virüsleri ortaya çıktıkları anda yakalar — ve kendi başına, otomatik olarak yanıt verir.',
-      'Bu, uyarı gönderip bir insanı bekleyen pasif bir izleme aracı değildir. Üç tespit kalkanı bir saniyenin küçük bir kesrinde tehdidi yakalar, AI subayı üzerinde muhakeme yürütür, doktrine göre kontrol eder ve karar verir — ardından siz uyurken saldırıyı engelleyip püskürtür veya virüsü kaldırır.',
+      'Bu, uyarı gönderip bir insanı bekleyen pasif bir izleme aracı değildir. Yedi tespit kalkanı tehdidi gerçek zamanlı yakalar, AI subayı üzerinde muhakeme yürütür, doktrine göre kontrol eder ve karar verir — ardından siz uyurken saldırıyı engelleyip püskürtür veya virüsü kaldırır.',
       'Bir tehdit standart yanıtın ötesine geçerse, subay tüm kanıtları inceleme için koruyarak durumu bir insana yükseltir.',
       'Saldırılar mesai saatlerini beklemez. ITDR da beklemez.',
     ],
@@ -213,7 +213,7 @@ const INTRO: Record<string, Intro> = {
     tagline: 'لا يكتفي بالرصد — بل يحقق ويستجيب',
     paras: [
       'يحمي ITDR خوادمكم على مدار الساعة: يرصد الاختراقات والهجمات والفيروسات لحظة ظهورها — ويستجيب من تلقاء نفسه وبشكل آلي بالكامل.',
-      'هذا ليس مراقباً سلبياً يطلق تنبيهاً وينتظر إنساناً. ثلاث دروع كشف تلتقط التهديد في جزء من الثانية، ويحلله الضابط الذكي، ويطابقه مع العقيدة الأمنية ويصدر حكماً — ثم يحجب الهجوم ويصده أو يزيل الفيروس بينما أنتم نائمون.',
+      'هذا ليس مراقباً سلبياً يطلق تنبيهاً وينتظر إنساناً. سبعة دروع كشف تلتقط التهديد في الوقت الفعلي، ويحلله الضابط الذكي، ويطابقه مع العقيدة الأمنية ويصدر حكماً — ثم يحجب الهجوم ويصده أو يزيل الفيروس بينما أنتم نائمون.',
       'إذا تجاوز التهديد الاستجابة القياسية، يصعّده الضابط إلى إنسان، مع الحفاظ على كل دليل للمراجعة.',
       'الهجمات لا تنتظر ساعات العمل. ولا ITDR كذلك.',
     ],
@@ -228,7 +228,7 @@ const INTRO: Record<string, Intro> = {
     tagline: 'δεν απλώς εντοπίζει — ερευνά και αποκρίνεται',
     paras: [
       'Το ITDR κρατά τη γραμμή άμυνας των διακομιστών σας όλο το εικοσιτετράωρο: εντοπίζει εισβολές, επιθέσεις και ιούς τη στιγμή που εμφανίζονται — και αντιδρά μόνο του, αυτόματα.',
-      'Δεν πρόκειται για παθητικό σύστημα παρακολούθησης που στέλνει ειδοποίηση και περιμένει άνθρωπο. Τρεις ασπίδες ανίχνευσης πιάνουν μια απειλή σε κλάσματα δευτερολέπτου, ο αξιωματικός AI τη συλλογίζεται, τη διασταυρώνει με το δόγμα και εκδίδει απόφαση — έπειτα μπλοκάρει και απωθεί την επίθεση ή αφαιρεί τον ιό ενώ εσείς κοιμάστε.',
+      'Δεν πρόκειται για παθητικό σύστημα παρακολούθησης που στέλνει ειδοποίηση και περιμένει άνθρωπο. Επτά ασπίδες ανίχνευσης πιάνουν μια απειλή σε πραγματικό χρόνο, ο αξιωματικός AI τη συλλογίζεται, τη διασταυρώνει με το δόγμα και εκδίδει απόφαση — έπειτα μπλοκάρει και απωθεί την επίθεση ή αφαιρεί τον ιό ενώ εσείς κοιμάστε.',
       'Αν μια απειλή ξεπεράσει την τυπική απόκριση, ο αξιωματικός την κλιμακώνει σε άνθρωπο, διατηρώντας κάθε αποδεικτικό στοιχείο για έλεγχο.',
       'Οι επιθέσεις δεν περιμένουν το ωράριο εργασίας. Ούτε το ITDR.',
     ],

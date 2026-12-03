@@ -9,7 +9,7 @@ import LaunchBanner from '@/components/LaunchBanner';
 export const metadata = {
   title: 'α-Cloud — ITDR',
   description:
-    'Intrusion-threat detection & response with malware defense: detection shields, an AI officer under strict rules of engagement, doctrine and a learning debrief loop — validated on live GPU models.',
+    'Intrusion-threat detection & response with malware defense: detection shields, an AI officer under strict rules of engagement, doctrine and a learning debrief loop — validated end-to-end.',
 };
 
 export default function ItdrPage() {

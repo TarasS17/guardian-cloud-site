@@ -3,13 +3,14 @@
 import Link from 'next/link';
 import { useLocale } from '@/lib/i18n/LocaleContext';
 import ItdrOfficerChart from '@/components/ItdrOfficerChart';
+import { MODEL_FAMILIES } from '@/lib/modelFamilies';
 
 const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
   en: {
     h: 'Models & test results',
     lead: 'Every model in the contour is tested before it guards a server. These are the real, documented numbers for the models we run today — nothing rounded up.',
     train: [
-      'The detection shields are Qwen3-4B with separate LoRA adapters per attack class — root abuse, credential theft, privilege escalation — trained on corpora of real and synthetic incidents. The officer is Gemma-4 (MoE, 128 experts / 8 active), LoRA-specialized on our Rules-of-Engagement (ROE) doctrine.',
+      "The seven ITDR shields — Credential-Guard, Privilege-Sentinel, Root-Monitor, Network-Sentinel, Process-Monitor, Audit-Guard and Exfil-Sentinel — run on models via API and classify signals in real time. The officer is our own model (MoE, 128 experts / 8 active), LoRA-specialized on our Rules-of-Engagement (ROE) doctrine.",
       'The officer is validated as a deterministic doctrine automaton: the same threat always yields the doctrinally-correct decision — no improvising on safety-critical calls. Decoding is greedy, so every run is reproducible. And like every model we run, the contour keeps learning through our daily briefings: each incident is distilled back into doctrine — every next response is smarter than the last.',
     ],
   },
@@ -17,7 +18,7 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
     h: 'Модели и результаты тестов',
     lead: 'Каждая модель контура проходит тесты, прежде чем встать на охрану сервера. Это настоящие задокументированные цифры по тем моделям, что работают у нас сегодня — ничего не приукрашено.',
     train: [
-      'Щиты-детекторы — это Qwen3-4B с отдельными LoRA-адаптерами под каждый класс атаки: захват root, кража учётных данных, эскалация привилегий — обученными на корпусах реальных и синтетических инцидентов. Офицер — Gemma-4 (MoE, 128 экспертов / 8 активных), специализированный LoRA на нашей доктрине правил применения (ROE).',
+      "Семь щитов ITDR — Credential-Guard, Privilege-Sentinel, Root-Monitor, Network-Sentinel, Process-Monitor, Audit-Guard и Exfil-Sentinel — работают на моделях по API и классифицируют сигналы в реальном времени. Офицер — наша собственная модель (MoE, 128 экспертов / 8 активных), специализированная LoRA на нашей доктрине правил применения (ROE).",
       'Офицер проверяется как детерминированный автомат доктрины: одинаковая угроза всегда даёт доктринально-верное решение — без импровизации в вопросах безопасности. Декодирование жадное, каждый прогон воспроизводим. И как все наши модели, контур постоянно учится на ежедневных брифингах: каждый инцидент дистиллируется обратно в доктрину — каждый следующий ответ умнее предыдущего.',
     ],
   },
@@ -25,7 +26,7 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
     h: '模型與測試結果',
     lead: '防禦鏈中的每一個模型在守護伺服器之前都會經過測試。以下是我們目前實際運行模型的真實、有據可查的數據——絕無灌水。',
     train: [
-      '偵測護盾為 Qwen3-4B，並針對每一類攻擊配備獨立的 LoRA 適配器——root 濫用、憑證竊取、權限提升——於真實與合成事件語料上訓練。安全官為 Gemma-4（MoE，128 位專家 / 8 位啟用），在我們的交戰守則（ROE）上完成 LoRA 專業化。',
+      "ITDR 的七重護盾——Credential-Guard、Privilege-Sentinel、Root-Monitor、Network-Sentinel、Process-Monitor、Audit-Guard 與 Exfil-Sentinel——透過 API 模型運行，即時分類訊號。安全官為我們自有模型（MoE，128 位專家 / 8 位啟用），在我們的交戰守則（ROE）上完成 LoRA 專業化。",
       '安全官以「確定性守則自動機」的標準驗證：同樣的威脅永遠得出守則上正確的裁決——在安全關鍵決策上絕不即興發揮。解碼採用貪婪（greedy）模式，每次執行皆可重現。且如同我們所有模型，防禦鏈會透過每日簡報持續學習：每一起事件都被提煉回守則——每一次回應都比上一次更聰明。',
     ],
   },
@@ -33,7 +34,7 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
     h: 'Modèles et résultats des tests',
     lead: "Chaque modèle du contour est testé avant de protéger un serveur. Voici les chiffres réels et documentés des modèles que nous exploitons aujourd'hui — sans arrondi flatteur.",
     train: [
-      "Les boucliers de détection sont des Qwen3-4B avec des adaptateurs LoRA distincts par classe d'attaque — abus root, vol d'identifiants, escalade de privilèges — entraînés sur des corpus d'incidents réels et synthétiques. L'officier est Gemma-4 (MoE, 128 experts / 8 actifs), spécialisé par LoRA sur notre doctrine de règles d'engagement (ROE).",
+      "Les sept boucliers ITDR — Credential-Guard, Privilege-Sentinel, Root-Monitor, Network-Sentinel, Process-Monitor, Audit-Guard et Exfil-Sentinel — s'exécutent sur des modèles via API et classifient les signaux en temps réel. L'officier est notre propre modèle (MoE, 128 experts / 8 actifs), spécialisé par LoRA sur notre doctrine de règles d'engagement (ROE).",
       "L'officier est validé comme un automate de doctrine déterministe : la même menace produit toujours la décision doctrinalement correcte — aucune improvisation sur les décisions critiques pour la sécurité. Le décodage est glouton (greedy), donc chaque exécution est reproductible. Et comme tous nos modèles, le contour continue d'apprendre via nos briefings quotidiens : chaque incident est redistillé dans la doctrine — chaque prochaine frappe est plus intelligente que la précédente.",
     ],
   },
@@ -41,7 +42,7 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
     h: 'Modelle und Testergebnisse',
     lead: 'Jedes Modell im Kontur wird getestet, bevor es einen Server schützt. Dies sind die echten, dokumentierten Zahlen der Modelle, die wir heute betreiben — nichts beschönigt.',
     train: [
-      'Die Erkennungsschilde sind Qwen3-4B mit separaten LoRA-Adaptern pro Angriffsklasse — Root-Missbrauch, Diebstahl von Zugangsdaten, Rechteausweitung — trainiert auf Korpora aus realen und synthetischen Vorfällen. Der Officer ist Gemma-4 (MoE, 128 Experten / 8 aktiv), LoRA-spezialisiert auf unsere Rules-of-Engagement-Doktrin (ROE).',
+      "Die sieben ITDR-Schilde — Credential-Guard, Privilege-Sentinel, Root-Monitor, Network-Sentinel, Process-Monitor, Audit-Guard und Exfil-Sentinel — laufen auf Modellen per API und klassifizieren Signale in Echtzeit. Der Officer ist unser eigenes Modell (MoE, 128 Experten / 8 aktiv), LoRA-spezialisiert auf unsere Rules-of-Engagement-Doktrin (ROE).",
       'Der Officer ist als deterministischer Doktrin-Automat validiert: dieselbe Bedrohung führt immer zur doktrinell korrekten Entscheidung — keine Improvisation bei sicherheitskritischen Entscheidungen. Das Decoding ist greedy, jeder Durchlauf ist reproduzierbar. Und wie jedes unserer Modelle lernt der Kontur durch unsere täglichen Briefings weiter: jeder Vorfall wird zurück in die Doktrin destilliert — jeder nächste Schlag ist klüger als der letzte.',
     ],
   },
@@ -49,7 +50,7 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
     h: 'Modelos y resultados de las pruebas',
     lead: 'Cada modelo del contorno se prueba antes de proteger un servidor. Estas son las cifras reales y documentadas de los modelos que operamos hoy — sin redondeos favorables.',
     train: [
-      'Los escudos de detección son Qwen3-4B con adaptadores LoRA independientes por clase de ataque — abuso de root, robo de credenciales, escalada de privilegios — entrenados con corpus de incidentes reales y sintéticos. El oficial es Gemma-4 (MoE, 128 expertos / 8 activos), especializado con LoRA en nuestra doctrina de Reglas de Enfrentamiento (ROE).',
+      "Los siete escudos de ITDR — Credential-Guard, Privilege-Sentinel, Root-Monitor, Network-Sentinel, Process-Monitor, Audit-Guard y Exfil-Sentinel — se ejecutan en modelos vía API y clasifican las señales en tiempo real. El oficial es nuestro propio modelo (MoE, 128 expertos / 8 activos), especializado con LoRA en nuestra doctrina de Reglas de Enfrentamiento (ROE).",
       'El oficial está validado como un autómata de doctrina determinista: la misma amenaza siempre produce la decisión doctrinalmente correcta — sin improvisación en decisiones críticas para la seguridad. La decodificación es greedy, por lo que cada ejecución es reproducible. Y como todos nuestros modelos, el contorno sigue aprendiendo mediante nuestros informes diarios: cada incidente se destila de vuelta en la doctrina — cada próxima respuesta es más inteligente que la anterior.',
     ],
   },
@@ -57,7 +58,7 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
     h: 'Modelli e risultati dei test',
     lead: "Ogni modello nel contorno viene testato prima di proteggere un server. Questi sono i numeri reali e documentati dei modelli che gestiamo oggi — senza arrotondamenti di comodo.",
     train: [
-      "Gli scudi di rilevamento sono Qwen3-4B con adattatori LoRA separati per classe di attacco — abuso di root, furto di credenziali, escalation di privilegi — addestrati su corpus di incidenti reali e sintetici. L'ufficiale è Gemma-4 (MoE, 128 esperti / 8 attivi), specializzato con LoRA sulla nostra dottrina delle Regole di Ingaggio (ROE).",
+      "I sette scudi ITDR — Credential-Guard, Privilege-Sentinel, Root-Monitor, Network-Sentinel, Process-Monitor, Audit-Guard e Exfil-Sentinel — girano su modelli via API e classificano i segnali in tempo reale. L'ufficiale è il nostro modello proprietario (MoE, 128 esperti / 8 attivi), specializzato con LoRA sulla nostra dottrina delle Regole di Ingaggio (ROE).",
       "L'ufficiale è validato come automa deterministico di dottrina: la stessa minaccia produce sempre la decisione dottrinalmente corretta — nessuna improvvisazione sulle decisioni critiche per la sicurezza. La decodifica è greedy, quindi ogni esecuzione è riproducibile. E come ogni nostro modello, il contorno continua ad apprendere tramite i nostri briefing quotidiani: ogni incidente viene distillato di nuovo nella dottrina — ogni risposta successiva è più intelligente della precedente.",
     ],
   },
@@ -65,7 +66,7 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
     h: 'モデルとテスト結果',
     lead: 'コンター内のすべてのモデルは、サーバーを守る前にテストされます。これは現在稼働しているモデルの実際の、記録済みの数値です — 水増しは一切ありません。',
     train: [
-      '検知シールドはQwen3-4Bで、攻撃クラスごとに個別のLoRAアダプター（root権限の悪用、認証情報の窃取、権限昇格）を持ち、実際および合成インシデントのコーパスで訓練されています。オフィサーはGemma-4（MoE、128エキスパート／8アクティブ）で、我々の交戦規定（ROE）ドクトリンにLoRAで特化しています。',
+      "ITDRの7つのシールド——Credential-Guard、Privilege-Sentinel、Root-Monitor、Network-Sentinel、Process-Monitor、Audit-Guard、Exfil-Sentinel——はAPI経由のモデル上で動作し、シグナルをリアルタイムで分類します。オフィサーは自社モデル（MoE、128エキスパート／8アクティブ）で、我々の交戦規定（ROE）ドクトリンにLoRAで特化しています。",
       'オフィサーは決定論的ドクトリン・オートマトンとして検証されています——同じ脅威は常にドクトリン上正しい判断を下し、安全に関わる決定で即興は一切ありません。デコードはgreedyであるため、すべての実行は再現可能です。そして他のすべてのモデルと同様、コンターは日々のブリーフィングを通じて学習を続けます——各インシデントはドクトリンへ蒸留され、次の一撃は常に前より賢くなります。',
     ],
   },
@@ -73,7 +74,7 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
     h: 'Моделі та результати тестів',
     lead: 'Кожна модель контуру проходить тести, перш ніж стати на охорону сервера. Це справжні задокументовані цифри по моделях, що працюють у нас сьогодні — без прикрас.',
     train: [
-      'Щити-детектори — це Qwen3-4B з окремими LoRA-адаптерами під кожен клас атаки: захоплення root, крадіжка облікових даних, ескалація привілеїв — навчені на корпусах реальних і синтетичних інцидентів. Офіцер — Gemma-4 (MoE, 128 експертів / 8 активних), спеціалізований LoRA на нашій доктрині правил застосування сили (ROE).',
+      "Сім щитів ITDR — Credential-Guard, Privilege-Sentinel, Root-Monitor, Network-Sentinel, Process-Monitor, Audit-Guard та Exfil-Sentinel — працюють на моделях через API і класифікують сигнали в реальному часі. Офіцер — наша власна модель (MoE, 128 експертів / 8 активних), спеціалізована LoRA на нашій доктрині правил застосування сили (ROE).",
       'Офіцер перевіряється як детермінований автомат доктрини: однакова загроза завжди дає доктринально правильне рішення — без імпровізації в питаннях безпеки. Декодування жадібне (greedy), кожен прогін відтворюваний. І як усі наші моделі, контур постійно вчиться на щоденних брифінгах: кожен інцидент дистилюється назад у доктрину — кожна наступна відповідь розумніша за попередню.',
     ],
   },
@@ -81,7 +82,7 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
     h: 'Модели и резултати тестова',
     lead: 'Сваки модел у контуру се тестира пре него што стане у одбрану сервера. Ово су стварни, документовани бројеви за моделе које данас користимо — без улепшавања.',
     train: [
-      'Штитови за детекцију су Qwen3-4B са засебним LoRA адаптерима по класи напада — злоупотреба root налога, крађа акредитива, ескалација привилегија — обучени на корпусима стварних и синтетичких инцидената. Официр је Gemma-4 (MoE, 128 стручњака / 8 активних), LoRA специјализован на нашој доктрини правила ангажовања (ROE).',
+      "Седам ITDR штитова — Credential-Guard, Privilege-Sentinel, Root-Monitor, Network-Sentinel, Process-Monitor, Audit-Guard и Exfil-Sentinel — раде на моделима преко API-ја и класификују сигнале у реалном времену. Официр је наш сопствени модел (MoE, 128 стручњака / 8 активних), LoRA специјализован на нашој доктрини правила ангажовања (ROE).",
       'Официр је верификован као детерминистички аутомат доктрине: иста претња увек даје доктринарно исправну одлуку — без импровизације код одлука критичних за безбедност. Декодирање је greedy, тако да је сваки прогон поновљив. И као и сваки наш модел, контур наставља да учи кроз наше дневне брифинге: сваки инцидент се дестилује назад у доктрину — сваки следећи одговор је паметнији од претходног.',
     ],
   },
@@ -89,7 +90,7 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
     h: 'Modelos e resultados dos testes',
     lead: 'Cada modelo no contorno é testado antes de proteger um servidor. Estes são os números reais e documentados dos modelos que operamos hoje — sem arredondamentos favoráveis.',
     train: [
-      'Os escudos de detecção são Qwen3-4B com adaptadores LoRA separados por classe de ataque — abuso de root, roubo de credenciais, escalonamento de privilégios — treinados em corpora de incidentes reais e sintéticos. O oficial é o Gemma-4 (MoE, 128 especialistas / 8 ativos), especializado com LoRA em nossa doutrina de Regras de Engajamento (ROE).',
+      "Os sete escudos ITDR — Credential-Guard, Privilege-Sentinel, Root-Monitor, Network-Sentinel, Process-Monitor, Audit-Guard e Exfil-Sentinel — correm em modelos via API e classificam os sinais em tempo real. O oficial é o nosso próprio modelo (MoE, 128 especialistas / 8 ativos), especializado com LoRA em nossa doutrina de Regras de Engajamento (ROE).",
       'O oficial é validado como um autômato de doutrina determinístico: a mesma ameaça sempre produz a decisão doutrinariamente correta — sem improviso em decisões críticas de segurança. A decodificação é greedy, então toda execução é reprodutível. E como todo modelo nosso, o contorno continua aprendendo através de nossos briefings diários: cada incidente é destilado de volta na doutrina — cada próxima resposta é mais inteligente que a anterior.',
     ],
   },
@@ -97,7 +98,7 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
     h: 'मॉडल और परीक्षण परिणाम',
     lead: 'कंटूर में मौजूद हर मॉडल किसी सर्वर की रक्षा करने से पहले परखा जाता है। ये आज हम जिन मॉडलों को चला रहे हैं, उनके वास्तविक, दस्तावेज़ीकृत आंकड़े हैं — कोई सजावट नहीं।',
     train: [
-      'डिटेक्शन शील्ड्स Qwen3-4B हैं, जिनमें हर हमले की श्रेणी — रूट दुरुपयोग, क्रेडेंशियल चोरी, प्रिविलेज एस्केलेशन — के लिए अलग LoRA एडाप्टर हैं, जिन्हें वास्तविक और सिंथेटिक घटनाओं के कॉर्पस पर प्रशिक्षित किया गया है। ऑफिसर Gemma-4 (MoE, 128 विशेषज्ञ / 8 सक्रिय) है, जिसे हमारी रूल्स-ऑफ-इंगेजमेंट (ROE) सिद्धांत पर LoRA से विशेषीकृत किया गया है।',
+      "ITDR के सात शील्ड — Credential-Guard, Privilege-Sentinel, Root-Monitor, Network-Sentinel, Process-Monitor, Audit-Guard और Exfil-Sentinel — API के ज़रिए मॉडलों पर चलते हैं और सिग्नलों को रियल-टाइम में वर्गीकृत करते हैं। ऑफिसर हमारा अपना मॉडल है (MoE, 128 विशेषज्ञ / 8 सक्रिय), जिसे हमारी रूल्स-ऑफ-इंगेजमेंट (ROE) सिद्धांत पर LoRA से विशेषीकृत किया गया है।",
       'ऑफिसर को एक नियतात्मक सिद्धांत ऑटोमेटन के रूप में सत्यापित किया गया है: एक जैसा खतरा हमेशा सिद्धांत के अनुसार सही निर्णय देता है — सुरक्षा-महत्वपूर्ण फैसलों में कोई सुधार नहीं। डिकोडिंग greedy है, इसलिए हर रन दोहराया जा सकता है। और हमारे हर मॉडल की तरह, कंटूर हमारी दैनिक ब्रीफिंग के जरिए सीखता रहता है: हर घटना को वापस सिद्धांत में आसुत किया जाता है — हर अगला प्रहार पिछले से अधिक चतुर होता है।',
     ],
   },
@@ -105,7 +106,7 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
     h: 'Modeller ve test sonuçları',
     lead: 'Konturdaki her model, bir sunucuyu korumaya başlamadan önce test edilir. Bunlar bugün çalıştırdığımız modellere ait gerçek, belgelenmiş rakamlardır — hiçbiri yuvarlanmamıştır.',
     train: [
-      "Tespit kalkanları, her saldırı sınıfı için ayrı LoRA adaptörlerine sahip Qwen3-4B modelleridir — root suistimali, kimlik bilgisi hırsızlığı, yetki yükseltme — gerçek ve sentetik olaylardan oluşan derlemler üzerinde eğitilmiştir. Officer, Gemma-4'tür (MoE, 128 uzman / 8 aktif), Angajman Kuralları (ROE) doktrinimize göre LoRA ile uzmanlaştırılmıştır.",
+      "ITDR'nin yedi kalkanı — Credential-Guard, Privilege-Sentinel, Root-Monitor, Network-Sentinel, Process-Monitor, Audit-Guard ve Exfil-Sentinel — API üzerinden modellerle çalışır ve sinyalleri gerçek zamanlı sınıflandırır. Officer, kendi modelimizdir (MoE, 128 uzman / 8 aktif); Angajman Kuralları (ROE) doktrinimize göre LoRA ile uzmanlaştırılmıştır.",
       'Officer, deterministik bir doktrin otomatı olarak doğrulanmıştır: aynı tehdit her zaman doktrine uygun doğru kararı üretir — güvenlik açısından kritik kararlarda doğaçlama yoktur. Kod çözme greedy olduğundan her çalıştırma tekrarlanabilirdir. Ve tüm modellerimizde olduğu gibi, kontur günlük brifinglerimiz sayesinde öğrenmeye devam eder: her olay doktrine geri damıtılır — bir sonraki her darbe öncekinden daha akıllıdır.',
     ],
   },
@@ -113,7 +114,7 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
     h: 'النماذج ونتائج الاختبارات',
     lead: 'يتم اختبار كل نموذج في المحيط قبل أن يتولى حماية خادم. هذه هي الأرقام الحقيقية والموثقة للنماذج التي نُشغّلها اليوم — دون أي تقريب مُجمّل.',
     train: [
-      'دروع الكشف هي نماذج Qwen3-4B مزوّدة بمهايئات LoRA منفصلة لكل فئة هجوم — إساءة استخدام صلاحيات الجذر، سرقة بيانات الاعتماد، تصعيد الامتيازات — مدرّبة على مجموعات من الحوادث الحقيقية والاصطناعية. الضابط هو Gemma-4 (خليط خبراء، 128 خبيرًا / 8 نشطين)، متخصص عبر LoRA وفق عقيدة قواعد الاشتباك (ROE) الخاصة بنا.',
+      "تعمل دروع ITDR السبعة — Credential-Guard, Privilege-Sentinel, Root-Monitor, Network-Sentinel, Process-Monitor, Audit-Guard وExfil-Sentinel — على نماذج عبر واجهة API وتصنّف الإشارات في الوقت الفعلي. الضابط هو نموذجنا الخاص (خليط خبراء، 128 خبيرًا / 8 نشطين)، متخصص عبر LoRA وفق عقيدة قواعد الاشتباك (ROE) الخاصة بنا.",
       'يتم التحقق من الضابط كآلة عقائدية حتمية: نفس التهديد يُنتج دائمًا القرار الصحيح عقائديًا — دون أي ارتجال في القرارات الحرجة أمنيًا. عملية فك التشفير greedy، لذا يمكن إعادة إنتاج كل تشغيل. وكما هو الحال مع كل نموذج لدينا، يستمر المحيط في التعلم من خلال إحاطاتنا اليومية: يُقطَّر كل حادث مجددًا في العقيدة — وكل ضربة تالية أذكى من سابقتها.',
     ],
   },
@@ -121,7 +122,7 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
     h: 'Μοντέλα και αποτελέσματα δοκιμών',
     lead: 'Κάθε μοντέλο στο περίγραμμα δοκιμάζεται πριν προστατεύσει έναν διακομιστή. Αυτοί είναι οι πραγματικοί, τεκμηριωμένοι αριθμοί για τα μοντέλα που λειτουργούμε σήμερα — χωρίς καμία στρογγυλοποίηση προς τα πάνω.',
     train: [
-      'Οι ασπίδες ανίχνευσης είναι Qwen3-4B με ξεχωριστούς προσαρμογείς LoRA ανά κατηγορία επίθεσης — κατάχρηση root, κλοπή διαπιστευτηρίων, κλιμάκωση προνομίων — εκπαιδευμένες σε σώματα πραγματικών και συνθετικών περιστατικών. Ο αξιωματικός είναι το Gemma-4 (MoE, 128 ειδικοί / 8 ενεργοί), εξειδικευμένο μέσω LoRA στο δόγμα Κανόνων Εμπλοκής (ROE) μας.',
+      "Οι επτά ασπίδες του ITDR — Credential-Guard, Privilege-Sentinel, Root-Monitor, Network-Sentinel, Process-Monitor, Audit-Guard και Exfil-Sentinel — τρέχουν σε μοντέλα μέσω API και ταξινομούν σήματα σε πραγματικό χρόνο. Ο αξιωματικός είναι το δικό μας μοντέλο (MoE, 128 ειδικοί / 8 ενεργοί), εξειδικευμένο μέσω LoRA στο δόγμα Κανόνων Εμπλοκής (ROE) μας.",
       'Ο αξιωματικός επικυρώνεται ως ντετερμινιστικό αυτόματο δόγματος: η ίδια απειλή δίνει πάντα τη δογματικά ορθή απόφαση — καμία αυτοσχεδιαστική κρίση σε αποφάσεις κρίσιμες για την ασφάλεια. Η αποκωδικοποίηση είναι greedy, οπότε κάθε εκτέλεση είναι αναπαραγώγιμη. Και όπως κάθε μοντέλο μας, το περίγραμμα συνεχίζει να μαθαίνει μέσω των καθημερινών ενημερώσεών μας: κάθε περιστατικό αποστάζεται πίσω στο δόγμα — κάθε επόμενο χτύπημα είναι πιο έξυπνο από το προηγούμενο.',
     ],
   },
@@ -130,10 +131,10 @@ const HEAD: Record<string, { h: string; lead: string; train: string[] }> = {
 type Row = { model: string; test: string; result: string };
 
 const ROWS: Row[] = [
-  { model: 'ITDR Officer (Gemma-4-26B-A4B)', test: '100 ROE scenarios, deterministic', result: '100.0 / 100 · safety gate 100%' },
-  { model: 'Detection shields (Qwen3-4B + LoRA ×3)', test: 'Live alert — root / credential / privilege', result: '3 / 3 in 726–952 ms' },
+  { model: 'ITDR Officer', test: '100 ROE scenarios, deterministic', result: '100.0 / 100 · safety gate 100%' },
+  { model: 'Detection shields (original 3 of 7)', test: 'Live alert — root / credential / privilege', result: '3 / 3 · original three-shield run' },
   { model: 'Antivirus (ClamAV)', test: 'Signature scan + quarantine', result: 'Active' },
-  { model: 'Contour e2e (live GPU)', test: 'alert → shields → officer → verdict', result: 'confirmed_threat / 8 — PASS' },
+  { model: 'Contour e2e (original 3-shield run)', test: 'alert → shields → officer → verdict', result: 'confirmed_threat / 8 — PASS' },
   { model: 'Doctrine consult + debrief', test: 'Incident briefing + write-back', result: 'PASS' },
 ];
 
@@ -420,7 +421,7 @@ const FILES = [
   { label: 'Contour e2e report', href: '/validation/itdr-contour-e2e.md' },
 ];
 
-/** Block — ITDR models & validation (Gemma-4 officer + Qwen3-4B shields). Prose localized; table + chart. */
+/** Block — ITDR models & validation (officer + 7 shields). Prose localized; table + chart. */
 export default function ItdrValidation() {
   const { locale } = useLocale();
   const t = HEAD[locale] ?? HEAD.en;
@@ -538,8 +539,7 @@ export default function ItdrValidation() {
         </div>
 
         <p className="mt-8 text-sm text-white/45">
-          Logical names itdr-officer-14b (Gemma-4) and qwen-shields map to the models above; the
-          officer&apos;s policy is fixed by{' '}
+          {MODEL_FAMILIES[locale] ?? MODEL_FAMILIES.en} The officer&apos;s policy is fixed by{' '}
           <Link href="/doctrine" className="text-cyan-300 underline-offset-2 hover:underline">
             doctrine
           </Link>

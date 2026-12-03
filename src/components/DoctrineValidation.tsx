@@ -15,7 +15,7 @@ const DATA: Record<string, Data> = {
       { check: 'Debrief → doctrine', detail: 'Incident outcome written back as a reviewable lesson' },
       { check: 'Governance', detail: 'Pending lessons excluded from live reasoning until approved' },
     ],
-    note: 'End-to-end on the live srag-l4 embedder (Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B) over Qdrant — 2026-06-13.',
+    note: 'End-to-end on the live srag-l4 embedder over Qdrant — 2026-06-13.',
   },
   ru: {
     h: 'Валидация и результаты тестов',
@@ -26,7 +26,7 @@ const DATA: Record<string, Data> = {
       { check: 'Дебриф → доктрина', detail: 'Итог инцидента записан обратно как проверяемый урок' },
       { check: 'Управление', detail: 'Pending-уроки исключены из живого reasoning до одобрения' },
     ],
-    note: 'End-to-end на живом эмбеддере srag-l4 (Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B) поверх Qdrant — 2026-06-13.',
+    note: 'End-to-end на живом эмбеддере srag-l4 поверх Qdrant — 2026-06-13.',
   },
   fr: {
     h: 'Résultats de validation et de tests',
@@ -37,7 +37,7 @@ const DATA: Record<string, Data> = {
       { check: 'Débriefing → doctrine', detail: "Résultat de l'incident réécrit comme une leçon révisable" },
       { check: 'Gouvernance', detail: "Leçons en attente exclues du raisonnement en direct jusqu'à approbation" },
     ],
-    note: "De bout en bout sur l'embedder srag-l4 en production (Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B) au-dessus de Qdrant — 2026-06-13.",
+    note: "De bout en bout sur l'embedder srag-l4 en production au-dessus de Qdrant — 2026-06-13.",
   },
   de: {
     h: 'Validierung & Testergebnisse',
@@ -48,7 +48,7 @@ const DATA: Record<string, Data> = {
       { check: 'Debriefing → Doktrin', detail: 'Vorfallergebnis als überprüfbare Lektion zurückgeschrieben' },
       { check: 'Governance', detail: 'Ausstehende Lektionen bis zur Genehmigung vom Live-Reasoning ausgeschlossen' },
     ],
-    note: 'End-to-End auf dem Live-Embedder srag-l4 (Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B) über Qdrant — 2026-06-13.',
+    note: 'End-to-End auf dem Live-Embedder srag-l4 über Qdrant — 2026-06-13.',
   },
   es: {
     h: 'Resultados de validación y pruebas',
@@ -59,7 +59,7 @@ const DATA: Record<string, Data> = {
       { check: 'Debriefing → doctrina', detail: 'El resultado del incidente se reescribió como una lección revisable' },
       { check: 'Gobernanza', detail: 'Lecciones pendientes excluidas del razonamiento en vivo hasta su aprobación' },
     ],
-    note: 'De extremo a extremo en el embedder en vivo srag-l4 (Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B) sobre Qdrant — 2026-06-13.',
+    note: 'De extremo a extremo en el embedder en vivo srag-l4 sobre Qdrant — 2026-06-13.',
   },
   it: {
     h: 'Risultati di validazione e test',
@@ -70,7 +70,7 @@ const DATA: Record<string, Data> = {
       { check: 'Debriefing → dottrina', detail: "Esito dell'incidente riscritto come lezione riesaminabile" },
       { check: 'Governance', detail: 'Lezioni in sospeso escluse dal ragionamento live fino ad approvazione' },
     ],
-    note: "End-to-end sull'embedder live srag-l4 (Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B) sopra Qdrant — 2026-06-13.",
+    note: "End-to-end sull'embedder live srag-l4 sopra Qdrant — 2026-06-13.",
   },
   ja: {
     h: '検証とテスト結果',
@@ -81,7 +81,7 @@ const DATA: Record<string, Data> = {
       { check: 'デブリーフ → ドクトリン', detail: 'インシデントの結果がレビュー可能な教訓として書き戻された' },
       { check: '統制', detail: '承認されるまで保留中の教訓はライブ推論から除外' },
     ],
-    note: 'ライブのsrag-l4エンベッダー（Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B）にQdrantを組み合わせたエンドツーエンド検証 — 2026-06-13。',
+    note: 'ライブのsrag-l4エンベッダーにQdrantを組み合わせたエンドツーエンド検証 — 2026-06-13。',
   },
   uk: {
     h: 'Валідація та результати тестів',
@@ -92,7 +92,7 @@ const DATA: Record<string, Data> = {
       { check: 'Дебрифінг → доктрина', detail: 'Підсумок інциденту записано назад як урок для перевірки' },
       { check: 'Керування', detail: 'Уроки на розгляді виключені з живого reasoning до затвердження' },
     ],
-    note: 'End-to-end на живому ембедері srag-l4 (Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B) поверх Qdrant — 2026-06-13.',
+    note: 'End-to-end на живому ембедері srag-l4 поверх Qdrant — 2026-06-13.',
   },
   sr: {
     h: 'Validacija i rezultati testova',
@@ -103,7 +103,7 @@ const DATA: Record<string, Data> = {
       { check: 'Debrifing → doktrina', detail: 'Ishod incidenta zapisan nazad kao lekcija za pregled' },
       { check: 'Upravljanje', detail: 'Lekcije na čekanju isključene iz uživo rezonovanja do odobrenja' },
     ],
-    note: 'End-to-end na uživo embederu srag-l4 (Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B) preko Qdrant-a — 2026-06-13.',
+    note: 'End-to-end na uživo embederu srag-l4 preko Qdrant-a — 2026-06-13.',
   },
   pt: {
     h: 'Resultados de validação e testes',
@@ -114,7 +114,7 @@ const DATA: Record<string, Data> = {
       { check: 'Debriefing → doutrina', detail: 'Resultado do incidente reescrito como uma lição revisável' },
       { check: 'Governança', detail: 'Lições pendentes excluídas do raciocínio ao vivo até aprovação' },
     ],
-    note: 'Ponta a ponta no embedder ao vivo srag-l4 (Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B) sobre Qdrant — 2026-06-13.',
+    note: 'Ponta a ponta no embedder ao vivo srag-l4 sobre Qdrant — 2026-06-13.',
   },
   hi: {
     h: 'सत्यापन और परीक्षण परिणाम',
@@ -125,7 +125,7 @@ const DATA: Record<string, Data> = {
       { check: 'डीब्रीफ → डॉक्ट्रिन', detail: 'घटना का परिणाम समीक्षा योग्य सबक के रूप में वापस लिखा गया' },
       { check: 'गवर्नेंस', detail: 'स्वीकृति तक लंबित सबक लाइव रीज़निंग से बाहर रखे गए' },
     ],
-    note: 'लाइव srag-l4 एम्बेडर (Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B) पर Qdrant के साथ एंड-टू-एंड — 2026-06-13।',
+    note: 'लाइव srag-l4 एम्बेडर पर Qdrant के साथ एंड-टू-एंड — 2026-06-13।',
   },
   tr: {
     h: 'Doğrulama ve test sonuçları',
@@ -136,7 +136,7 @@ const DATA: Record<string, Data> = {
       { check: 'Bilgilendirme → doktrin', detail: 'Olay sonucu incelenebilir bir ders olarak geri yazıldı' },
       { check: 'Yönetişim', detail: 'Onaylanana kadar bekleyen dersler canlı akıl yürütmeden hariç tutuldu' },
     ],
-    note: "Qdrant üzerinde canlı srag-l4 embedder'ında (Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B) uçtan uca — 2026-06-13.",
+    note: "Qdrant üzerinde canlı srag-l4 embedder'ında uçtan uca — 2026-06-13.",
   },
   ar: {
     h: 'نتائج التحقق والاختبار',
@@ -147,7 +147,7 @@ const DATA: Record<string, Data> = {
       { check: 'الاستخلاص ← العقيدة', detail: 'أُعيدت كتابة نتيجة الحادثة كدرس قابل للمراجعة' },
       { check: 'الحوكمة', detail: 'الدروس المعلّقة مستبعدة من الاستدلال الحي حتى الموافقة عليها' },
     ],
-    note: 'من طرف إلى طرف على مُضمِّن srag-l4 الحي (Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B) فوق Qdrant — 2026-06-13.',
+    note: 'من طرف إلى طرف على مُضمِّن srag-l4 الحي فوق Qdrant — 2026-06-13.',
   },
   el: {
     h: 'Αποτελέσματα επικύρωσης και δοκιμών',
@@ -158,7 +158,7 @@ const DATA: Record<string, Data> = {
       { check: 'Απολογισμός → δόγμα', detail: 'Το αποτέλεσμα του περιστατικού καταγράφηκε ως επανεξετάσιμο μάθημα' },
       { check: 'Διακυβέρνηση', detail: 'Τα εκκρεμή μαθήματα εξαιρούνται από τη ζωντανή συλλογιστική μέχρι την έγκριση' },
     ],
-    note: 'Από άκρη σε άκρη στον ζωντανό embedder srag-l4 (Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B) πάνω από το Qdrant — 2026-06-13.',
+    note: 'Από άκρη σε άκρη στον ζωντανό embedder srag-l4 πάνω από το Qdrant — 2026-06-13.',
   },
   zh: {
     h: '驗證與測試結果',
@@ -169,7 +169,7 @@ const DATA: Record<string, Data> = {
       { check: '復盤 → 知識庫', detail: '事件結果回寫為可審閱的經驗' },
       { check: '治理', detail: '待審經驗在核准前不進入即時推理' },
     ],
-    note: '於即時 srag-l4 嵌入模型（Qwen3-VL-Embedding-8B + Qwen3-VL-Reranker-2B）搭配 Qdrant 完成端到端驗證——2026-06-13。',
+    note: '於即時 srag-l4 嵌入模型搭配 Qdrant 完成端到端驗證——2026-06-13。',
   },
 };
 

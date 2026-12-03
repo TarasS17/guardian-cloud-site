@@ -70,11 +70,7 @@ export default function ItdrContourMap() {
   const { locale } = useLocale();
   const t = HEAD[locale] ?? HEAD.en;
 
-  const shields = [
-    { cx: 180, color: '#fb7185', title: 'Root-abuse shield' },
-    { cx: 410, color: '#f59e0b', title: 'Credential shield' },
-    { cx: 640, color: '#a855f7', title: 'Privilege shield' },
-  ];
+  const shields = [{ cx: 410, color: '#fb7185', title: '7 detection shields' }];
 
   return (
     <section className="border-b border-white/5 py-16">
@@ -108,12 +104,12 @@ export default function ItdrContourMap() {
 
             {/* shields */}
             {shields.map((s) => (
-              <SvgNode key={s.title} cx={s.cx} cy={90} w={188} h={56} color={s.color} title={s.title} />
+              <SvgNode key={s.title} cx={s.cx} cy={90} w={520} h={56} color={s.color} title={s.title} sub="Credential · Privilege · Root · Network · Process · Audit · Exfil" />
             ))}
             {/* antivirus */}
             <SvgNode cx={880} cy={90} w={184} h={56} color="#34d399" title="Antivirus" sub="ClamAV · quarantine" />
             {/* officer */}
-            <SvgNode cx={480} cy={270} w={262} h={86} color="#22d3ee" title="ITDR Officer" sub="Gemma-4 · ROE doctrine" big />
+            <SvgNode cx={480} cy={270} w={262} h={86} color="#22d3ee" title="ITDR Officer" sub="ROE doctrine" big />
             {/* doctrine */}
             <SvgNode cx={140} cy={270} w={208} h={72} color="#38bdf8" title="Doctrine" sub="ROE · playbooks · intel" />
             {/* response row */}

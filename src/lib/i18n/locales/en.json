@@ -377,7 +377,7 @@
             "Banks and financial institutions",
             "Data centers and hosting providers",
             "Government organizations",
-            "Companies with closed networks"
+            "Companies that need our module inside their own perimeter"
           ],
           "paymentModel": [
             "Initial setup: $3,000 (one-time)",
@@ -386,7 +386,7 @@
           "includes": [
             "Everything from Large Companies plan",
             "Installation on your servers (full isolation)",
-            "Air-gapped operation (offline)",
+            "Our module inside your own perimeter",
             "Your logo instead of ours (white-label)",
             "AI tuning specifically for your company"
           ],

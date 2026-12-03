@@ -99,7 +99,7 @@ const DATA: Record<string, Data> = {
   },
 };
 
-const FLOW = ['Query · intent', 'Embed · Qwen3-VL-Embedding-8B · 1024-dim', 'Rerank · Qwen3-VL-Reranker-2B', 'Top-K → prompt'];
+const FLOW = ['Query · intent', 'Embed · 1024-dim', 'Rerank', 'Top-K → prompt'];
 
 export default function DoctrineRetrieval() {
   const { locale } = useLocale();

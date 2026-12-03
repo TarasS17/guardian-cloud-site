@@ -377,7 +377,7 @@
             "Bankalar ve finans kuruluşları",
             "Veri merkezleri ve barındırma sağlayıcıları",
             "Devlet kurumları",
-            "Kapalı ağlara sahip şirketler"
+            "Modülümüzü kendi çevresinin içinde isteyen şirketler"
           ],
           "paymentModel": [
             "İlk kurulum: 3.000$ (tek seferlik)",
@@ -386,7 +386,7 @@
           "includes": [
             "Large Companies planındaki her şey",
             "Kendi sunucularınıza kurulum (tam izolasyon)",
-            "Hava boşluklu (air-gapped) çalışma (çevrimdışı)",
+            "Modülümüz çevrenizin içinde",
             "Bizimki yerine kendi logonuz (white-label)",
             "Şirketinize özel yapay zeka ayarı"
           ],

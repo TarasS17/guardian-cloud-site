@@ -377,7 +377,7 @@
             "Banche e istituti finanziari",
             "Data center e provider di hosting",
             "Organizzazioni governative",
-            "Aziende con reti chiuse"
+            "Aziende che vogliono il nostro modulo nel proprio perimetro"
           ],
           "paymentModel": [
             "Configurazione iniziale: $3.000 (una tantum)",
@@ -386,7 +386,7 @@
           "includes": [
             "Tutto dal piano Large Companies",
             "Installazione sui tuoi server (isolamento completo)",
-            "Funzionamento air-gapped (offline)",
+            "Il nostro modulo all'interno del vostro perimetro",
             "Il tuo logo al posto del nostro (white-label)",
             "Ottimizzazione AI specifica per la tua azienda"
           ],

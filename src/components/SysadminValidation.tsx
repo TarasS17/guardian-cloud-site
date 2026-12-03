@@ -232,7 +232,7 @@ const FILES = [
   { label: 'Summary', href: '/validation/specs-summary.md' },
 ];
 
-/** Block — Sysadmin models & validation (current Qwen3-30B fleet). Prose localized; table + chart. */
+/** Block — Sysadmin models & validation (current fleet). Prose localized; table + chart. */
 export default function SysadminValidation() {
   const { locale } = useLocale();
   const t = HEAD[locale] ?? HEAD.en;
@@ -349,16 +349,14 @@ export default function SysadminValidation() {
         </div>
 
         <p className="mt-8 text-sm text-white/45">
-          Current fleet: Qwen3-Coder-30B specialists and a Qwen3-30B reasoning officer (AWQ). The AWS
-          specialist is being retrained on a corrected dataset; its number lands here once measured.
+          The AWS specialist is being retrained on a corrected dataset; its number lands here once measured.
         </p>
         <p className="mt-2 text-sm text-white/45">
-          For closed, on-prem data centers, the{' '}
+          For on-prem deployments, the{' '}
           <Link href="/billing" className="text-cyan-300 underline-offset-2 hover:underline">
             Enterprise tier
           </Link>{' '}
-          runs a lightweight model fleet entirely on local hardware — validated at 100% across 400
-          scenarios.
+          places our module inside your own perimeter.
         </p>
       </div>
     </section>
