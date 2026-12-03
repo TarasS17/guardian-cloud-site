@@ -34,7 +34,8 @@ export async function POST(request: NextRequest) {
     for (const [k, v] of Object.entries(raw ?? {})) formData[k] = esc(v);
     // Заявка на тестирование α-Cloud (владелец 03.12): 5 обязательных полей → info@alfa-can.com.
     if (raw && raw.testRequest === true) {
-      const field = (k: string) => (typeof raw[k] === 'string' ? (raw[k] as string).trim() : '');
+      // Управляющие символы (переводы строк и т. п.) — в пробел: ни в тему письма, ни в заголовки они не попадают.
+      const field = (k: string) => (typeof raw[k] === 'string' ? (raw[k] as string).replace(/[\u0000-\u001f\u007f]+/g, ' ').trim() : '');
       // Honeypot: бот заполнил скрытое поле — молча «успех», письмо не шлём.
       if (field('hp')) return NextResponse.json({ success: true }, { status: 200 });
       const ip = (request.headers.get('x-forwarded-for') || '').split(',')[0].trim() || 'unknown';
@@ -64,7 +65,7 @@ export async function POST(request: NextRequest) {
         from: MAIL_FROM,
         to: 'info@alfa-can.com',
         replyTo: email,
-        subject: `α-Cloud — заявка на тестирование: ${esc(company)}`,
+        subject: `α-Cloud — заявка на тестирование: ${company}`,
         html: `<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="font-family:Arial,sans-serif;color:#333">
           <div style="background:#2563eb;color:#fff;padding:16px"><h2 style="margin:0">α-Cloud — заявка на тестирование</h2></div>
           <div style="padding:16px">
