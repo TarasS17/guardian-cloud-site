@@ -109,7 +109,7 @@ export default function CloudHero() {
   return (
     <VideoBackground videoSrc="/videos/cloud_h.mp4" loop={false} className="flex min-h-[62vh] items-center">
       <div className="container mx-auto px-4 py-20 text-center">
-        <h1 className="gradient-text mb-5 text-5xl font-bold md:text-7xl">Guardian Cloud</h1>
+        <h1 className="gradient-text mb-5 text-5xl font-bold md:text-7xl">α-Cloud</h1>
         <p className="mx-auto mb-4 max-w-3xl text-2xl font-semibold text-cyan-300">{t.sub}</p>
         <p className="mx-auto mb-10 max-w-3xl text-lg text-white/80">{t.body}</p>
         <div className="flex flex-col justify-center gap-4 sm:flex-row">

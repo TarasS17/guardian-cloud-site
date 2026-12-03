@@ -160,7 +160,7 @@ export default function WaitlistForm({
                 company: company.trim(),
                 country: country.trim(),
                 launchLead: 'cloud-2026-12-10',
-                businessSphere: 'α-Cloud (Guardian Cloud) — launch 10.12.2026, personal invitation to test',
+                businessSphere: 'α-Cloud (α-Cloud) — launch 10.12.2026, personal invitation to test',
               }
             : {
                 firstName: name.trim() || email.split('@')[0],

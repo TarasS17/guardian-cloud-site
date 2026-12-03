@@ -22,7 +22,7 @@ const DATA: Record<string, Data> = {
       { big: 'Seconds', sub: 'to detect and act' },
     ],
     thHuman: 'Traditional team',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['Coverage', '8 hours, shifts, night gaps', '24/7/365, no breaks'],
       ['Response', 'minutes to hours', 'seconds to minutes'],
@@ -46,7 +46,7 @@ const DATA: Record<string, Data> = {
       { big: 'Секунды', sub: 'на реакцию' },
     ],
     thHuman: 'Традиционная команда',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['Покрытие', '8 часов, дежурства, ночные дыры', '24/7/365, без перерывов'],
       ['Реакция', 'минуты–часы', 'секунды–минуты'],
@@ -70,7 +70,7 @@ const DATA: Record<string, Data> = {
       { big: '數秒', sub: '完成偵測與行動' },
     ],
     thHuman: '傳統團隊',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['覆蓋時間', '每天 8 小時、輪班、夜間空窗', '全年無休 24/7，無中斷'],
       ['反應速度', '數分鐘至數小時', '數秒至數分鐘'],
@@ -94,7 +94,7 @@ const DATA: Record<string, Data> = {
       { big: 'Secondes', sub: 'pour détecter et agir' },
     ],
     thHuman: 'Équipe traditionnelle',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['Couverture', '8 heures, roulements, trous nocturnes', '24/7/365, sans interruption'],
       ['Réaction', 'minutes à heures', 'secondes à minutes'],
@@ -118,7 +118,7 @@ const DATA: Record<string, Data> = {
       { big: 'Sekunden', sub: 'bis Erkennung und Reaktion' },
     ],
     thHuman: 'Traditionelles Team',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['Abdeckung', '8 Stunden, Schichten, Nachtlücken', '24/7/365, ohne Pausen'],
       ['Reaktion', 'Minuten bis Stunden', 'Sekunden bis Minuten'],
@@ -142,7 +142,7 @@ const DATA: Record<string, Data> = {
       { big: 'Segundos', sub: 'para detectar y actuar' },
     ],
     thHuman: 'Equipo tradicional',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['Cobertura', '8 horas, turnos, huecos nocturnos', '24/7/365, sin interrupciones'],
       ['Respuesta', 'minutos a horas', 'segundos a minutos'],
@@ -166,7 +166,7 @@ const DATA: Record<string, Data> = {
       { big: 'Secondi', sub: 'per rilevare e agire' },
     ],
     thHuman: 'Team tradizionale',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['Copertura', '8 ore, turni, vuoti notturni', '24/7/365, senza interruzioni'],
       ['Reazione', 'da minuti a ore', 'da secondi a minuti'],
@@ -190,7 +190,7 @@ const DATA: Record<string, Data> = {
       { big: '数秒', sub: '検知から対応まで' },
     ],
     thHuman: '従来のチーム',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['対応時間', '1日8時間、シフト制、夜間の空白', '24時間365日、休みなし'],
       ['対応速度', '数分〜数時間', '数秒〜数分'],
@@ -214,7 +214,7 @@ const DATA: Record<string, Data> = {
       { big: 'Секунди', sub: 'на виявлення та реакцію' },
     ],
     thHuman: 'Традиційна команда',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['Покриття', '8 годин, чергування, нічні прогалини', '24/7/365, без перерв'],
       ['Реакція', 'хвилини–години', 'секунди–хвилини'],
@@ -238,7 +238,7 @@ const DATA: Record<string, Data> = {
       { big: 'Sekunde', sub: 'za detekciju i reakciju' },
     ],
     thHuman: 'Tradicionalni tim',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['Pokrivenost', '8 sati, smene, noćne praznine', '24/7/365, bez prekida'],
       ['Reakcija', 'minuti do sati', 'sekunde do minuta'],
@@ -262,7 +262,7 @@ const DATA: Record<string, Data> = {
       { big: 'Segundos', sub: 'para detetar e agir' },
     ],
     thHuman: 'Equipa tradicional',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['Cobertura', '8 horas, turnos, falhas noturnas', '24/7/365, sem interrupções'],
       ['Resposta', 'minutos a horas', 'segundos a minutos'],
@@ -286,7 +286,7 @@ const DATA: Record<string, Data> = {
       { big: 'सेकंड', sub: 'पहचान और कार्रवाई में' },
     ],
     thHuman: 'पारंपरिक टीम',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['कवरेज', '8 घंटे, शिफ्ट, रात के अंतराल', '24/7/365, बिना रुकावट'],
       ['प्रतिक्रिया', 'मिनटों से घंटों तक', 'सेकंड से मिनटों तक'],
@@ -310,7 +310,7 @@ const DATA: Record<string, Data> = {
       { big: 'Saniyeler', sub: 'içinde tespit ve müdahale' },
     ],
     thHuman: 'Geleneksel ekip',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['Kapsam', '8 saat, vardiyalar, gece boşlukları', '24/7/365, kesintisiz'],
       ['Tepki süresi', 'dakikalar–saatler', 'saniyeler–dakikalar'],
@@ -334,7 +334,7 @@ const DATA: Record<string, Data> = {
       { big: 'ثوانٍ', sub: 'للكشف والتصرف' },
     ],
     thHuman: 'فريق تقليدي',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['التغطية', '8 ساعات، نوبات، فجوات ليلية', '24/7/365، بلا انقطاع'],
       ['الاستجابة', 'دقائق إلى ساعات', 'ثوانٍ إلى دقائق'],
@@ -358,7 +358,7 @@ const DATA: Record<string, Data> = {
       { big: 'Δευτερόλεπτα', sub: 'για εντοπισμό και δράση' },
     ],
     thHuman: 'Παραδοσιακή ομάδα',
-    thPlatform: 'Guardian Cloud',
+    thPlatform: 'α-Cloud',
     rows: [
       ['Κάλυψη', '8 ώρες, βάρδιες, νυχτερινά κενά', '24/7/365, χωρίς διακοπές'],
       ['Απόκριση', 'λεπτά έως ώρες', 'δευτερόλεπτα έως λεπτά'],

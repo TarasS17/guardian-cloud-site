@@ -83,7 +83,7 @@ export async function POST(request: NextRequest) {
         </head>
         <body>
           <div class="header">
-            <h1>${isLaunchLead ? '🚀 Лид α-Cloud (Guardian Cloud) — запуск 10.12.2026' : '🤖 Новый лид из чат-бота GuardianAI'}</h1>
+            <h1>${isLaunchLead ? '🚀 Лид α-Cloud (α-Cloud) — запуск 10.12.2026' : '🤖 Новый лид из чат-бота GuardianAI'}</h1>
           </div>
           <div class="content">
             <div class="field">

@@ -12,7 +12,7 @@ export default function ContactPage() {
     email: '',
     company: '',
     phone: '',
-    product: 'Guardian Cloud',
+    product: 'α-Cloud',
     message: '',
     consent: false,
   });
@@ -42,7 +42,7 @@ export default function ContactPage() {
           email: '',
           company: '',
           phone: '',
-          product: 'Guardian Cloud',
+          product: 'α-Cloud',
           message: '',
           consent: false,
         });
@@ -205,7 +205,7 @@ export default function ContactPage() {
                 onChange={handleChange}
                 className="w-full bg-gray-800 border border-gray-700 text-white px-4 py-3 rounded-lg focus:outline-none focus:border-cyan-500 transition-colors"
               >
-                <option value="Guardian Cloud">Guardian Cloud</option>
+                <option value="α-Cloud">α-Cloud</option>
                 <option value="ALFACAN α-Team">ALFACAN α-Team</option>
                 <option value="Both">
                   {locale === 'ru' ? 'Оба продукта' : locale === 'zh' ? '两种产品' : 'Both Products'}

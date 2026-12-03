@@ -9,7 +9,7 @@ export interface ModuleCardProps {
   points?: string[];
 }
 
-/** Module tile on the Guardian Cloud hub. Mirrors the home-page card style. */
+/** Module tile on the α-Cloud hub. Mirrors the home-page card style. */
 export default function ModuleCard({ title, tagline, href, status, points = [] }: ModuleCardProps) {
   return (
     <Link

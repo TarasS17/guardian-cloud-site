@@ -4,10 +4,9 @@ import ItdrContourMap from '@/components/ItdrContourMap';
 import ItdrValidation from '@/components/ItdrValidation';
 import ItdrHowItWorks from '@/components/ItdrHowItWorks';
 import ItdrAdvantages from '@/components/ItdrAdvantages';
-import LaunchBanner from '@/components/LaunchBanner';
 
 export const metadata = {
-  title: 'Guardian Cloud — ITDR',
+  title: 'α-Cloud — ITDR',
   description:
     'Intrusion-threat detection & response with malware defense: detection shields, an AI officer under strict rules of engagement, doctrine and a learning debrief loop — validated on live GPU models.',
 };
@@ -21,7 +20,6 @@ export default function ItdrPage() {
       <ItdrValidation />
       <ItdrHowItWorks />
       <ItdrAdvantages />
-      <LaunchBanner />
     </div>
   );
 }

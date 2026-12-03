@@ -18,15 +18,15 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Guardian Cloud — Autonomous AI for Systems Where Error is Unacceptable',
-  description: 'Guardian Cloud: complete automation of system administration and cybersecurity for any cloud service or closed data centre, by ALFACAN DEFENCE GROUP. Zero human factor, 24/7 protection.',
+  title: 'α-Cloud — Autonomous AI for Systems Where Error is Unacceptable',
+  description: 'α-Cloud: complete automation of system administration and cybersecurity for any cloud service or on-premise data centre, by ALFACAN DEFENCE GROUP. Zero human factor, 24/7 protection.',
   keywords: 'AI, cybersecurity, cloud monitoring, ALFACAN Defence Group, DevOps, system administration, ITDR',
   metadataBase: new URL('https://guardian.alfa-can.com'),
   openGraph: {
-    title: 'Guardian Cloud — Autonomous AI for Systems Where Error is Unacceptable',
-    description: 'Complete automation of system administration and cybersecurity for any cloud service or closed data centre. Zero human factor, 24/7 protection.',
+    title: 'α-Cloud — Autonomous AI for Systems Where Error is Unacceptable',
+    description: 'Complete automation of system administration and cybersecurity for any cloud service or on-premise data centre. Zero human factor, 24/7 protection.',
     url: 'https://guardian.alfa-can.com',
-    siteName: 'Guardian Cloud',
+    siteName: 'α-Cloud',
     type: 'website',
     images: [
       {
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Guardian Cloud — Autonomous AI for Systems Where Error is Unacceptable',
-    description: 'Complete automation of system administration and cybersecurity for any cloud service or closed data centre.',
+    title: 'α-Cloud — Autonomous AI for Systems Where Error is Unacceptable',
+    description: 'Complete automation of system administration and cybersecurity for any cloud service or on-premise data centre.',
     images: ['/og-image.jpg'],
   },
   robots: {
@@ -71,8 +71,8 @@ export default function RootLayout({
         <SchemaOrg
           type="Organization"
           data={{
-            name: 'Guardian Cloud',
-            description: 'Complete automation of system administration and cybersecurity for any cloud service or closed data centre',
+            name: 'α-Cloud',
+            description: 'Complete automation of system administration and cybersecurity for any cloud service or on-premise data centre',
             url: 'https://guardian.alfa-can.com',
             logo: 'https://guardian.alfa-can.com/logo.png',
             sameAs: ['https://www.linkedin.com/showcase/110323953/'],

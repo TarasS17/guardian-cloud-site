@@ -31,7 +31,7 @@
       "intro": "Die ersten Plattformen, die wir geschaffen haben, sind für den verwundbarsten Unternehmensbereich konzipiert: die Cloud-Infrastruktur.",
       "presenting": "Erlauben Sie uns, zwei Plattformen vorzustellen:",
       "guardian_cloud": {
-        "name": "Guardian Cloud",
+        "name": "α-Cloud",
         "subtitle": "Infrastructure Intelligence",
         "description": "Eine Plattform für die vollständige Automatisierung der Systemadministration und Cybersicherheit jedes Cloud-Dienstes oder geschlossenen Rechenzentrums. Null menschlicher Faktor, 24/7-Schutz für Systeme, in denen ein Fehler nicht hinnehmbar ist.",
         "cta": "mehr erfahren",
@@ -40,7 +40,7 @@
       "mercanon": {
         "name": "ALFACAN α-Team",
         "subtitle": "Operational Intelligence",
-        "description": "Eine Plattform zur Automatisierung aller Prozesse in E-Commerce-Shops jeder Größe, in der die Funktionen von Managern von autonomen neuronalen Netzwerk-Ingenieuren übernommen werden, mit der vollständigen Funktionalität von Guardian Cloud im Innern für den unterbrechungsfreien Betrieb Ihrer Handelsplattform.",
+        "description": "Eine Plattform zur Automatisierung aller Prozesse in E-Commerce-Shops jeder Größe, in der die Funktionen von Managern von autonomen neuronalen Netzwerk-Ingenieuren übernommen werden, mit der vollständigen Funktionalität von α-Cloud im Innern für den unterbrechungsfreien Betrieb Ihrer Handelsplattform.",
         "cta": "mehr erfahren",
         "cta_url": "https://alfa-can.com/alfa-team"
       }
@@ -152,9 +152,9 @@
   },
   "cloud": {
     "hero": {
-      "title": "Guardian Cloud",
+      "title": "α-Cloud",
       "subtitle": "Ihr 24/7-Assistent, der nie müde wird",
-      "description": "Stellen Sie sich vor, Sie hätten einen zuverlässigen Assistenten, der rund um die Uhr all Ihre Server und Systeme überwacht. Er erkennt Probleme, bevor sie kritisch werden, und löst sie automatisch. Das ist Guardian Cloud."
+      "description": "Stellen Sie sich vor, Sie hätten einen zuverlässigen Assistenten, der rund um die Uhr all Ihre Server und Systeme überwacht. Er erkennt Probleme, bevor sie kritisch werden, und löst sie automatisch. Das ist α-Cloud."
     },
     "problems": {
       "title": "Vertraute Probleme?",
@@ -190,17 +190,17 @@
       "cta": "Es gibt eine Lösung!"
     },
     "howItWorks": {
-      "title": "So funktioniert Guardian Cloud",
+      "title": "So funktioniert α-Cloud",
       "subtitle": "Drei einfache Schritte zur Ruhe",
       "step1": {
         "title": "Schritt 1: Installation (einfach und schnell)",
         "whatToDo": "Installieren Sie einen kleinen Agenten auf Ihren Servern. Dauert 5 Minuten. Leichtgewichtig und ressourcenschonend.",
         "whatItLooksLike": "Ein Befehl im Terminal – fertig. Oder über Docker. Nicht technisch versiert? Wir helfen in 15 Minuten.",
-        "whatHappensNext": "Der Agent beginnt, Systemdaten zu sammeln und an Guardian Cloud zu senden."
+        "whatHappensNext": "Der Agent beginnt, Systemdaten zu sammeln und an α-Cloud zu senden."
       },
       "step2": {
         "title": "Schritt 2: Analyse (KI in Aktion)",
-        "whatHappens": "Guardian Cloud analysiert Logs, Fehler, Leistung und Sicherheit mithilfe von KI.",
+        "whatHappens": "α-Cloud analysiert Logs, Fehler, Leistung und Sicherheit mithilfe von KI.",
         "howItWorks": [
           "Die KI lernt, was für Ihr System normal ist",
           "Sie bemerkt, wenn etwas schiefläuft",
@@ -211,7 +211,7 @@
       },
       "step3": {
         "title": "Schritt 3: Automatische Behebung (kein Mensch nötig)",
-        "whatHappens": "Wenn ein Problem erkannt wird, behebt Guardian Cloud es automatisch nach Ihren Regeln.",
+        "whatHappens": "Wenn ein Problem erkannt wird, behebt α-Cloud es automatisch nach Ihren Regeln.",
         "examples": [
           "Dienst abgestürzt? Guardian startet ihn neu.",
           "Festplatte voll? Guardian bereinigt alte Dateien.",
@@ -222,10 +222,10 @@
       }
     },
     "capabilities": {
-      "title": "Was Guardian Cloud kann",
+      "title": "Was α-Cloud kann",
       "monitoring": {
         "title": "24/7-Überwachung",
-        "description": "Guardian Cloud schläft nie. Es überwacht Ihre Systeme rund um die Uhr, 7 Tage die Woche. Selbst wenn Ihr gesamtes Team schläft, arbeitet Guardian und schützt Ihr Geschäft.",
+        "description": "α-Cloud schläft nie. Es überwacht Ihre Systeme rund um die Uhr, 7 Tage die Woche. Selbst wenn Ihr gesamtes Team schläft, arbeitet Guardian und schützt Ihr Geschäft.",
         "benefits": [
           "Probleme werden sofort erkannt",
           "Sie erhalten Benachrichtigungen über Slack oder E-Mail",
@@ -245,7 +245,7 @@
       },
       "security": {
         "title": "Erkennung von Sicherheitsbedrohungen",
-        "description": "Guardian Cloud überwacht verdächtige Aktivitäten, Hackerangriffe, Datenlecks und mehr.",
+        "description": "α-Cloud überwacht verdächtige Aktivitäten, Hackerangriffe, Datenlecks und mehr.",
         "benefits": [
           "Schutz vor Cyberbedrohungen",
           "Hackerversuche werden automatisch blockiert",
@@ -395,10 +395,10 @@
       }
     },
     "comparison": {
-      "title": "Guardian Cloud vs. andere Lösungen",
+      "title": "α-Cloud vs. andere Lösungen",
       "header": {
         "criterion": "Was zählt",
-        "guardianCloud": "Guardian Cloud",
+        "guardianCloud": "α-Cloud",
         "expensiveSystems": "Teure Systeme (Datadog, Splunk)",
         "manualMonitoring": "Manuelle Überwachung"
       },
@@ -473,11 +473,11 @@
     "faq": {
       "title": "Antworten auf Fragen",
       "q1": {
-        "question": "Wie schwer ist die Installation von Guardian Cloud?",
+        "question": "Wie schwer ist die Installation von α-Cloud?",
         "answer": "Sehr einfach. Wenn Sie einen Terminalbefehl ausführen können, können Sie es in 5 Minuten installieren. Nicht technisch versiert? Wir helfen kostenlos."
       },
       "q2": {
-        "question": "Welche Daten sammelt Guardian Cloud?",
+        "question": "Welche Daten sammelt α-Cloud?",
         "answer": "Logs, Leistungsmetriken und Sicherheitsereignisse. Wir sammeln niemals Passwörter oder persönliche Daten. Alles ist verschlüsselt."
       },
       "q3": {
@@ -494,21 +494,21 @@
       },
       "q6": {
         "question": "Benötige ich Berichte für Audits?",
-        "answer": "Ja, Guardian Cloud erstellt automatisch Berichte für alle Sicherheitsstandards (SOC2, ISO27001, GDPR, HIPAA). Alles ist für Audits bereit."
+        "answer": "Ja, α-Cloud erstellt automatisch Berichte für alle Sicherheitsstandards (SOC2, ISO27001, GDPR, HIPAA). Alles ist für Audits bereit."
       },
       "q7": {
-        "question": "Wie integriert sich Guardian Cloud in meine Tools?",
-        "answer": "Guardian Cloud funktioniert mit gängigen Tools: Slack, PagerDuty, Datadog und vielen anderen. Wenn Sie eine spezielle Integration benötigen, schreiben Sie uns – wir helfen."
+        "question": "Wie integriert sich α-Cloud in meine Tools?",
+        "answer": "α-Cloud funktioniert mit gängigen Tools: Slack, PagerDuty, Datadog und vielen anderen. Wenn Sie eine spezielle Integration benötigen, schreiben Sie uns – wir helfen."
       },
       "q8": {
         "question": "Welche Verfügbarkeitsgarantie bieten Sie?",
-        "answer": "Small-Business-Plan: 99 % Verfügbarkeit\nGrowing-Companies-Plan: 99,5 % Verfügbarkeit\nLarge-Companies-Plan: 99,9 % Verfügbarkeit\nDas bedeutet, Guardian Cloud funktioniert fast immer. Ausfallzeiten sind praktisch eliminiert."
+        "answer": "Small-Business-Plan: 99 % Verfügbarkeit\nGrowing-Companies-Plan: 99,5 % Verfügbarkeit\nLarge-Companies-Plan: 99,9 % Verfügbarkeit\nDas bedeutet, α-Cloud funktioniert fast immer. Ausfallzeiten sind praktisch eliminiert."
       }
     },
     "finalCTA": {
       "title": "Bereit für eine Veränderung?",
-      "subtitle": "Schließen Sie sich Unternehmen an, die Guardian Cloud bereits nutzen",
-      "description": "Kein Warten. Testen Sie Guardian Cloud noch heute kostenlos. 10 Tage voller Zugriff. Keine Kreditkarte. Jederzeit kündbar.",
+      "subtitle": "Schließen Sie sich Unternehmen an, die α-Cloud bereits nutzen",
+      "description": "Kein Warten. Testen Sie α-Cloud noch heute kostenlos. 10 Tage voller Zugriff. Keine Kreditkarte. Jederzeit kündbar.",
       "primaryButton": "Kostenlose Testphase starten",
       "secondaryButton": "Demo vereinbaren",
       "note": "Keine Kreditkarte. Jederzeit kündbar. 24/7-Support."
@@ -656,7 +656,7 @@
         "product": {
           "label": "Interessiertes Produkt",
           "options": [
-            "Guardian Cloud",
+            "α-Cloud",
             "ALFACAN α-Team",
             "Beide Produkte"
           ]
@@ -676,7 +676,7 @@
     "company": "Unternehmen",
     "companyDesc": "Führende KI-Lösungen für Cybersicherheit und Automatisierung",
     "products": "Produkte",
-    "guardianCloud": "Guardian Cloud",
+    "guardianCloud": "α-Cloud",
     "guardianOps": "ALFACAN α-Team",
     "about": "Über uns",
     "aboutUs": "Über uns",
@@ -947,7 +947,7 @@
     "section_status": {
       "title": "Aktueller Status",
       "badge": "Backend fertig · End-to-End verifiziert",
-      "text": "Das Backend ist vollständig fertiggestellt und Ende-zu-Ende verifiziert. Der interaktive AI Boardroom ist live aktiv. α-Tester läuft auf derselben gemeinsamen Modellflotte wie Guardian Cloud und α-Coder — ein GPU-Kontur bedient alle drei Produkte. Der kommerzielle Launch folgt der Bereitstellung der Hauptplattform.",
+      "text": "Das Backend ist vollständig fertiggestellt und Ende-zu-Ende verifiziert. Der interaktive AI Boardroom ist live aktiv. α-Tester läuft auf derselben gemeinsamen Modellflotte wie α-Cloud und α-Coder — ein GPU-Kontur bedient alle drei Produkte. Der kommerzielle Launch folgt der Bereitstellung der Hauptplattform.",
       "cta": "Kontaktieren Sie uns",
       "cta_url": "/contact"
     },

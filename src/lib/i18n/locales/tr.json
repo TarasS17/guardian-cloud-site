@@ -31,7 +31,7 @@
       "intro": "Oluşturduğumuz ilk platformlar, işletmelerin en kırılgan alanı olan bulut altyapısı için tasarlandı.",
       "presenting": "Size iki platform sunuyoruz:",
       "guardian_cloud": {
-        "name": "Guardian Cloud",
+        "name": "α-Cloud",
         "subtitle": "Altyapı Zekası",
         "description": "Herhangi bir bulut hizmetinin veya kapalı veri merkezinin sistem yönetimini ve siber güvenliğini tamamen otomatikleştiren bir platform. Sıfır insan faktörü, hatanın kabul edilemez olduğu sistemler için 7/24 koruma.",
         "cta": "daha fazla bilgi",
@@ -40,7 +40,7 @@
       "mercanon": {
         "name": "ALFACAN α-Team",
         "subtitle": "Operasyonel Zeka",
-        "description": "Her ölçekten e-ticaret mağazasındaki tüm süreçleri otomatikleştiren bir platform; yöneticilerin görevlerini otonom yapay zeka mühendisleri üstlenir, ticaret platformunuzun kesintisiz çalışması için Guardian Cloud'un tüm işlevleri de içinde bulunur.",
+        "description": "Her ölçekten e-ticaret mağazasındaki tüm süreçleri otomatikleştiren bir platform; yöneticilerin görevlerini otonom yapay zeka mühendisleri üstlenir, ticaret platformunuzun kesintisiz çalışması için α-Cloud'un tüm işlevleri de içinde bulunur.",
         "cta": "daha fazla bilgi",
         "cta_url": "https://alfa-can.com/alfa-team"
       }
@@ -152,9 +152,9 @@
   },
   "cloud": {
     "hero": {
-      "title": "Guardian Cloud",
+      "title": "α-Cloud",
       "subtitle": "Asla yorulmayan 7/24 asistanınız",
-      "description": "Tüm sunucularınızı ve sistemlerinizi saat boyunca izleyen güvenilir bir asistanınız olduğunu hayal edin. Sorunları kritik hale gelmeden tespit eder ve otomatik olarak çözer. İşte Guardian Cloud budur."
+      "description": "Tüm sunucularınızı ve sistemlerinizi saat boyunca izleyen güvenilir bir asistanınız olduğunu hayal edin. Sorunları kritik hale gelmeden tespit eder ve otomatik olarak çözer. İşte α-Cloud budur."
     },
     "problems": {
       "title": "Tanıdık geliyor mu?",
@@ -190,17 +190,17 @@
       "cta": "Bir çözüm var!"
     },
     "howItWorks": {
-      "title": "Guardian Cloud Nasıl Çalışır",
+      "title": "α-Cloud Nasıl Çalışır",
       "subtitle": "Huzura giden üç basit adım",
       "step1": {
         "title": "Adım 1: Kurulum (basit ve hızlı)",
         "whatToDo": "Sunucularınıza küçük bir ajan kurun. 5 dakika sürer. Hafif ve kaynak dostudur.",
         "whatItLooksLike": "Terminalde tek bir komut — bu kadar. Ya da Docker üzerinden. Teknik değil misiniz? 15 dakikada yardımcı oluruz.",
-        "whatHappensNext": "Ajan sistem verilerini toplamaya başlar ve Guardian Cloud'a gönderir."
+        "whatHappensNext": "Ajan sistem verilerini toplamaya başlar ve α-Cloud'a gönderir."
       },
       "step2": {
         "title": "Adım 2: Analiz (yapay zeka iş başında)",
-        "whatHappens": "Guardian Cloud, yapay zeka kullanarak günlükleri, hataları, performansı ve güvenliği analiz eder.",
+        "whatHappens": "α-Cloud, yapay zeka kullanarak günlükleri, hataları, performansı ve güvenliği analiz eder.",
         "howItWorks": [
           "Yapay zeka, sisteminiz için normal olanı öğrenir",
           "Bir şeyler ters gittiğinde fark eder",
@@ -211,7 +211,7 @@
       },
       "step3": {
         "title": "Adım 3: Otomatik çözüm (insan gerekmez)",
-        "whatHappens": "Bir sorun tespit edildiğinde, Guardian Cloud kurallarınıza göre otomatik olarak çözer.",
+        "whatHappens": "Bir sorun tespit edildiğinde, α-Cloud kurallarınıza göre otomatik olarak çözer.",
         "examples": [
           "Servis çöktü mü? Guardian yeniden başlatır.",
           "Disk doldu mu? Guardian eski dosyaları temizler.",
@@ -222,10 +222,10 @@
       }
     },
     "capabilities": {
-      "title": "Guardian Cloud Neler Yapabilir",
+      "title": "α-Cloud Neler Yapabilir",
       "monitoring": {
         "title": "7/24 İzleme",
-        "description": "Guardian Cloud asla uyumaz. Sistemlerinizi haftanın 7 günü, günün 24 saati izler. Tüm ekibiniz uyurken bile Guardian çalışır ve işinizi korur.",
+        "description": "α-Cloud asla uyumaz. Sistemlerinizi haftanın 7 günü, günün 24 saati izler. Tüm ekibiniz uyurken bile Guardian çalışır ve işinizi korur.",
         "benefits": [
           "Sorunlar anında tespit edilir",
           "Slack veya e-posta üzerinden bildirim alırsınız",
@@ -245,7 +245,7 @@
       },
       "security": {
         "title": "Güvenlik Tehdidi Tespiti",
-        "description": "Guardian Cloud şüpheli etkinlikleri, saldırı girişimlerini, veri sızıntılarını ve daha fazlasını izler.",
+        "description": "α-Cloud şüpheli etkinlikleri, saldırı girişimlerini, veri sızıntılarını ve daha fazlasını izler.",
         "benefits": [
           "Siber tehditlere karşı korunursunuz",
           "Saldırı girişimleri otomatik olarak engellenir",
@@ -395,10 +395,10 @@
       }
     },
     "comparison": {
-      "title": "Guardian Cloud ve Diğer Çözümler",
+      "title": "α-Cloud ve Diğer Çözümler",
       "header": {
         "criterion": "Önemli olan",
-        "guardianCloud": "Guardian Cloud",
+        "guardianCloud": "α-Cloud",
         "expensiveSystems": "Pahalı sistemler (Datadog, Splunk)",
         "manualMonitoring": "Manuel izleme"
       },
@@ -473,11 +473,11 @@
     "faq": {
       "title": "Sorulara Yanıtlar",
       "q1": {
-        "question": "Guardian Cloud'u kurmak ne kadar zor?",
+        "question": "α-Cloud'u kurmak ne kadar zor?",
         "answer": "Çok kolay. Terminalde bir komut çalıştırabiliyorsanız, 5 dakikada kurabilirsiniz. Teknik değil misiniz? Ücretsiz yardımcı oluruz."
       },
       "q2": {
-        "question": "Guardian Cloud hangi verileri toplar?",
+        "question": "α-Cloud hangi verileri toplar?",
         "answer": "Günlükler, performans metrikleri ve güvenlik olayları. Asla şifre veya kişisel veri toplamayız. Her şey şifrelenir."
       },
       "q3": {
@@ -494,21 +494,21 @@
       },
       "q6": {
         "question": "Denetimler için raporlara ihtiyacım var mı?",
-        "answer": "Evet, Guardian Cloud tüm güvenlik standartları (SOC2, ISO27001, GDPR, HIPAA) için otomatik olarak rapor oluşturur. Denetimler için her şey hazırdır."
+        "answer": "Evet, α-Cloud tüm güvenlik standartları (SOC2, ISO27001, GDPR, HIPAA) için otomatik olarak rapor oluşturur. Denetimler için her şey hazırdır."
       },
       "q7": {
-        "question": "Guardian Cloud araçlarımla nasıl entegre olur?",
-        "answer": "Guardian Cloud, Slack, PagerDuty, Datadog ve birçok popüler araçla çalışır. Belirli bir şeyle entegrasyona ihtiyacınız varsa bize yazın — yardımcı oluruz."
+        "question": "α-Cloud araçlarımla nasıl entegre olur?",
+        "answer": "α-Cloud, Slack, PagerDuty, Datadog ve birçok popüler araçla çalışır. Belirli bir şeyle entegrasyona ihtiyacınız varsa bize yazın — yardımcı oluruz."
       },
       "q8": {
         "question": "Ne tür bir çalışma süresi garantisi sağlıyorsunuz?",
-        "answer": "Small business planı: %99 çalışma süresi\nGrowing companies planı: %99,5 çalışma süresi\nLarge companies planı: %99,9 çalışma süresi\nBu, Guardian Cloud'un neredeyse her zaman çalışacağı anlamına gelir. Kesinti süresi neredeyse ortadan kalkar."
+        "answer": "Small business planı: %99 çalışma süresi\nGrowing companies planı: %99,5 çalışma süresi\nLarge companies planı: %99,9 çalışma süresi\nBu, α-Cloud'un neredeyse her zaman çalışacağı anlamına gelir. Kesinti süresi neredeyse ortadan kalkar."
       }
     },
     "finalCTA": {
       "title": "Değişmeye Hazır mısınız?",
-      "subtitle": "Guardian Cloud'u zaten kullanan şirketlere katılın",
-      "description": "Beklemeye gerek yok. Guardian Cloud'u bugün ücretsiz deneyin. 10 gün tam erişim. Kredi kartı gerekmez. İstediğiniz zaman iptal edin.",
+      "subtitle": "α-Cloud'u zaten kullanan şirketlere katılın",
+      "description": "Beklemeye gerek yok. α-Cloud'u bugün ücretsiz deneyin. 10 gün tam erişim. Kredi kartı gerekmez. İstediğiniz zaman iptal edin.",
       "primaryButton": "Ücretsiz Denemeyi Başlat",
       "secondaryButton": "Demo Talep Edin",
       "note": "Kredi kartı gerekmez. İstediğiniz zaman iptal edin. 7/24 destek."
@@ -656,7 +656,7 @@
         "product": {
           "label": "İlgilendiğiniz Ürün",
           "options": [
-            "Guardian Cloud",
+            "α-Cloud",
             "ALFACAN α-Team",
             "Her İki Ürün"
           ]
@@ -676,7 +676,7 @@
     "company": "Şirket",
     "companyDesc": "Siber güvenlik ve otomasyon için lider yapay zeka çözümleri",
     "products": "Ürünler",
-    "guardianCloud": "Guardian Cloud",
+    "guardianCloud": "α-Cloud",
     "guardianOps": "ALFACAN α-Team",
     "about": "Hakkımızda",
     "aboutUs": "Hakkımızda",
@@ -821,8 +821,8 @@
       "tier_free_name": "Sorular ve planlama",
       "tier_free_price": "Ücretsiz",
       "tier_free_desc": "Ask ve Architect modları saatte 10 dakikaya kadar ücretsizdir.",
-      "guardian_addon_label": "Guardian Cloud müşterileri için",
-      "guardian_addon_text": "Ücretli Guardian Cloud planlarında saat paketlerinde ve tüm AI Studio ürünlerinde %10 indirim."
+      "guardian_addon_label": "α-Cloud müşterileri için",
+      "guardian_addon_text": "Ücretli α-Cloud planlarında saat paketlerinde ve tüm AI Studio ürünlerinde %10 indirim."
     },
     "section_launch": {
       "title": "Platform 10 Ağustos'ta yayına giriyor",
@@ -947,7 +947,7 @@
     "section_status": {
       "title": "Mevcut Durum",
       "badge": "Arka Uç Tamamlandı · Uçtan Uca Doğrulandı",
-      "text": "Arka uç tamamen bitmiş ve uçtan uca doğrulanmıştır. Canlı etkileşimli AI Boardroom aktiftir. α-Tester, Guardian Cloud ve α-Coder ile aynı paylaşılan model filosunda çalışır — tek bir GPU çevresi her üç ürüne de hizmet verir. Ticari yayın, ana platform dağıtımının ardından gelir.",
+      "text": "Arka uç tamamen bitmiş ve uçtan uca doğrulanmıştır. Canlı etkileşimli AI Boardroom aktiftir. α-Tester, α-Cloud ve α-Coder ile aynı paylaşılan model filosunda çalışır — tek bir GPU çevresi her üç ürüne de hizmet verir. Ticari yayın, ana platform dağıtımının ardından gelir.",
       "cta": "Bize Ulaşın",
       "cta_url": "/contact"
     },

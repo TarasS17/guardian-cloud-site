@@ -7,22 +7,22 @@ import { ModuleStatus } from '@/components/StatusBadge';
 const HEAD: Record<string, { h: string; lead: string; sub: string }> = {
   en: {
     h: 'Platform modules',
-    lead: 'This section holds the technical detail of the Guardian Cloud platform’s systems.',
+    lead: 'This section holds the technical detail of the α-Cloud platform’s systems.',
     sub: 'Each module lists the functions we have actually implemented, the architecture behind them and our end-to-end test results. A maturity badge marks what is live and proven versus what is still in design — so you can judge for yourself.',
   },
   ru: {
     h: 'Модули платформы',
-    lead: 'В этом блоке — техническая информация о системах платформы Guardian Cloud.',
+    lead: 'В этом блоке — техническая информация о системах платформы α-Cloud.',
     sub: 'В каждом модуле — функции, которые мы реально реализовали, их архитектура и результаты сквозного тестирования. Бейдж зрелости показывает, что уже работает и проверено, а что ещё в проекте, — чтобы вы судили сами.',
   },
   zh: {
     h: '平台模組',
-    lead: '本區塊提供 Guardian Cloud 平台各系統的技術資訊。',
+    lead: '本區塊提供 α-Cloud 平台各系統的技術資訊。',
     sub: '每個模組都列出我們已實際實作的功能、其背後的架構，以及我們的端到端測試結果。成熟度標章標示出哪些已上線並經過驗證、哪些仍在設計階段——讓您自行判斷。',
   },
   fr: {
     h: 'Modules de la plateforme',
-    lead: 'Cette section présente le détail technique des systèmes de la plateforme Guardian Cloud.',
+    lead: 'Cette section présente le détail technique des systèmes de la plateforme α-Cloud.',
     sub: "Chaque module liste les fonctions que nous avons réellement implémentées, l'architecture qui les sous-tend et nos résultats de tests de bout en bout. Un badge de maturité indique ce qui est en production et validé par rapport à ce qui est encore en conception — à vous d'en juger.",
   },
   de: {
@@ -32,52 +32,52 @@ const HEAD: Record<string, { h: string; lead: string; sub: string }> = {
   },
   es: {
     h: 'Módulos de la plataforma',
-    lead: 'Esta sección contiene el detalle técnico de los sistemas de la plataforma Guardian Cloud.',
+    lead: 'Esta sección contiene el detalle técnico de los sistemas de la plataforma α-Cloud.',
     sub: 'Cada módulo enumera las funciones que realmente hemos implementado, la arquitectura detrás de ellas y los resultados de nuestras pruebas de extremo a extremo. Una insignia de madurez indica qué está en producción y validado frente a lo que aún está en diseño, para que usted mismo lo juzgue.',
   },
   it: {
     h: 'Moduli della piattaforma',
-    lead: 'Questa sezione contiene i dettagli tecnici dei sistemi della piattaforma Guardian Cloud.',
+    lead: 'Questa sezione contiene i dettagli tecnici dei sistemi della piattaforma α-Cloud.',
     sub: "Ogni modulo elenca le funzioni che abbiamo effettivamente implementato, l'architettura che le sottende e i risultati dei nostri test end-to-end. Un badge di maturità indica cosa è in produzione e verificato rispetto a cosa è ancora in fase di progettazione — così potete giudicare da soli.",
   },
   ja: {
     h: 'プラットフォームモジュール',
-    lead: 'このセクションでは、Guardian Cloud プラットフォームの各システムの技術的な詳細を扱います。',
+    lead: 'このセクションでは、α-Cloud プラットフォームの各システムの技術的な詳細を扱います。',
     sub: '各モジュールには、実際に実装した機能、その背後にあるアーキテクチャ、そしてエンドツーエンドのテスト結果が記載されています。成熟度バッジは、実運用され検証済みのものと、まだ設計段階にあるものを示します——ご自身で判断していただけます。',
   },
   uk: {
     h: 'Модулі платформи',
-    lead: 'У цьому розділі — технічні подробиці про системи платформи Guardian Cloud.',
+    lead: 'У цьому розділі — технічні подробиці про системи платформи α-Cloud.',
     sub: 'У кожному модулі перелічені функції, які ми реально реалізували, їхня архітектура та результати наскрізного тестування. Бейдж зрілості показує, що вже працює й перевірено, а що ще в проєктуванні — щоб ви могли судити самі.',
   },
   sr: {
     h: 'Moduli platforme',
-    lead: 'Ovaj odeljak sadrži tehničke detalje o sistemima platforme Guardian Cloud.',
+    lead: 'Ovaj odeljak sadrži tehničke detalje o sistemima platforme α-Cloud.',
     sub: 'Svaki modul navodi funkcije koje smo zaista implementirali, arhitekturu iza njih i rezultate naših end-to-end testova. Oznaka zrelosti pokazuje šta je u produkciji i verifikovano, a šta je još u fazi dizajna — kako biste sami procenili.',
   },
   pt: {
     h: 'Módulos da plataforma',
-    lead: 'Esta seção reúne os detalhes técnicos dos sistemas da plataforma Guardian Cloud.',
+    lead: 'Esta seção reúne os detalhes técnicos dos sistemas da plataforma α-Cloud.',
     sub: 'Cada módulo lista as funções que realmente implementamos, a arquitetura por trás delas e os resultados dos nossos testes de ponta a ponta. Um selo de maturidade indica o que está em produção e validado versus o que ainda está em fase de design — para que você julgue por si mesmo.',
   },
   hi: {
     h: 'प्लेटफ़ॉर्म मॉड्यूल',
-    lead: 'इस सेक्शन में Guardian Cloud प्लेटफ़ॉर्म की प्रणालियों का तकनीकी विवरण दिया गया है।',
+    lead: 'इस सेक्शन में α-Cloud प्लेटफ़ॉर्म की प्रणालियों का तकनीकी विवरण दिया गया है।',
     sub: 'हर मॉड्यूल में वे फंक्शन सूचीबद्ध हैं जिन्हें हमने वास्तव में लागू किया है, उनके पीछे की आर्किटेक्चर और हमारे एंड-टू-एंड परीक्षण परिणाम। एक मैच्योरिटी बैज दिखाता है कि क्या लाइव और सत्यापित है बनाम क्या अभी भी डिज़ाइन चरण में है — ताकि आप खुद निर्णय ले सकें।',
   },
   tr: {
     h: 'Platform modülleri',
-    lead: 'Bu bölüm, Guardian Cloud platformunun sistemlerine ait teknik ayrıntıları içerir.',
+    lead: 'Bu bölüm, α-Cloud platformunun sistemlerine ait teknik ayrıntıları içerir.',
     sub: 'Her modül, gerçekten hayata geçirdiğimiz işlevleri, bunların arkasındaki mimariyi ve uçtan uca test sonuçlarımızı listeler. Bir olgunluk rozeti, neyin canlı ve kanıtlanmış olduğunu, neyin hâlâ tasarım aşamasında olduğunu gösterir — böylece kendiniz karar verebilirsiniz.',
   },
   ar: {
     h: 'وحدات المنصة',
-    lead: 'يحتوي هذا القسم على التفاصيل التقنية لأنظمة منصة Guardian Cloud.',
+    lead: 'يحتوي هذا القسم على التفاصيل التقنية لأنظمة منصة α-Cloud.',
     sub: 'تسرد كل وحدة الوظائف التي قمنا بتنفيذها فعليًا، والبنية التقنية وراءها، ونتائج اختباراتنا الشاملة من طرف إلى طرف. يشير شارة النضج إلى ما هو فعلي ومُثبت مقابل ما لا يزال قيد التصميم — لتحكموا بأنفسكم.',
   },
   el: {
     h: 'Ενότητες πλατφόρμας',
-    lead: 'Αυτή η ενότητα περιέχει τις τεχνικές λεπτομέρειες των συστημάτων της πλατφόρμας Guardian Cloud.',
+    lead: 'Αυτή η ενότητα περιέχει τις τεχνικές λεπτομέρειες των συστημάτων της πλατφόρμας α-Cloud.',
     sub: 'Κάθε ενότητα παραθέτει τις λειτουργίες που έχουμε όντως υλοποιήσει, την αρχιτεκτονική πίσω από αυτές και τα αποτελέσματα των end-to-end δοκιμών μας. Ένα σήμα ωριμότητας δείχνει τι είναι σε λειτουργία και επαληθευμένο έναντι του τι βρίσκεται ακόμη σε σχεδιασμό — ώστε να κρίνετε μόνοι σας.',
   },
 };
@@ -802,7 +802,7 @@ const MODULES: Module[] = [
   },
 ];
 
-/** Localized "Platform modules" grid for the Guardian Cloud hub. */
+/** Localized "Platform modules" grid for the α-Cloud hub. */
 export default function CloudModules() {
   const { locale } = useLocale();
   const head = HEAD[locale] ?? HEAD.en;

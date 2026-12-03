@@ -44,38 +44,38 @@ type Block6 = {
 
 const BLOCK1: Record<string, Block1> = {
   en: {
-    h: 'What is the Guardian Cloud platform?',
+    h: 'What is the α-Cloud platform?',
     p1: 'Imagine that inside your cloud service there works a team of highly qualified system-administration and cyber-defense specialists who know everything — and then some — together with hundreds of assistants who carry out all the routine work, every second, 24 hours a day, 7 days a week.',
     q: 'Pictured it?',
     p2pre: 'Now we present to you the ',
-    p2bold: 'Guardian Cloud platform',
+    p2bold: 'α-Cloud platform',
     p2post: '.',
     p3: 'Below, we will explain in detail — to you, our future clients — how the platform works and what it can do. And you will decide for yourself whether to step into a new era or stay in the environment you already know, with all of its problems. Because we built this service for exactly one reason: to pull you out of them, free you to deal with other, more important matters, and grow your business.',
   },
   ru: {
-    h: 'Что такое платформа Guardian Cloud?',
+    h: 'Что такое платформа α-Cloud?',
     p1: 'Представьте себе, что у вас в вашем облачном сервисе/платформе работает команда из высококвалифицированных специалистов системного администрирования и кибер-защиты, которые знают всё и даже больше, и сотни их помощников, которые выполняют всю рутинную работу ежесекундно, 24 часа в сутки, 7 дней в неделю.',
     q: 'Представили?',
     p2pre: 'Теперь мы представляем вам ',
-    p2bold: 'платформу Guardian Cloud',
+    p2bold: 'платформу α-Cloud',
     p2post: '.',
     p3: 'Ниже мы очень подробно расскажем вам, как нашим будущим клиентам, как работает платформа и что она может делать, а вы сами примете решение, идёте ли вы в новую эру или остаётесь в вашей привычной среде, со всеми её проблемами, потому что мы создали этот сервис именно для того, чтобы вытянуть вас из них и дать вам возможность заниматься другими, более важными вопросами и развивать ваш бизнес.',
   },
   zh: {
-    h: '什麼是 Guardian Cloud 平台？',
+    h: '什麼是 α-Cloud 平台？',
     p1: '想像一下：在您的雲端服務/平台中，有一支由頂尖系統維運與網絡安全專家組成的團隊在高效運轉。他們精通一切甚至更多，身後的數百名助手更是每分每秒、全年無休（24/7）地處理著所有繁瑣的日常庶務。',
     q: '您能想像到這樣的場景嗎？',
     p2pre: '現在，我們向您隆重推出 ',
-    p2bold: 'Guardian Cloud 平台',
+    p2bold: 'α-Cloud 平台',
     p2post: '。',
     p3: '在下方，我們將為您（我們未來的客戶）詳細拆解該模組的運作原理與強大功能。隨後，這將由您自己做出抉擇：是邁向全新的智慧時代，還是留在充滿各類棘手問題的傳統環境中？我們打造這項服務，正是為了幫您擺脫這些日常泥潭，讓您能將精力專注於更核心、更重要的事務上，全力拓展您的業務藍圖。',
   },
   fr: {
-    h: 'Qu\'est-ce que la plateforme Guardian Cloud ?',
+    h: 'Qu\'est-ce que la plateforme α-Cloud ?',
     p1: 'Imaginez qu\'au sein de votre service cloud travaille une équipe de spécialistes hautement qualifiés en administration système et en cyberdéfense qui savent tout, et même plus, épaulée par des centaines d\'assistants qui exécutent toutes les tâches routinières, chaque seconde, 24 heures sur 24, 7 jours sur 7.',
     q: 'Vous visualisez la scène ?',
     p2pre: 'Nous vous présentons maintenant la ',
-    p2bold: 'plateforme Guardian Cloud',
+    p2bold: 'plateforme α-Cloud',
     p2post: '.',
     p3: 'Ci-dessous, nous vous expliquerons en détail, à vous, nos futurs clients, comment fonctionne la plateforme et ce qu\'elle peut faire. Vous déciderez ensuite vous-même s\'il faut entrer dans une nouvelle ère ou rester dans l\'environnement que vous connaissez déjà, avec tous ses problèmes. Car nous avons construit ce service pour une seule raison : vous en sortir, vous libérer pour des sujets plus importants et faire croître votre entreprise.',
   },
@@ -89,92 +89,92 @@ const BLOCK1: Record<string, Block1> = {
     p3: 'Im Folgenden erklären wir Ihnen, unseren zukünftigen Kunden, im Detail, wie die Plattform funktioniert und was sie leisten kann. Und Sie entscheiden selbst, ob Sie in eine neue Ära eintreten oder in Ihrer gewohnten Umgebung mit all ihren Problemen bleiben. Denn genau aus diesem Grund haben wir diesen Dienst gebaut: um Sie daraus zu befreien, Ihnen Raum für wichtigere Dinge zu geben und Ihr Geschäft wachsen zu lassen.',
   },
   es: {
-    h: '¿Qué es la plataforma Guardian Cloud?',
+    h: '¿Qué es la plataforma α-Cloud?',
     p1: 'Imagine que dentro de su servicio en la nube trabaja un equipo de especialistas altamente cualificados en administración de sistemas y ciberdefensa que lo saben todo, y más, junto con cientos de asistentes que realizan todo el trabajo rutinario, cada segundo, las 24 horas del día, los 7 días de la semana.',
     q: '¿Se lo imagina?',
     p2pre: 'Ahora le presentamos la ',
-    p2bold: 'plataforma Guardian Cloud',
+    p2bold: 'plataforma α-Cloud',
     p2post: '.',
     p3: 'A continuación le explicaremos en detalle, a usted, nuestro futuro cliente, cómo funciona la plataforma y qué puede hacer. Y usted decidirá si dar el paso hacia una nueva era o permanecer en el entorno que ya conoce, con todos sus problemas. Porque construimos este servicio con un único propósito: sacarle de ellos, liberarle para asuntos más importantes y hacer crecer su negocio.',
   },
   it: {
-    h: 'Cos\'è la piattaforma Guardian Cloud?',
+    h: 'Cos\'è la piattaforma α-Cloud?',
     p1: 'Immagini che all\'interno del suo servizio cloud lavori un team di specialisti altamente qualificati in amministrazione di sistema e cyberdifesa che sanno tutto, e anche di più, insieme a centinaia di assistenti che svolgono ogni lavoro di routine, ogni secondo, 24 ore su 24, 7 giorni su 7.',
     q: 'Se lo immagina?',
     p2pre: 'Ora le presentiamo la ',
-    p2bold: 'piattaforma Guardian Cloud',
+    p2bold: 'piattaforma α-Cloud',
     p2post: '.',
     p3: 'Di seguito vi spiegheremo in dettaglio, a voi, nostri futuri clienti, come funziona la piattaforma e cosa può fare. E deciderete voi stessi se entrare in una nuova era o restare nell\'ambiente che già conoscete, con tutti i suoi problemi. Perché abbiamo costruito questo servizio esattamente per una ragione: tirarvi fuori da essi, liberarvi per questioni più importanti e far crescere il vostro business.',
   },
   ja: {
-    h: 'Guardian Cloud プラットフォームとは？',
+    h: 'α-Cloud プラットフォームとは？',
     p1: 'あなたのクラウドサービスの中で、あらゆることを熟知した——それ以上の——高度なシステム管理・サイバー防御の専門家チームが、何百人ものアシスタントとともに、24時間365日、毎秒すべてのルーティン業務をこなしていると想像してください。',
     q: 'イメージできましたか？',
     p2pre: 'それでは ',
-    p2bold: 'Guardian Cloud プラットフォーム',
+    p2bold: 'α-Cloud プラットフォーム',
     p2post: 'をご紹介します。',
     p3: '以下では、未来のお客様であるあなたに、このプラットフォームがどう機能し、何ができるのかを詳しくご説明します。そして、新しい時代へ踏み出すか、これまでのあらゆる問題を抱えた環境にとどまるかは、あなた自身が決めることです。私たちがこのサービスを作った理由はただ一つ——あなたをそこから引き上げ、もっと重要なことに集中できるようにし、ビジネスを成長させるためです。',
   },
   uk: {
-    h: 'Що таке платформа Guardian Cloud?',
+    h: 'Що таке платформа α-Cloud?',
     p1: 'Уявіть, що у вашому хмарному сервісі працює команда висококваліфікованих фахівців із системного адміністрування та кіберзахисту, які знають усе і навіть більше, разом із сотнями помічників, які виконують усю рутинну роботу щосекунди, 24 години на добу, 7 днів на тиждень.',
     q: 'Уявили?',
     p2pre: 'Тепер представляємо вам ',
-    p2bold: 'платформу Guardian Cloud',
+    p2bold: 'платформу α-Cloud',
     p2post: '.',
     p3: 'Нижче ми детально розкажемо вам, нашим майбутнім клієнтам, як працює платформа і що вона вміє, а ви самі вирішите, чи входити в нову еру, чи залишитися у звичному середовищі з усіма його проблемами. Бо ми створили цей сервіс саме для того, щоб витягнути вас із них, звільнити для важливіших справ і розвивати ваш бізнес.',
   },
   sr: {
-    h: 'Šta je platforma Guardian Cloud?',
+    h: 'Šta je platforma α-Cloud?',
     p1: 'Zamislite da unutar vašeg cloud servisa radi tim visokokvalifikovanih stručnjaka za sistemsku administraciju i sajber odbranu koji znaju sve — i više od toga — zajedno sa stotinama asistenata koji obavljaju sve rutinske poslove, svake sekunde, 24 sata dnevno, 7 dana u nedelji.',
     q: 'Zamislili ste?',
     p2pre: 'Sada vam predstavljamo ',
-    p2bold: 'platformu Guardian Cloud',
+    p2bold: 'platformu α-Cloud',
     p2post: '.',
     p3: 'U nastavku ćemo vam, kao našim budućim klijentima, detaljno objasniti kako platforma radi i šta sve može da uradi. A vi ćete sami odlučiti da li ćete zakoračiti u novu eru ili ostati u okruženju koje već poznajete, sa svim njegovim problemima. Jer ovaj servis smo napravili iz tačno jednog razloga: da vas izvučemo iz njih, oslobodimo za važnije stvari i pomognemo rastu vašeg poslovanja.',
   },
   pt: {
-    h: 'O que é a plataforma Guardian Cloud?',
+    h: 'O que é a plataforma α-Cloud?',
     p1: 'Imagine que dentro do seu serviço de nuvem trabalha uma equipe de especialistas altamente qualificados em administração de sistemas e ciberdefesa que sabem tudo — e mais um pouco —, junto com centenas de assistentes que executam todo o trabalho rotineiro, a cada segundo, 24 horas por dia, 7 dias por semana.',
     q: 'Conseguiu imaginar?',
     p2pre: 'Agora apresentamos a ',
-    p2bold: 'plataforma Guardian Cloud',
+    p2bold: 'plataforma α-Cloud',
     p2post: '.',
     p3: 'A seguir, explicaremos em detalhes a você, nosso futuro cliente, como a plataforma funciona e o que ela pode fazer. E você decidirá se quer entrar em uma nova era ou permanecer no ambiente que já conhece, com todos os seus problemas. Porque construímos este serviço exatamente por um motivo: tirá-lo deles, liberá-lo para assuntos mais importantes e fazer seu negócio crescer.',
   },
   hi: {
-    h: 'Guardian Cloud प्लेटफ़ॉर्म क्या है?',
+    h: 'α-Cloud प्लेटफ़ॉर्म क्या है?',
     p1: 'कल्पना कीजिए कि आपकी क्लाउड सेवा के भीतर उच्च योग्यता प्राप्त सिस्टम-प्रशासन और साइबर-रक्षा विशेषज्ञों की एक टीम काम करती है, जो सब कुछ जानते हैं — और उससे भी अधिक — और उनके साथ सैकड़ों सहायक हर सेकंड, दिन के 24 घंटे, सप्ताह के 7 दिन सारा नियमित काम संभालते हैं।',
     q: 'कल्पना कर ली?',
     p2pre: 'अब हम आपके सामने प्रस्तुत करते हैं ',
-    p2bold: 'Guardian Cloud प्लेटफ़ॉर्म',
+    p2bold: 'α-Cloud प्लेटफ़ॉर्म',
     p2post: '।',
     p3: 'नीचे हम आपको, अपने भावी ग्राहकों को, विस्तार से बताएंगे कि यह प्लेटफ़ॉर्म कैसे काम करता है और यह क्या कर सकता है। और आप स्वयं तय करेंगे कि नए युग में कदम रखना है या अपने जाने-पहचाने माहौल में, उसकी सभी समस्याओं के साथ, बने रहना है। क्योंकि हमने यह सेवा ठीक इसी एक कारण से बनाई है: आपको उनसे बाहर निकालने, आपको अधिक महत्वपूर्ण मामलों के लिए मुक्त करने, और आपके व्यवसाय को बढ़ाने के लिए।',
   },
   tr: {
-    h: 'Guardian Cloud platformu nedir?',
+    h: 'α-Cloud platformu nedir?',
     p1: 'Bulut hizmetinizin içinde, her şeyi bilen ve daha fazlasını başaran, yüksek nitelikli sistem yönetimi ve siber savunma uzmanlarından oluşan bir ekibin, her saniye, günün 24 saati, haftanın 7 günü tüm rutin işleri yürüten yüzlerce asistanla birlikte çalıştığını hayal edin.',
     q: 'Hayal ettiniz mi?',
     p2pre: 'Şimdi size ',
-    p2bold: 'Guardian Cloud platformunu',
+    p2bold: 'α-Cloud platformunu',
     p2post: ' tanıtıyoruz.',
     p3: "Aşağıda, gelecekteki müşterilerimiz olarak size platformun nasıl çalıştığını ve neler yapabildiğini ayrıntılı biçimde anlatacağız. Yeni bir çağa mı adım atacağınıza, yoksa tüm sorunlarıyla birlikte zaten bildiğiniz ortamda mı kalacağınıza siz karar vereceksiniz. Çünkü bu hizmeti tam olarak tek bir sebeple kurduk: sizi bu sorunlardan çıkarmak, daha önemli işlerle ilgilenmenizi sağlamak ve işinizi büyütmek.",
   },
   ar: {
-    h: 'ما هي منصة Guardian Cloud؟',
+    h: 'ما هي منصة α-Cloud؟',
     p1: 'تخيّل أن داخل خدمتك السحابية يعمل فريق من المتخصصين ذوي الكفاءة العالية في إدارة الأنظمة والدفاع السيبراني، يعرفون كل شيء بل وأكثر، إلى جانب مئات المساعدين الذين ينجزون كل الأعمال الروتينية في كل ثانية، على مدار 24 ساعة، طوال أيام الأسبوع السبعة.',
     q: 'هل تخيّلت ذلك؟',
     p2pre: 'نقدّم لكم الآن ',
-    p2bold: 'منصة Guardian Cloud',
+    p2bold: 'منصة α-Cloud',
     p2post: '.',
     p3: 'سنشرح لكم أدناه بالتفصيل، بصفتكم عملاءنا المستقبليين، كيف تعمل المنصة وما الذي يمكنها فعله. وستقررون بأنفسكم إن كنتم ستخطون نحو عصر جديد أم ستبقون في البيئة المألوفة لكم بكل مشاكلها. فقد بنينا هذه الخدمة لسبب واحد بالتحديد: انتشالكم من تلك المشاكل، وتحريركم للتركيز على أمور أكثر أهمية، ونمو أعمالكم.',
   },
   el: {
-    h: 'Τι είναι η πλατφόρμα Guardian Cloud;',
+    h: 'Τι είναι η πλατφόρμα α-Cloud;',
     p1: 'Φανταστείτε ότι μέσα στην cloud υπηρεσία σας εργάζεται μια ομάδα υψηλά εξειδικευμένων ειδικών σε διαχείριση συστημάτων και κυβερνοάμυνα που γνωρίζουν τα πάντα -και ακόμη περισσότερα- μαζί με εκατοντάδες βοηθούς που εκτελούν όλη τη ρουτίνα εργασία, κάθε δευτερόλεπτο, 24 ώρες το 24ωρο, 7 ημέρες την εβδομάδα.',
     q: 'Το φανταστήκατε;',
     p2pre: 'Τώρα σας παρουσιάζουμε την ',
-    p2bold: 'πλατφόρμα Guardian Cloud',
+    p2bold: 'πλατφόρμα α-Cloud',
     p2post: '.',
     p3: 'Παρακάτω θα σας εξηγήσουμε αναλυτικά, σε εσάς τους μελλοντικούς μας πελάτες, πώς λειτουργεί η πλατφόρμα και τι μπορεί να κάνει. Και εσείς θα αποφασίσετε αν θα μπείτε σε μια νέα εποχή ή θα παραμείνετε στο περιβάλλον που ήδη γνωρίζετε, με όλα του τα προβλήματα. Γιατί χτίσαμε αυτή την υπηρεσία για έναν και μόνο λόγο: να σας βγάλουμε από αυτά, να σας ελευθερώσουμε για πιο σημαντικά ζητήματα και να αναπτύξουμε την επιχείρησή σας.',
   },
@@ -255,39 +255,39 @@ const BLOCK2: Record<string, Block2> = {
   },
   zh: {
     h: '這項服務是為誰而設計？',
-    lead: '我們打造 Guardian Cloud 平台，是為了所有擁有伺服器，卻面臨時間不足、人力短缺或缺乏安心感的人。如果以下任何一點切中了您的現狀，那麼這套系統就是為您量身定制的。',
+    lead: '我們打造 α-Cloud 平台，是為了所有擁有伺服器，卻面臨時間不足、人力短缺或缺乏安心感的人。如果以下任何一點切中了您的現狀，那麼這套系統就是為您量身定制的。',
     segments: [
       {
         label: '新創公司與中小企業：',
-        text: '您擁有伺服器，但沒有專職的系統維運團隊，每一次當機都會直接對您造成打擊。在您全力打造產品的同時，Guardian Cloud 平台將全權接管所有的維運管理工作。',
+        text: '您擁有伺服器，但沒有專職的系統維運團隊，每一次當機都會直接對您造成打擊。在您全力打造產品的同時，α-Cloud 平台將全權接管所有的維運管理工作。',
       },
       {
         label: 'DevOps 與 SRE 團隊：',
-        text: '您正深陷於繁瑣的日常庶務、輪班值日和深夜的告警轟炸中。Guardian Cloud 平台能幫您解脫出來，只將真正需要工程師介入的核心問題留給您。',
+        text: '您正深陷於繁瑣的日常庶務、輪班值日和深夜的告警轟炸中。α-Cloud 平台能幫您解脫出來，只將真正需要工程師介入的核心問題留給您。',
       },
       {
         label: '主機代管商與 MSP（託管服務提供商）：',
-        text: '您維護著數十台客戶的伺服器，卻無法無限制地擴編人力。有了 Guardian Cloud 平台，單一操作員就能同時管理數倍的客戶，且完全支援您的自有品牌（White-label）。',
+        text: '您維護著數十台客戶的伺服器，卻無法無限制地擴編人力。有了 α-Cloud 平台，單一操作員就能同時管理數倍的客戶，且完全支援您的自有品牌（White-label）。',
       },
       {
         label: '網絡安全團隊：',
-        text: '網路攻擊可不會挑上班時間，但您的員工總要下班回家。Guardian Cloud 平台提供 24/7 全天候防禦，只有在真正需要人工干預時才會喚醒安全人員。',
+        text: '網路攻擊可不會挑上班時間，但您的員工總要下班回家。α-Cloud 平台提供 24/7 全天候防禦，只有在真正需要人工干預時才會喚醒安全人員。',
       },
       {
         label: '金融與受監管企業：',
-        text: '您需要嚴格的合規標準、完整的日誌記錄並隨時應對審查。Guardian Cloud 平台會安全地記錄每一次操作歷史，讓您隨時保持在「最佳審計就緒」狀態。',
+        text: '您需要嚴格的合規標準、完整的日誌記錄並隨時應對審查。α-Cloud 平台會安全地記錄每一次操作歷史，讓您隨時保持在「最佳審計就緒」狀態。',
       },
       {
         label: '電子商務與 SaaS 服務商：',
-        text: '系統每中斷一分鐘，都意味著金錢與客戶的流失。Guardian Cloud 平台能在幾分鐘之內（而非數小時）精準定位並排除故障。',
+        text: '系統每中斷一分鐘，都意味著金錢與客戶的流失。α-Cloud 平台能在幾分鐘之內（而非數小時）精準定位並排除故障。',
       },
       {
         label: '資料中心與大型伺服器叢集：',
-        text: '面對成百上千台機器、數十家租戶，人工監控已是不可能的任務。Guardian Cloud 平台可完美擴展至整個伺服器架構，在隔離不同客戶的同時，像對待自家設備一樣精細管理每台機器。',
+        text: '面對成百上千台機器、數十家租戶，人工監控已是不可能的任務。α-Cloud 平台可完美擴展至整個伺服器架構，在隔離不同客戶的同時，像對待自家設備一樣精細管理每台機器。',
       },
     ],
     closer:
-      '如果您正是那位獨自扛起一切、身負重任的唯一系統管理員：Guardian Cloud 平台將成為您夢寐以求、卻從未擁有過的超強助手團隊。',
+      '如果您正是那位獨自扛起一切、身負重任的唯一系統管理員：α-Cloud 平台將成為您夢寐以求、卻從未擁有過的超強助手團隊。',
   },
   fr: {
     h: 'Pour qui avons-nous conçu ceci ?',
@@ -578,7 +578,7 @@ const BLOCK4: Record<string, Block4> = {
   zh: {
     h: '您的專屬控制中心',
     paras: [
-      'Guardian Cloud 平台的管理極其簡單，您根本不需要專門配備一名「按鈕操作員」。其介面直觀清晰：打開它的那一刻起，所有功能配置便一目了然。',
+      'α-Cloud 平台的管理極其簡單，您根本不需要專門配備一名「按鈕操作員」。其介面直觀清晰：打開它的那一刻起，所有功能配置便一目了然。',
       '打造您的自訂主頁：您可以像玩積木一樣自由組合螢幕畫面。從內建的元件庫（Widgets）中挑選您所需的模組，客製化出最符合自身業務需求的工作空間。您可以隨時新增或調整任何元件 —— 系統介面將伴隨您的業務規模一同成長。',
       '權限全權在手：主控台的最高權限歸企業主或核心管理員所有，只有您能決定誰有權進入系統。若要授予專家存取權，只需將其新增至您的企業資料庫中：系統會根據您設定的權限級別，自動為其生成專屬的作業介面。',
       '會計只能看到財務相關數據，系統管理員專注於運維指標，而安全專家則盯緊防禦動態。每位團隊成員都能精準獲取所需的工具，絕無任何冗餘干擾。',
@@ -892,7 +892,7 @@ const BLOCK6: Record<string, Block6> = {
   en: {
     h: 'How to connect — and your first steps',
     paras1: [
-      'We could keep telling you more and more about the platform — but you probably already have one question: how do you connect Guardian Cloud, and what will it do from the very first steps?',
+      'We could keep telling you more and more about the platform — but you probably already have one question: how do you connect α-Cloud, and what will it do from the very first steps?',
       'Connecting is very easy. Go to the platform using the “Connect Cloud” button below and sign up.',
       'Because the platform works on a B2B model, only a company officially registered in its country can do this.',
       'After signing up, you fill in a form about your company and go through verification; once you pass it, you get full access to your interface.',
@@ -911,7 +911,7 @@ const BLOCK6: Record<string, Block6> = {
   ru: {
     h: 'Как подключить и первые шаги',
     paras1: [
-      'Мы могли бы ещё долго рассказывать о платформе, но у вас наверняка уже возник вопрос: как подключить Guardian Cloud — и что она будет делать с первых шагов.',
+      'Мы могли бы ещё долго рассказывать о платформе, но у вас наверняка уже возник вопрос: как подключить α-Cloud — и что она будет делать с первых шагов.',
       'Подключиться очень легко. Перейдите на платформу по кнопке «Подключить Cloud» внизу этого блока и пройдите регистрацию.',
       'В связи с тем, что платформа работает по модели B2B, это может сделать только официально зарегистрированная в своей стране компания.',
       'После регистрации вы заполняете форму о компании и проходите проверку, а после прохождения её вы получите полный доступ к своему интерфейсу.',
@@ -930,7 +930,7 @@ const BLOCK6: Record<string, Block6> = {
   zh: {
     h: '如何部署與引導步驟',
     paras1: [
-      '關於平台的強大功能，我們還可以為您介紹更多，但此時您心中一定伴隨着一個核心疑問：如何接軌 Guardian Cloud？在部署初期它又將如何運作？',
+      '關於平台的強大功能，我們還可以為您介紹更多，但此時您心中一定伴隨着一個核心疑問：如何接軌 α-Cloud？在部署初期它又將如何運作？',
       '輕鬆快速接軌：只需點擊本區塊下方的「連接 Cloud」按鈕進入平台並完成註冊即可。',
       '企業專屬（B2B 模式）：鑑於本平台完全採用 B2B 商務模式運作，僅限在其所在國家／地區正式註冊登記的合法企業申請加入。',
       '審核與開通：完成初步註冊後，您需要填寫一份企業資料表並通過基本資格審查。審查通過後，您將立即獲得控制中心介面的完整操作權限。',
@@ -949,7 +949,7 @@ const BLOCK6: Record<string, Block6> = {
   fr: {
     h: 'Comment se connecter — et vos premiers pas',
     paras1: [
-      "Nous pourrions continuer à vous parler encore longtemps de la plateforme — mais vous vous posez sans doute déjà une question : comment connecter Guardian Cloud, et que fera-t-il dès les premiers pas ?",
+      "Nous pourrions continuer à vous parler encore longtemps de la plateforme — mais vous vous posez sans doute déjà une question : comment connecter α-Cloud, et que fera-t-il dès les premiers pas ?",
       "Se connecter est très simple. Rendez-vous sur la plateforme via le bouton « Connecter Cloud » ci-dessous et inscrivez-vous.",
       "La plateforme fonctionnant selon un modèle B2B, seule une entreprise officiellement enregistrée dans son pays peut le faire.",
       "Après l'inscription, vous remplissez un formulaire sur votre entreprise et passez une vérification ; une fois validée, vous obtenez un accès complet à votre interface.",
@@ -968,7 +968,7 @@ const BLOCK6: Record<string, Block6> = {
   de: {
     h: 'Wie Sie sich verbinden — und Ihre ersten Schritte',
     paras1: [
-      'Wir könnten Ihnen noch viel mehr über die Plattform erzählen — aber wahrscheinlich haben Sie bereits eine Frage: Wie verbinden Sie Guardian Cloud, und was macht es von den ersten Schritten an?',
+      'Wir könnten Ihnen noch viel mehr über die Plattform erzählen — aber wahrscheinlich haben Sie bereits eine Frage: Wie verbinden Sie α-Cloud, und was macht es von den ersten Schritten an?',
       'Die Verbindung ist sehr einfach. Gehen Sie über den Button „Cloud verbinden" unten zur Plattform und registrieren Sie sich.',
       'Da die Plattform nach einem B2B-Modell arbeitet, kann dies nur ein Unternehmen tun, das offiziell in seinem Land registriert ist.',
       'Nach der Registrierung füllen Sie ein Formular zu Ihrem Unternehmen aus und durchlaufen eine Verifizierung; nach deren Bestehen erhalten Sie vollen Zugriff auf Ihre Oberfläche.',
@@ -987,7 +987,7 @@ const BLOCK6: Record<string, Block6> = {
   es: {
     h: 'Cómo conectarse — y sus primeros pasos',
     paras1: [
-      'Podríamos seguir contándole más y más sobre la plataforma, pero probablemente ya tenga una pregunta: ¿cómo conectar Guardian Cloud y qué hará desde los primeros pasos?',
+      'Podríamos seguir contándole más y más sobre la plataforma, pero probablemente ya tenga una pregunta: ¿cómo conectar α-Cloud y qué hará desde los primeros pasos?',
       'Conectarse es muy fácil. Vaya a la plataforma usando el botón "Conectar Cloud" de abajo y regístrese.',
       'Dado que la plataforma funciona con un modelo B2B, solo puede hacerlo una empresa oficialmente registrada en su país.',
       'Tras registrarse, completa un formulario sobre su empresa y pasa una verificación; una vez aprobada, obtiene acceso completo a su interfaz.',
@@ -1006,7 +1006,7 @@ const BLOCK6: Record<string, Block6> = {
   it: {
     h: 'Come connettersi — e i vostri primi passi',
     paras1: [
-      "Potremmo continuare a raccontarvi ancora molto sulla piattaforma, ma probabilmente vi state già chiedendo: come si connette Guardian Cloud e cosa farà fin dai primi passi?",
+      "Potremmo continuare a raccontarvi ancora molto sulla piattaforma, ma probabilmente vi state già chiedendo: come si connette α-Cloud e cosa farà fin dai primi passi?",
       "Connettersi è molto facile. Andate sulla piattaforma tramite il pulsante «Connetti Cloud» qui sotto e registratevi.",
       "Poiché la piattaforma funziona secondo un modello B2B, può farlo solo un'azienda ufficialmente registrata nel proprio paese.",
       "Dopo la registrazione, compilate un modulo sulla vostra azienda e superate una verifica; una volta superata, otterrete l'accesso completo alla vostra interfaccia.",
@@ -1025,7 +1025,7 @@ const BLOCK6: Record<string, Block6> = {
   ja: {
     h: '接続方法 — そして最初のステップ',
     paras1: [
-      'プラットフォームについてはまだまだお話しできますが、おそらくすでに一つの疑問をお持ちでしょう。Guardian Cloud をどう接続するのか、そして最初のステップから何をしてくれるのか、ということです。',
+      'プラットフォームについてはまだまだお話しできますが、おそらくすでに一つの疑問をお持ちでしょう。α-Cloud をどう接続するのか、そして最初のステップから何をしてくれるのか、ということです。',
       '接続はとても簡単です。下の「Cloud に接続」ボタンからプラットフォームにアクセスし、登録してください。',
       'プラットフォームは B2B モデルで運営されているため、自国で正式に登録された企業のみが利用できます。',
       '登録後、会社に関するフォームに記入し、検証を通過します。通過後、インターフェースへの完全アクセスが得られます。',
@@ -1044,7 +1044,7 @@ const BLOCK6: Record<string, Block6> = {
   uk: {
     h: 'Як підключити — і перші кроки',
     paras1: [
-      'Ми могли б ще довго розповідати про платформу, але у вас, напевно, вже виникло питання: як підключити Guardian Cloud — і що вона робитиме з перших кроків.',
+      'Ми могли б ще довго розповідати про платформу, але у вас, напевно, вже виникло питання: як підключити α-Cloud — і що вона робитиме з перших кроків.',
       'Підключитися дуже легко. Перейдіть на платформу за кнопкою «Підключити Cloud» внизу цього блоку і пройдіть реєстрацію.',
       'Оскільки платформа працює за моделлю B2B, це може зробити лише офіційно зареєстрована у своїй країні компанія.',
       'Після реєстрації ви заповнюєте форму про компанію і проходите перевірку, а після проходження ви отримаєте повний доступ до свого інтерфейсу.',
@@ -1063,7 +1063,7 @@ const BLOCK6: Record<string, Block6> = {
   sr: {
     h: 'Kako se povezati — i vaši prvi koraci',
     paras1: [
-      'Mogli bismo vam još dugo pričati o platformi, ali verovatno vas već zanima: kako povezati Guardian Cloud i šta će raditi od prvih koraka?',
+      'Mogli bismo vam još dugo pričati o platformi, ali verovatno vas već zanima: kako povezati α-Cloud i šta će raditi od prvih koraka?',
       'Povezivanje je vrlo lako. Idite na platformu preko dugmeta „Poveži Cloud" ispod i registrujte se.',
       'Pošto platforma radi po B2B modelu, ovo može da uradi samo kompanija zvanično registrovana u svojoj zemlji.',
       'Nakon registracije popunjavate obrazac o kompaniji i prolazite verifikaciju; nakon uspešne verifikacije dobijate pun pristup svom interfejsu.',
@@ -1082,7 +1082,7 @@ const BLOCK6: Record<string, Block6> = {
   pt: {
     h: 'Como conectar — e seus primeiros passos',
     paras1: [
-      'Poderíamos continuar contando cada vez mais sobre a plataforma — mas você provavelmente já tem uma pergunta: como conectar o Guardian Cloud e o que ele fará desde os primeiros passos?',
+      'Poderíamos continuar contando cada vez mais sobre a plataforma — mas você provavelmente já tem uma pergunta: como conectar o α-Cloud e o que ele fará desde os primeiros passos?',
       'Conectar-se é muito fácil. Acesse a plataforma pelo botão "Conectar Cloud" abaixo e cadastre-se.',
       'Como a plataforma funciona em um modelo B2B, apenas uma empresa oficialmente registrada em seu país pode fazer isso.',
       'Após o cadastro, você preenche um formulário sobre sua empresa e passa por uma verificação; depois de aprovado, você obtém acesso total à sua interface.',
@@ -1101,7 +1101,7 @@ const BLOCK6: Record<string, Block6> = {
   hi: {
     h: 'कैसे जुड़ें — और आपके पहले कदम',
     paras1: [
-      'हम प्लेटफ़ॉर्म के बारे में और भी बहुत कुछ बताते रह सकते हैं — लेकिन शायद आपके मन में पहले से ही एक सवाल है: Guardian Cloud को कैसे जोड़ें, और यह पहले कदम से क्या करेगा?',
+      'हम प्लेटफ़ॉर्म के बारे में और भी बहुत कुछ बताते रह सकते हैं — लेकिन शायद आपके मन में पहले से ही एक सवाल है: α-Cloud को कैसे जोड़ें, और यह पहले कदम से क्या करेगा?',
       'जुड़ना बहुत आसान है। नीचे दिए "Cloud से जुड़ें" बटन का उपयोग करके प्लेटफ़ॉर्म पर जाएं और साइन अप करें।',
       'चूंकि यह प्लेटफ़ॉर्म B2B मॉडल पर काम करता है, केवल अपने देश में आधिकारिक रूप से पंजीकृत कंपनी ही यह कर सकती है।',
       'साइन अप के बाद, आप अपनी कंपनी के बारे में एक फॉर्म भरते हैं और सत्यापन से गुजरते हैं; इसे पास करने के बाद आपको अपने इंटरफ़ेस तक पूर्ण पहुंच मिल जाती है।',
@@ -1120,7 +1120,7 @@ const BLOCK6: Record<string, Block6> = {
   tr: {
     h: 'Nasıl bağlanılır — ve ilk adımlarınız',
     paras1: [
-      "Platform hakkında size daha çok şey anlatmaya devam edebiliriz — ama muhtemelen aklınızda zaten bir soru var: Guardian Cloud'a nasıl bağlanılır ve ilk adımlardan itibaren ne yapar?",
+      "Platform hakkında size daha çok şey anlatmaya devam edebiliriz — ama muhtemelen aklınızda zaten bir soru var: α-Cloud'a nasıl bağlanılır ve ilk adımlardan itibaren ne yapar?",
       "Bağlanmak çok kolaydır. Aşağıdaki \"Cloud'a Bağlan\" düğmesini kullanarak platforma gidin ve kaydolun.",
       "Platform B2B modeliyle çalıştığından, bunu yalnızca kendi ülkesinde resmi olarak kayıtlı bir şirket yapabilir.",
       "Kaydolduktan sonra şirketinizle ilgili bir form doldurur ve doğrulamadan geçersiniz; bunu geçtikten sonra arayüzünüze tam erişim kazanırsınız.",
@@ -1139,7 +1139,7 @@ const BLOCK6: Record<string, Block6> = {
   ar: {
     h: 'كيفية الاتصال — وخطواتكم الأولى',
     paras1: [
-      'يمكننا الاستمرار في إخباركم بالمزيد عن المنصة — لكن على الأرجح لديكم سؤال بالفعل: كيف تتصلون بـ Guardian Cloud، وماذا سيفعل منذ الخطوات الأولى؟',
+      'يمكننا الاستمرار في إخباركم بالمزيد عن المنصة — لكن على الأرجح لديكم سؤال بالفعل: كيف تتصلون بـ α-Cloud، وماذا سيفعل منذ الخطوات الأولى؟',
       'الاتصال سهل جدًا. انتقلوا إلى المنصة عبر زر "الاتصال بـ Cloud" أدناه وسجّلوا.',
       'نظرًا لأن المنصة تعمل وفق نموذج B2B، لا يمكن القيام بذلك إلا لشركة مسجلة رسميًا في بلدها.',
       'بعد التسجيل، تملؤون نموذجًا عن شركتكم وتمرّون بعملية تحقق؛ وبمجرد اجتيازها، تحصلون على وصول كامل إلى واجهتكم.',
@@ -1158,7 +1158,7 @@ const BLOCK6: Record<string, Block6> = {
   el: {
     h: 'Πώς να συνδεθείτε — και τα πρώτα σας βήματα',
     paras1: [
-      'Θα μπορούσαμε να συνεχίσουμε να σας λέμε όλο και περισσότερα για την πλατφόρμα — αλλά μάλλον ήδη έχετε μια ερώτηση: πώς συνδέετε το Guardian Cloud και τι θα κάνει από τα πρώτα βήματα;',
+      'Θα μπορούσαμε να συνεχίσουμε να σας λέμε όλο και περισσότερα για την πλατφόρμα — αλλά μάλλον ήδη έχετε μια ερώτηση: πώς συνδέετε το α-Cloud και τι θα κάνει από τα πρώτα βήματα;',
       'Η σύνδεση είναι πολύ εύκολη. Πηγαίνετε στην πλατφόρμα μέσω του κουμπιού «Σύνδεση Cloud» παρακάτω και εγγραφείτε.',
       'Επειδή η πλατφόρμα λειτουργεί με μοντέλο B2B, μόνο μια εταιρεία επίσημα εγγεγραμμένη στη χώρα της μπορεί να το κάνει αυτό.',
       'Μετά την εγγραφή, συμπληρώνετε μια φόρμα σχετικά με την εταιρεία σας και περνάτε από επαλήθευση· μόλις την περάσετε, αποκτάτε πλήρη πρόσβαση στη διεπαφή σας.',
@@ -1176,7 +1176,7 @@ const BLOCK6: Record<string, Block6> = {
   },
 };
 
-/** Owner narrative intro for the Guardian Cloud hub — localized (en / ru / zh). */
+/** Owner narrative intro for the α-Cloud hub — localized (en / ru / zh). */
 type VideoBlock = { h: string; text: string; articleText: string; articleLabel: string };
 
 const VIDEO: Record<string, VideoBlock> = {

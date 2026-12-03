@@ -31,7 +31,7 @@
       "intro": "我们创建的第一批平台是针对最脆弱的商业领域,即云基础设施。",
       "presenting": "请允许我们向你介绍两个平台:",
       "guardian_cloud": {
-        "name": "Guardian Cloud",
+        "name": "α-Cloud",
         "subtitle": "基础设施智能",
         "description": "用于任何云服务或封闭数据中心系统管理与网络安全完全自动化的平台。零人为因素,为那些绝不允许出错的系统提供 24/7 的全天候保护。",
         "cta": "了解更多",
@@ -40,7 +40,7 @@
       "mercanon": {
         "name": "ALFACAN α-Team",
         "subtitle": "运营智能",
-        "description": "适用于任何规模的电子商务商店全流程自动化的平台,其中经理的职能由自主神经网络工程师执行,内部集成了 Guardian Cloud 的全部功能,以确保你的交易平台不间断运行。",
+        "description": "适用于任何规模的电子商务商店全流程自动化的平台,其中经理的职能由自主神经网络工程师执行,内部集成了 α-Cloud 的全部功能,以确保你的交易平台不间断运行。",
         "cta": "了解更多",
         "cta_url": "https://alfa-can.com/alfa-team"
       }
@@ -152,9 +152,9 @@
   },
   "cloud": {
     "hero": {
-      "title": "Guardian Cloud",
+      "title": "α-Cloud",
       "subtitle": "您的24/7助手，永不疲倦",
-      "description": "想象一下，您有一个可靠的助手，全天候监控您的服务器和系统。它能在问题变得严重之前发现问题并自动解决。这就是Guardian Cloud。"
+      "description": "想象一下，您有一个可靠的助手，全天候监控您的服务器和系统。它能在问题变得严重之前发现问题并自动解决。这就是α-Cloud。"
     },
     "problems": {
       "title": "熟悉的问题？",
@@ -190,17 +190,17 @@
       "cta": "有解决方案！"
     },
     "howItWorks": {
-      "title": "Guardian Cloud如何工作",
+      "title": "α-Cloud如何工作",
       "subtitle": "三个简单步骤让您安心",
       "step1": {
         "title": "步骤1：安装（简单快速）",
         "whatToDo": "在您的服务器上安装一个小程序（代理）。只需5分钟。程序非常轻量，不需要太多资源。",
         "whatItLooksLike": "终端中的一个命令即可。或者通过Docker（如果您使用容器）。即使您不是技术人员，我们的团队也会在15分钟内免费帮助您。",
-        "whatHappensNext": "程序开始收集有关服务器和系统状态的信息，并将其发送到Guardian Cloud。"
+        "whatHappensNext": "程序开始收集有关服务器和系统状态的信息，并将其发送到α-Cloud。"
       },
       "step2": {
         "title": "步骤2：分析（AI在工作）",
-        "whatHappens": "Guardian Cloud分析代理收集的所有信息。人工智能查看日志、错误、性能和安全性。",
+        "whatHappens": "α-Cloud分析代理收集的所有信息。人工智能查看日志、错误、性能和安全性。",
         "howItWorks": [
           "AI了解您的系统通常如何运行",
           "它注意到出现问题时",
@@ -211,7 +211,7 @@
       },
       "step3": {
         "title": "步骤3：自动解决问题（无需人工干预）",
-        "whatHappens": "当Guardian Cloud发现问题时，它可以自行解决。您设置一次规则，系统就会遵循它们。",
+        "whatHappens": "当α-Cloud发现问题时，它可以自行解决。您设置一次规则，系统就会遵循它们。",
         "examples": [
           "服务崩溃了？Guardian会重新启动它。",
           "磁盘满了？Guardian会删除旧文件。",
@@ -222,10 +222,10 @@
       }
     },
     "capabilities": {
-      "title": "Guardian Cloud能做什么",
+      "title": "α-Cloud能做什么",
       "monitoring": {
         "title": "24/7监控",
-        "description": "Guardian Cloud从不睡觉。它全天候24小时监控您的系统。即使您的整个团队都在睡觉，Guardian也在工作并保护您的业务。",
+        "description": "α-Cloud从不睡觉。它全天候24小时监控您的系统。即使您的整个团队都在睡觉，Guardian也在工作并保护您的业务。",
         "benefits": [
           "问题即时发现",
           "您在Slack或电子邮件中收到通知",
@@ -235,7 +235,7 @@
       },
       "detection": {
         "title": "智能问题检测",
-        "description": "Guardian Cloud使用人工智能来了解您的系统什么是正常的，什么是不正常的。它会从示例中学习并变得越来越智能。",
+        "description": "α-Cloud使用人工智能来了解您的系统什么是正常的，什么是不正常的。它会从示例中学习并变得越来越智能。",
         "benefits": [
           "误报几乎消失",
           "您只看到真正的问题",
@@ -245,7 +245,7 @@
       },
       "security": {
         "title": "安全威胁检测",
-        "description": "Guardian Cloud监控安全性。它注意到可疑活动、黑客企图、数据泄露和其他威胁。",
+        "description": "α-Cloud监控安全性。它注意到可疑活动、黑客企图、数据泄露和其他威胁。",
         "benefits": [
           "您免受网络威胁",
           "黑客企图被自动阻止",
@@ -265,7 +265,7 @@
       },
       "compatibility": {
         "title": "在任何地方工作",
-        "description": "Guardian Cloud适用于任何云（AWS、Google Cloud、Azure）和您自己的服务器。一个工具适用于所有内容。",
+        "description": "α-Cloud适用于任何云（AWS、Google Cloud、Azure）和您自己的服务器。一个工具适用于所有内容。",
         "benefits": [
           "无需为每个云学习新系统",
           "所有系统的统一视图",
@@ -275,7 +275,7 @@
       },
       "reporting": {
         "title": "审计报告",
-        "description": "Guardian Cloud自动生成审计和安全合规标准（SOC2、ISO27001、GDPR）所需的报告。",
+        "description": "α-Cloud自动生成审计和安全合规标准（SOC2、ISO27001、GDPR）所需的报告。",
         "benefits": [
           "审计更快完成",
           "所有文档自动准备",
@@ -402,10 +402,10 @@
       }
     },
     "comparison": {
-      "title": "Guardian Cloud 与其他解决方案对比",
+      "title": "α-Cloud 与其他解决方案对比",
       "header": {
         "criterion": "重要事项",
-        "guardianCloud": "Guardian Cloud",
+        "guardianCloud": "α-Cloud",
         "expensiveSystems": "昂贵系统（Datadog、Splunk）",
         "manualMonitoring": "人工监控"
       },
@@ -480,12 +480,12 @@
     "faq": {
       "title": "常见问题解答",
       "q1": {
-        "question": "安装Guardian Cloud有多难？",
-        "answer": "非常简单。如果您能在终端中运行命令，5分钟内就能安装好Guardian Cloud。如果您不确定，我们的团队会免费帮助您。我们会手把手指导您。"
+        "question": "安装α-Cloud有多难？",
+        "answer": "非常简单。如果您能在终端中运行命令，5分钟内就能安装好α-Cloud。如果您不确定，我们的团队会免费帮助您。我们会手把手指导您。"
       },
       "q2": {
-        "question": "Guardian Cloud收集哪些数据？",
-        "answer": "Guardian Cloud收集错误日志、系统性能信息和安全事件。我们从不收集密码、访问密钥或个人数据。所有数据都经过加密并安全存储。"
+        "question": "α-Cloud收集哪些数据？",
+        "answer": "α-Cloud收集错误日志、系统性能信息和安全事件。我们从不收集密码、访问密钥或个人数据。所有数据都经过加密并安全存储。"
       },
       "q3": {
         "question": "我可以将其与自己的服务器一起使用吗？",
@@ -501,21 +501,21 @@
       },
       "q6": {
         "question": "我需要审计报告吗？",
-        "answer": "是的，Guardian Cloud会自动创建所有安全标准（SOC2、ISO27001、GDPR、HIPAA）所需的报告。一切都为审计做好准备。"
+        "answer": "是的，α-Cloud会自动创建所有安全标准（SOC2、ISO27001、GDPR、HIPAA）所需的报告。一切都为审计做好准备。"
       },
       "q7": {
-        "question": "Guardian Cloud如何与我的工具集成？",
-        "answer": "Guardian Cloud与流行的工具一起工作：Slack、PagerDuty、Datadog和许多其他工具。如果您需要与特定工具集成，请写信给我们——我们会帮助您。"
+        "question": "α-Cloud如何与我的工具集成？",
+        "answer": "α-Cloud与流行的工具一起工作：Slack、PagerDuty、Datadog和许多其他工具。如果您需要与特定工具集成，请写信给我们——我们会帮助您。"
       },
       "q8": {
         "question": "您提供什么正常运行时间保证？",
-        "answer": "小企业计划：99%正常运行时间\n成长型公司计划：99.5%正常运行时间\n大公司计划：99.9%正常运行时间\n这意味着Guardian Cloud几乎总是可用。实际上排除了停机时间。"
+        "answer": "小企业计划：99%正常运行时间\n成长型公司计划：99.5%正常运行时间\n大公司计划：99.9%正常运行时间\n这意味着α-Cloud几乎总是可用。实际上排除了停机时间。"
       }
     },
     "finalCTA": {
       "title": "准备好改变了吗？",
-      "subtitle": "加入已经使用Guardian Cloud的公司行列",
-      "description": "无需再等待。立即免费试用Guardian Cloud。10天完整访问。不需要信用卡。随时取消。",
+      "subtitle": "加入已经使用α-Cloud的公司行列",
+      "description": "无需再等待。立即免费试用α-Cloud。10天完整访问。不需要信用卡。随时取消。",
       "primaryButton": "开始免费试用",
       "secondaryButton": "预约演示",
       "note": "不需要信用卡。随时取消。24/7支持。"
@@ -663,7 +663,7 @@
         "product": {
           "label": "感兴趣的产品",
           "options": [
-            "Guardian Cloud",
+            "α-Cloud",
             "ALFACAN α-Team",
             "两种产品"
           ]
@@ -683,7 +683,7 @@
     "company": "公司",
     "companyDesc": "领先的网络安全和自动化AI解决方案",
     "products": "产品",
-    "guardianCloud": "Guardian Cloud",
+    "guardianCloud": "α-Cloud",
     "guardianOps": "ALFACAN α-Team",
     "about": "关于我们",
     "aboutUs": "关于公司",
@@ -828,8 +828,8 @@
       "tier_free_name": "提问与规划",
       "tier_free_price": "免费",
       "tier_free_desc": "Ask 与 Architect 模式每小时 10 分钟内免费。",
-      "guardian_addon_label": "面向 Guardian Cloud 客户",
-      "guardian_addon_text": "付费 Guardian Cloud 方案可享时长包及所有 AI Studio 产品 10% 折扣。"
+      "guardian_addon_label": "面向 α-Cloud 客户",
+      "guardian_addon_text": "付费 α-Cloud 方案可享时长包及所有 AI Studio 产品 10% 折扣。"
     },
     "section_launch": {
       "title": "平台将于 8 月 10 日上线",
@@ -954,7 +954,7 @@
     "section_status": {
       "title": "当前状态",
       "badge": "后端完成 · 端到端验证",
-      "text": "后端已完全完成并经过端到端验证。实时交互式 AI 董事会已激活。α-Tester 与 Guardian Cloud 和 α-Coder 共享同一个模型集群——一个 GPU 轮廓服务所有三个产品。商业发布将在主平台部署完成后进行。",
+      "text": "后端已完全完成并经过端到端验证。实时交互式 AI 董事会已激活。α-Tester 与 α-Cloud 和 α-Coder 共享同一个模型集群——一个 GPU 轮廓服务所有三个产品。商业发布将在主平台部署完成后进行。",
       "cta": "联系我们",
       "cta_url": "/contact"
     },

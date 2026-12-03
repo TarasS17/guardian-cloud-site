@@ -5,7 +5,7 @@ import { useLocale } from '@/lib/i18n/LocaleContext';
 import WaitlistForm from '@/components/WaitlistForm';
 
 /*
- * Кнопка регистрации, общая для Guardian Cloud и AI Studio.
+ * Кнопка регистрации, общая для α-Cloud и AI Studio.
  *
  * Оба контура сейчас недоступны: cloud.alfa-can.com и studio.alfa-can.com не отвечают
  * (переезд с GCP). Кнопки НЕ отключены и не ведут в оборванное соединение, по клику
@@ -37,33 +37,33 @@ const COPY: Record<Product, Record<string, Copy>> = {
     ru: {
       title: 'Идёт модернизация платформы',
       body: 'Сейчас проводится модернизация платформы. Запуск — 10 декабря 2026 г.',
-      ask: 'Если вы оставите свою почту, мы сообщим вам лично, чтобы вы могли полностью протестировать работу новой архитектуры и функций платформы α-Cloud (Guardian Cloud). Надеемся, что вы станете нашим клиентом.',
+      ask: 'Если вы оставите свою почту, мы сообщим вам лично, чтобы вы могли полностью протестировать работу новой архитектуры и функций платформы α-Cloud (α-Cloud). Надеемся, что вы станете нашим клиентом.',
       close: 'Закрыть',
     },
     en: {
       title: 'The platform is being upgraded',
       body: 'We are upgrading the platform right now. Launch: 10 December 2026.',
-      ask: 'Leave your e-mail and we will let you know personally, so you can fully test the new architecture and features of the α-Cloud platform (Guardian Cloud). We hope you will become our client.',
+      ask: 'Leave your e-mail and we will let you know personally, so you can fully test the new architecture and features of the α-Cloud platform (α-Cloud). We hope you will become our client.',
       close: 'Close',
     },
     zh: {
       title: '平台正在升級',
       body: '平台目前正在進行升級，將於 2026 年 12 月 10 日上線。',
-      ask: '留下您的電子郵件，我們會親自通知您，讓您全面測試 α-Cloud 平台（Guardian Cloud）的新架構與功能。期待您成為我們的客戶。',
+      ask: '留下您的電子郵件，我們會親自通知您，讓您全面測試 α-Cloud 平台（α-Cloud）的新架構與功能。期待您成為我們的客戶。',
       close: '關閉',
     },
-    fr: { title: 'La plateforme est en cours de modernisation', body: 'Nous modernisons actuellement la plateforme. Lancement : 10 décembre 2026.', ask: "Laissez votre e-mail et nous vous préviendrons personnellement pour que vous puissiez tester pleinement la nouvelle architecture et les fonctions de la plateforme α-Cloud (Guardian Cloud). Nous espérons vous compter parmi nos clients.", close: 'Fermer' },
-    de: { title: 'Die Plattform wird modernisiert', body: 'Wir modernisieren die Plattform gerade. Start: 10. Dezember 2026.', ask: 'Hinterlassen Sie Ihre E-Mail, dann informieren wir Sie persönlich, damit Sie die neue Architektur und die Funktionen der Plattform α-Cloud (Guardian Cloud) vollständig testen können. Wir hoffen, Sie als Kunden zu gewinnen.', close: 'Schließen' },
-    es: { title: 'La plataforma se está modernizando', body: 'Estamos modernizando la plataforma. Lanzamiento: 10 de diciembre de 2026.', ask: 'Déjanos tu correo y te avisaremos personalmente para que puedas probar a fondo la nueva arquitectura y las funciones de la plataforma α-Cloud (Guardian Cloud). Esperamos que te conviertas en nuestro cliente.', close: 'Cerrar' },
-    it: { title: 'La piattaforma è in fase di aggiornamento', body: 'Stiamo aggiornando la piattaforma. Lancio: 10 dicembre 2026.', ask: "Lasciaci la tua e-mail e ti avviseremo personalmente, così potrai testare a fondo la nuova architettura e le funzioni della piattaforma α-Cloud (Guardian Cloud). Speriamo che diventerai nostro cliente.", close: 'Chiudi' },
-    ja: { title: 'プラットフォームを刷新中です', body: '現在プラットフォームの刷新を行っています。ローンチは2026年12月10日です。', ask: 'メールアドレスを残していただければ、α-Cloud（Guardian Cloud）プラットフォームの新しいアーキテクチャと機能を十分にお試しいただけるよう、個別にご連絡します。お客様になっていただけることを願っています。', close: '閉じる' },
-    uk: { title: 'Триває модернізація платформи', body: 'Зараз триває модернізація платформи. Запуск — 10 грудня 2026 р.', ask: 'Якщо ви залишите свою пошту, ми повідомимо вас особисто, щоб ви могли повністю протестувати роботу нової архітектури та функцій платформи α-Cloud (Guardian Cloud). Сподіваємося, що ви станете нашим клієнтом.', close: 'Закрити' },
-    sr: { title: 'Платформа се модернизује', body: 'Тренутно модернизујемо платформу. Покретање: 10. децембар 2026.', ask: 'Ако оставите своју адресу е-поште, обавестићемо вас лично како бисте могли у потпуности да тестирате нову архитектуру и функције платформе α-Cloud (Guardian Cloud). Надамо се да ћете постати наш клијент.', close: 'Затвори' },
-    pt: { title: 'A plataforma está a ser modernizada', body: 'Estamos a modernizar a plataforma. Lançamento: 10 de dezembro de 2026.', ask: 'Deixe o seu e-mail e avisamo-lo pessoalmente, para que possa testar a fundo a nova arquitetura e as funções da plataforma α-Cloud (Guardian Cloud). Esperamos que se torne nosso cliente.', close: 'Fechar' },
-    hi: { title: 'प्लेटफ़ॉर्म का आधुनिकीकरण चल रहा है', body: 'अभी प्लेटफ़ॉर्म का आधुनिकीकरण किया जा रहा है। लॉन्च: 10 दिसंबर 2026।', ask: 'अपना ईमेल छोड़ें, हम आपको व्यक्तिगत रूप से सूचित करेंगे ताकि आप α-Cloud (Guardian Cloud) प्लेटफ़ॉर्म की नई संरचना और सुविधाओं का पूरा परीक्षण कर सकें। हमें आशा है कि आप हमारे ग्राहक बनेंगे।', close: 'बंद करें' },
-    tr: { title: 'Platform modernize ediliyor', body: 'Platformu şu anda modernize ediyoruz. Lansman: 10 Aralık 2026.', ask: "E-postanızı bırakın, α-Cloud (Guardian Cloud) platformunun yeni mimarisini ve işlevlerini tam olarak test edebilmeniz için size bizzat haber verelim. Müşterimiz olmanızı umuyoruz.", close: 'Kapat' },
-    ar: { title: 'المنصة قيد التحديث', body: 'نقوم حاليًا بتحديث المنصة. الإطلاق: 10 ديسمبر 2026.', ask: 'اترك بريدك الإلكتروني وسنبلغك شخصيًا لتتمكن من اختبار البنية الجديدة ووظائف منصة α-Cloud (Guardian Cloud) بالكامل. نأمل أن تصبح عميلًا لدينا.', close: 'إغلاق' },
-    el: { title: 'Η πλατφόρμα εκσυγχρονίζεται', body: 'Αυτή τη στιγμή εκσυγχρονίζουμε την πλατφόρμα. Κυκλοφορία: 10 Δεκεμβρίου 2026.', ask: 'Αφήστε το e-mail σας και θα σας ενημερώσουμε προσωπικά, ώστε να δοκιμάσετε πλήρως τη νέα αρχιτεκτονική και τις λειτουργίες της πλατφόρμας α-Cloud (Guardian Cloud). Ελπίζουμε να γίνετε πελάτης μας.', close: 'Κλείσιμο' },
+    fr: { title: 'La plateforme est en cours de modernisation', body: 'Nous modernisons actuellement la plateforme. Lancement : 10 décembre 2026.', ask: "Laissez votre e-mail et nous vous préviendrons personnellement pour que vous puissiez tester pleinement la nouvelle architecture et les fonctions de la plateforme α-Cloud (α-Cloud). Nous espérons vous compter parmi nos clients.", close: 'Fermer' },
+    de: { title: 'Die Plattform wird modernisiert', body: 'Wir modernisieren die Plattform gerade. Start: 10. Dezember 2026.', ask: 'Hinterlassen Sie Ihre E-Mail, dann informieren wir Sie persönlich, damit Sie die neue Architektur und die Funktionen der Plattform α-Cloud (α-Cloud) vollständig testen können. Wir hoffen, Sie als Kunden zu gewinnen.', close: 'Schließen' },
+    es: { title: 'La plataforma se está modernizando', body: 'Estamos modernizando la plataforma. Lanzamiento: 10 de diciembre de 2026.', ask: 'Déjanos tu correo y te avisaremos personalmente para que puedas probar a fondo la nueva arquitectura y las funciones de la plataforma α-Cloud (α-Cloud). Esperamos que te conviertas en nuestro cliente.', close: 'Cerrar' },
+    it: { title: 'La piattaforma è in fase di aggiornamento', body: 'Stiamo aggiornando la piattaforma. Lancio: 10 dicembre 2026.', ask: "Lasciaci la tua e-mail e ti avviseremo personalmente, così potrai testare a fondo la nuova architettura e le funzioni della piattaforma α-Cloud (α-Cloud). Speriamo che diventerai nostro cliente.", close: 'Chiudi' },
+    ja: { title: 'プラットフォームを刷新中です', body: '現在プラットフォームの刷新を行っています。ローンチは2026年12月10日です。', ask: 'メールアドレスを残していただければ、α-Cloud（α-Cloud）プラットフォームの新しいアーキテクチャと機能を十分にお試しいただけるよう、個別にご連絡します。お客様になっていただけることを願っています。', close: '閉じる' },
+    uk: { title: 'Триває модернізація платформи', body: 'Зараз триває модернізація платформи. Запуск — 10 грудня 2026 р.', ask: 'Якщо ви залишите свою пошту, ми повідомимо вас особисто, щоб ви могли повністю протестувати роботу нової архітектури та функцій платформи α-Cloud (α-Cloud). Сподіваємося, що ви станете нашим клієнтом.', close: 'Закрити' },
+    sr: { title: 'Платформа се модернизује', body: 'Тренутно модернизујемо платформу. Покретање: 10. децембар 2026.', ask: 'Ако оставите своју адресу е-поште, обавестићемо вас лично како бисте могли у потпуности да тестирате нову архитектуру и функције платформе α-Cloud (α-Cloud). Надамо се да ћете постати наш клијент.', close: 'Затвори' },
+    pt: { title: 'A plataforma está a ser modernizada', body: 'Estamos a modernizar a plataforma. Lançamento: 10 de dezembro de 2026.', ask: 'Deixe o seu e-mail e avisamo-lo pessoalmente, para que possa testar a fundo a nova arquitetura e as funções da plataforma α-Cloud (α-Cloud). Esperamos que se torne nosso cliente.', close: 'Fechar' },
+    hi: { title: 'प्लेटफ़ॉर्म का आधुनिकीकरण चल रहा है', body: 'अभी प्लेटफ़ॉर्म का आधुनिकीकरण किया जा रहा है। लॉन्च: 10 दिसंबर 2026।', ask: 'अपना ईमेल छोड़ें, हम आपको व्यक्तिगत रूप से सूचित करेंगे ताकि आप α-Cloud (α-Cloud) प्लेटफ़ॉर्म की नई संरचना और सुविधाओं का पूरा परीक्षण कर सकें। हमें आशा है कि आप हमारे ग्राहक बनेंगे।', close: 'बंद करें' },
+    tr: { title: 'Platform modernize ediliyor', body: 'Platformu şu anda modernize ediyoruz. Lansman: 10 Aralık 2026.', ask: "E-postanızı bırakın, α-Cloud (α-Cloud) platformunun yeni mimarisini ve işlevlerini tam olarak test edebilmeniz için size bizzat haber verelim. Müşterimiz olmanızı umuyoruz.", close: 'Kapat' },
+    ar: { title: 'المنصة قيد التحديث', body: 'نقوم حاليًا بتحديث المنصة. الإطلاق: 10 ديسمبر 2026.', ask: 'اترك بريدك الإلكتروني وسنبلغك شخصيًا لتتمكن من اختبار البنية الجديدة ووظائف منصة α-Cloud (α-Cloud) بالكامل. نأمل أن تصبح عميلًا لدينا.', close: 'إغلاق' },
+    el: { title: 'Η πλατφόρμα εκσυγχρονίζεται', body: 'Αυτή τη στιγμή εκσυγχρονίζουμε την πλατφόρμα. Κυκλοφορία: 10 Δεκεμβρίου 2026.', ask: 'Αφήστε το e-mail σας και θα σας ενημερώσουμε προσωπικά, ώστε να δοκιμάσετε πλήρως τη νέα αρχιτεκτονική και τις λειτουργίες της πλατφόρμας α-Cloud (α-Cloud). Ελπίζουμε να γίνετε πελάτης μας.', close: 'Κλείσιμο' },
   },
   studio: {
     ru: {

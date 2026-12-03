@@ -64,7 +64,7 @@ export default function Header() {
           {regCount !== null && (
             <div
               className="hidden md:flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/5 px-3.5 py-1.5"
-              title="On Guardian Cloud now"
+              title="On α-Cloud now"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" aria-hidden="true" />
               <Users size={15} className="text-cyan-400" aria-hidden="true" />

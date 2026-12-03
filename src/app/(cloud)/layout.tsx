@@ -11,7 +11,7 @@ const LABELS: Record<string, { overview: string; billing: string }> = {
 };
 
 /**
- * Guardian Cloud sub-site shell: a sticky module menu under the main header,
+ * α-Cloud sub-site shell: a sticky module menu under the main header,
  * shared by the hub and every module page. Module names stay English (brand);
  * Overview / Tariffs & Billing are localized.
  */

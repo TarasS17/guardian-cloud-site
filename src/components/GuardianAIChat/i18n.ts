@@ -12,7 +12,7 @@ export const videoData = {
   logo: { path: '/videos/logo1.mp4' },
   cloud_intro: { path: '/videos/guardian_cl.mp4' },
   home: { title: 'About The Platform', path: '/videos/home_intro.mp4' },
-  cloud: { title: 'Guardian Cloud Intro', path: '/videos/guardian_cloud_intro.mp4' },
+  cloud: { title: 'α-Cloud Intro', path: '/videos/guardian_cloud_intro.mp4' },
   ops: { title: 'GuardianOps Intro', path: '/videos/guardianops_intro.mp4' },
   referral: { title: 'Referral Program Intro', path: '/videos/referral_intro.mp4' },
 };
@@ -35,7 +35,7 @@ type TranslationRecord = any; // Simplified for brevity
 
 const getRuTranslations = (): TranslationRecord => ({
     ceoWelcome: "Приветствую! Я главный инженер проекта GuardianAI, Оксана Власова. Рада видеть вас на нашей платформе! Guardian AI — это интеллектуальная экосистема нового поколения для бизнеса. Нейросеть для системного администрирования облачных платформ и их кибербезопасности, а также комплексного обслуживания e-commerce. Guardian AI помогает и обслуживает вас 24/7. Давайте вначале познакомимся. Для этого пожалуйста заполните форму.",
-    postFormMessage: (name: string) => `Приятно познакомиться, ${name}! Спасибо за предоставленную информацию. Теперь я готова ответить на ваши вопросы о наших продуктах. Вы можете спросить меня о Guardian Cloud, GuardianOps или нашей реферальной программе.`,
+    postFormMessage: (name: string) => `Приятно познакомиться, ${name}! Спасибо за предоставленную информацию. Теперь я готова ответить на ваши вопросы о наших продуктах. Вы можете спросить меня о α-Cloud, GuardianOps или нашей реферальной программе.`,
     specialists: {
         ceo: {
             name: "Оксана Власова",
@@ -43,20 +43,20 @@ const getRuTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Оксана Власова",
-            title: "Главный инженер, Guardian Cloud",
-            greeting: (name: string) => `Привет, ${name}! Меня зовут Оксана Власова, главный инженер Guardian Cloud. Guardian Cloud — это интеллектуальная экосистема, которая автоматизирует рутинные задачи (логи, патчи, обновления), защищает от кибератак в реальном времени и гарантирует 99.9% uptime. Ваши клиенты всегда получают доступ к сервису, а вы — сохранённый бюджет и репутацию. Готова ответить на все ваши вопросы!`,
+            title: "Главный инженер, α-Cloud",
+            greeting: (name: string) => `Привет, ${name}! Меня зовут Оксана Власова, главный инженер α-Cloud. α-Cloud — это интеллектуальная экосистема, которая автоматизирует рутинные задачи (логи, патчи, обновления), защищает от кибератак в реальном времени и гарантирует 99.9% uptime. Ваши клиенты всегда получают доступ к сервису, а вы — сохранённый бюджет и репутацию. Готова ответить на все ваши вопросы!`,
             faq: [
-                { q: "Что что такое Guardian Cloud?", a: "Guardian Cloud — это специализированный модуль..." },
-                { q: "Как он работает?", a: "Guardian Cloud работает как полностью автономная система..." },
-                { q: "Какие модели используются в модуле?", a: "В модуле Guardian Cloud используются следующие модели..." },
-                { q: "На каком языке написан модуль?", a: "Guardian Cloud написан на языке Go..." },
-                { q: "Какие сервера и на каких платформах может работать Cloud?", a: "Guardian Cloud поддерживает работу на GCP, Azure, AWS..." },
-                { q: "Кто разработчик платформы?", a: "Разработчик платформы Guardian Cloud — компания AlfaCan Defence Group..." },
-                { q: "Как происходит интеграция Guardian Cloud с существующей инфраструктурой?", a: "Через API, SDK или локальное развёртывание..." },
+                { q: "Что что такое α-Cloud?", a: "α-Cloud — это специализированный модуль..." },
+                { q: "Как он работает?", a: "α-Cloud работает как полностью автономная система..." },
+                { q: "Какие модели используются в модуле?", a: "В модуле α-Cloud используются следующие модели..." },
+                { q: "На каком языке написан модуль?", a: "α-Cloud написан на языке Go..." },
+                { q: "Какие сервера и на каких платформах может работать Cloud?", a: "α-Cloud поддерживает работу на GCP, Azure, AWS..." },
+                { q: "Кто разработчик платформы?", a: "Разработчик платформы α-Cloud — компания AlfaCan Defence Group..." },
+                { q: "Как происходит интеграция α-Cloud с существующей инфраструктурой?", a: "Через API, SDK или локальное развёртывание..." },
                 { q: "Какие гарантии безопасности предоставляет платформа?", a: "Многоуровневая защита, соответствие международным стандартам..." },
                 { q: "Как происходит обучение и адаптация ИИ под специфику бизнеса?", a: "Модели анализируют стиль работы, тактики и данные клиента..." },
                 { q: "Какие тарифы и условия сотрудничества предлагает AlfaCan Defence Group?", a: "Тарифы от базового до Enterprise..." },
-                { q: "Какие кейсы успешного применения Guardian Cloud уже есть?", a: "Примеры из e-commerce, финансового сектора, логистики..." },
+                { q: "Какие кейсы успешного применения α-Cloud уже есть?", a: "Примеры из e-commerce, финансового сектора, логистики..." },
                 { q: "Как происходит техническая поддержка и обновление системы?", a: "Круглосуточная поддержка, автоматическое обновление..." },
             ]
         },
@@ -79,7 +79,7 @@ const getRuTranslations = (): TranslationRecord => ({
         learnTechnology: "Узнать о технологии",
         startChat: "Перейти к общению",
         talkToSpecialist: "Говорить со специалистом",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -118,13 +118,13 @@ const getRuTranslations = (): TranslationRecord => ({
         close: "Закрыть",
         selectVideo: "Выберите видео для просмотра"
     },
-    systemInstruction: "Вы - полезный ассистент GuardianAI, который помогает клиентам узнать о наших продуктах: Guardian Cloud, GuardianOps и Реферальной программе.",
+    systemInstruction: "Вы - полезный ассистент GuardianAI, который помогает клиентам узнать о наших продуктах: α-Cloud, GuardianOps и Реферальной программе.",
     placeholder: "Задайте свой вопрос...",
 });
 
 const getEnTranslations = (): TranslationRecord => ({
     ceoWelcome: "Greetings! I am the Chief Engineer of GuardianAI project, Oksana Vlasova. Glad to see you on our platform! Guardian AI is a next-generation intelligent ecosystem for business. A neural network for cloud platform system administration and cybersecurity, as well as comprehensive e-commerce service. Guardian AI helps and serves you 24/7. Let's get acquainted first. Please fill out the form.",
-    postFormMessage: (name: string) => `Nice to meet you, ${name}! Thank you for providing your information. Now I'm ready to answer your questions about our products. You can ask me about Guardian Cloud, GuardianOps, or our referral program.`,
+    postFormMessage: (name: string) => `Nice to meet you, ${name}! Thank you for providing your information. Now I'm ready to answer your questions about our products. You can ask me about α-Cloud, GuardianOps, or our referral program.`,
     specialists: {
         ceo: {
             name: "Oksana Vlasova",
@@ -132,8 +132,8 @@ const getEnTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Oksana Vlasova",
-            title: "Chief Engineer, Guardian Cloud",
-            greeting: (name: string) => `Hi, ${name}! My name is Oksana Vlasova, Chief Engineer of Guardian Cloud. Guardian Cloud is an intelligent ecosystem that automates routine tasks (logs, patches, updates), protects against cyberattacks in real time, and guarantees 99.9% uptime. Your clients always get access to the service, while you save budget and reputation. I'm ready to answer all your questions!`,
+            title: "Chief Engineer, α-Cloud",
+            greeting: (name: string) => `Hi, ${name}! My name is Oksana Vlasova, Chief Engineer of α-Cloud. α-Cloud is an intelligent ecosystem that automates routine tasks (logs, patches, updates), protects against cyberattacks in real time, and guarantees 99.9% uptime. Your clients always get access to the service, while you save budget and reputation. I'm ready to answer all your questions!`,
             faq: []
         },
         ops: {
@@ -155,7 +155,7 @@ const getEnTranslations = (): TranslationRecord => ({
         learnTechnology: "Learn About Technology",
         startChat: "Start Chat",
         talkToSpecialist: "Talk to Specialist",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -194,7 +194,7 @@ const getEnTranslations = (): TranslationRecord => ({
         close: "Close",
         selectVideo: "Select a video to watch"
     },
-    systemInstruction: "You are a helpful GuardianAI assistant that helps clients learn about our products: Guardian Cloud, GuardianOps, and the Referral Program.",
+    systemInstruction: "You are a helpful GuardianAI assistant that helps clients learn about our products: α-Cloud, GuardianOps, and the Referral Program.",
     placeholder: "Ask your question...",
 });
 
@@ -202,7 +202,7 @@ const getEnTranslations = (): TranslationRecord => ({
 // Chinese translations
 const getCnTranslations = (): TranslationRecord => ({
     ceoWelcome: "您好！我是 GuardianAI 项目的总工程师 Oksana Vlasova。很高兴在我们的平台上见到您！Guardian AI 是新一代商业智能生态系统。用于云平台系统管理和网络安全的神经网络，以及电子商务的综合服务。Guardian AI 全天候为您提供帮助和服务。让我们先认识一下。请填写表格。",
-    postFormMessage: (name: string) => `很高兴认识您，${name}！感谢您提供的信息。现在我准备好回答您关于我们产品的问题了。您可以询问我关于 Guardian Cloud、GuardianOps 或我们的推荐计划。`,
+    postFormMessage: (name: string) => `很高兴认识您，${name}！感谢您提供的信息。现在我准备好回答您关于我们产品的问题了。您可以询问我关于 α-Cloud、GuardianOps 或我们的推荐计划。`,
     specialists: {
         ceo: {
             name: "Oksana Vlasova",
@@ -210,8 +210,8 @@ const getCnTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Oksana Vlasova",
-            title: "总工程师，Guardian Cloud",
-            greeting: (name: string) => `您好，${name}！我叫 Oksana Vlasova，是 Guardian Cloud 的总工程师。Guardian Cloud 是一个智能生态系统，可自动化常规任务（日志、补丁、更新），实时防御网络攻击，并保证 99.9% 的 uptime。您的客户始终可以访问服务，而您则节省预算并维护声誉。我随时准备回答您的所有问题！`,
+            title: "总工程师，α-Cloud",
+            greeting: (name: string) => `您好，${name}！我叫 Oksana Vlasova，是 α-Cloud 的总工程师。α-Cloud 是一个智能生态系统，可自动化常规任务（日志、补丁、更新），实时防御网络攻击，并保证 99.9% 的 uptime。您的客户始终可以访问服务，而您则节省预算并维护声誉。我随时准备回答您的所有问题！`,
             faq: []
         },
         ops: {
@@ -233,7 +233,7 @@ const getCnTranslations = (): TranslationRecord => ({
         learnTechnology: "了解技术",
         startChat: "开始聊天",
         talkToSpecialist: "与专家交谈",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -272,14 +272,14 @@ const getCnTranslations = (): TranslationRecord => ({
         close: "关闭",
         selectVideo: "选择要观看的视频"
     },
-    systemInstruction: "您是一位有用的 GuardianAI 助手，帮助客户了解我们的产品：Guardian Cloud、GuardianOps 和推荐计划。",
+    systemInstruction: "您是一位有用的 GuardianAI 助手，帮助客户了解我们的产品：α-Cloud、GuardianOps 和推荐计划。",
     placeholder: "提出您的问题...",
 });
 
 // French translations
 const getFrTranslations = (): TranslationRecord => ({
     ceoWelcome: "Salutations ! Je suis l'ingénieure en chef du projet GuardianAI, Oksana Vlasova. Ravie de vous voir sur notre plateforme ! Guardian AI est un écosystème intelligent de nouvelle génération pour les entreprises. Un réseau neuronal pour l'administration système des plateformes cloud et leur cybersécurité, ainsi qu'un service complet de commerce électronique. Guardian AI vous aide et vous sert 24h/24 et 7j/7. Faisons d'abord connaissance. Veuillez remplir le formulaire.",
-    postFormMessage: (name: string) => `Ravi de vous rencontrer, ${name} ! Merci d'avoir fourni vos informations. Je suis maintenant prêt à répondre à vos questions sur nos produits. Vous pouvez me poser des questions sur Guardian Cloud, GuardianOps ou notre programme de parrainage.`,
+    postFormMessage: (name: string) => `Ravi de vous rencontrer, ${name} ! Merci d'avoir fourni vos informations. Je suis maintenant prêt à répondre à vos questions sur nos produits. Vous pouvez me poser des questions sur α-Cloud, GuardianOps ou notre programme de parrainage.`,
     specialists: {
         ceo: {
             name: "Oksana Vlasova",
@@ -287,8 +287,8 @@ const getFrTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Oksana Vlasova",
-            title: "Ingénieur en chef, Guardian Cloud",
-            greeting: (name: string) => `Bonjour ${name} ! Je m'appelle Oksana Vlasova, ingénieur en chef de Guardian Cloud. Guardian Cloud est un écosystème intelligent qui automatise les tâches routinières (journaux, correctifs, mises à jour), protège contre les cyberattaques en temps réel et garantit un uptime de 99,9 %. Vos clients ont toujours accès au service, tandis que vous économisez budget et réputation. Je suis prête à répondre à toutes vos questions !`,
+            title: "Ingénieur en chef, α-Cloud",
+            greeting: (name: string) => `Bonjour ${name} ! Je m'appelle Oksana Vlasova, ingénieur en chef de α-Cloud. α-Cloud est un écosystème intelligent qui automatise les tâches routinières (journaux, correctifs, mises à jour), protège contre les cyberattaques en temps réel et garantit un uptime de 99,9 %. Vos clients ont toujours accès au service, tandis que vous économisez budget et réputation. Je suis prête à répondre à toutes vos questions !`,
             faq: []
         },
         ops: {
@@ -310,7 +310,7 @@ const getFrTranslations = (): TranslationRecord => ({
         learnTechnology: "En savoir plus sur la technologie",
         startChat: "Commencer la discussion",
         talkToSpecialist: "Parler à un spécialiste",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -349,14 +349,14 @@ const getFrTranslations = (): TranslationRecord => ({
         close: "Fermer",
         selectVideo: "Sélectionnez une vidéo à regarder"
     },
-    systemInstruction: "Vous êtes un assistant GuardianAI utile qui aide les clients à découvrir nos produits : Guardian Cloud, GuardianOps et le programme de parrainage.",
+    systemInstruction: "Vous êtes un assistant GuardianAI utile qui aide les clients à découvrir nos produits : α-Cloud, GuardianOps et le programme de parrainage.",
     placeholder: "Posez votre question...",
 });
 
 // German translations
 const getDeTranslations = (): TranslationRecord => ({
     ceoWelcome: "Grüße! Ich bin die Chefingenieurin des GuardianAI-Projekts, Oksana Vlasova. Freut mich, Sie auf unserer Plattform zu sehen! Guardian AI ist ein intelligentes Ökosystem der nächsten Generation für Unternehmen. Ein neuronales Netzwerk für die Systemadministration von Cloud-Plattformen und deren Cybersicherheit sowie umfassenden E-Commerce-Service. Guardian AI hilft und dient Ihnen rund um die Uhr. Lassen Sie uns zunächst Bekanntschaft machen. Bitte füllen Sie das Formular aus.",
-    postFormMessage: (name: string) => `Freut mich, Sie kennenzulernen, ${name}! Vielen Dank für Ihre Informationen. Jetzt bin ich bereit, Ihre Fragen zu unseren Produkten zu beantworten. Sie können mich über Guardian Cloud, GuardianOps oder unser Empfehlungsprogramm befragen.`,
+    postFormMessage: (name: string) => `Freut mich, Sie kennenzulernen, ${name}! Vielen Dank für Ihre Informationen. Jetzt bin ich bereit, Ihre Fragen zu unseren Produkten zu beantworten. Sie können mich über α-Cloud, GuardianOps oder unser Empfehlungsprogramm befragen.`,
     specialists: {
         ceo: {
             name: "Oksana Vlasova",
@@ -364,8 +364,8 @@ const getDeTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Oksana Vlasova",
-            title: "Chefingenieur, Guardian Cloud",
-            greeting: (name: string) => `Hallo ${name}! Mein Name ist Oksana Vlasova, Chefingenieur von Guardian Cloud. Guardian Cloud ist ein intelligentes Ökosystem, das Routineaufgaben (Logs, Patches, Updates) automatisiert, in Echtzeit vor Cyberangriffen schützt und 99,9 % uptime garantiert. Ihre Kunden haben immer Zugriff auf den Service, während Sie Budget und Reputation sparen. Ich bin bereit, alle Ihre Fragen zu beantworten!`,
+            title: "Chefingenieur, α-Cloud",
+            greeting: (name: string) => `Hallo ${name}! Mein Name ist Oksana Vlasova, Chefingenieur von α-Cloud. α-Cloud ist ein intelligentes Ökosystem, das Routineaufgaben (Logs, Patches, Updates) automatisiert, in Echtzeit vor Cyberangriffen schützt und 99,9 % uptime garantiert. Ihre Kunden haben immer Zugriff auf den Service, während Sie Budget und Reputation sparen. Ich bin bereit, alle Ihre Fragen zu beantworten!`,
             faq: []
         },
         ops: {
@@ -387,7 +387,7 @@ const getDeTranslations = (): TranslationRecord => ({
         learnTechnology: "Über Technologie erfahren",
         startChat: "Chat starten",
         talkToSpecialist: "Mit Spezialist sprechen",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -426,14 +426,14 @@ const getDeTranslations = (): TranslationRecord => ({
         close: "Schließen",
         selectVideo: "Wählen Sie ein Video aus"
     },
-    systemInstruction: "Sie sind ein hilfreicher GuardianAI-Assistent, der Kunden dabei hilft, mehr über unsere Produkte zu erfahren: Guardian Cloud, GuardianOps und das Empfehlungsprogramm.",
+    systemInstruction: "Sie sind ein hilfreicher GuardianAI-Assistent, der Kunden dabei hilft, mehr über unsere Produkte zu erfahren: α-Cloud, GuardianOps und das Empfehlungsprogramm.",
     placeholder: "Stellen Sie Ihre Frage...",
 });
 
 // Polish - full translation by language expert
 const getPlTranslations = (): TranslationRecord => ({
     ceoWelcome: "Witam! Jestem głównym inżynierem projektu GuardianAI, Oksana Vlasova. Cieszę się, że mogę Cię widzieć na naszej platformie! Guardian AI to inteligentny ekosystem nowej generacji dla biznesu. Sieć neuronowa do administracji systemowej platform chmurowych i ich cyberbezpieczeństwa, a także kompleksowej obsługi e-commerce. Guardian AI pomaga i obsługuje Cię 24/7. Najpierw się poznajmy. W tym celu proszę wypełnić formularz.",
-    postFormMessage: (name: string) => `Miło mi Cię poznać, ${name}! Dziękuję za podanie informacji. Teraz jestem gotowa odpowiedzieć na Twoje pytania dotyczące naszych produktów. Możesz zapytać mnie o Guardian Cloud, GuardianOps lub nasz program partnerski.`,
+    postFormMessage: (name: string) => `Miło mi Cię poznać, ${name}! Dziękuję za podanie informacji. Teraz jestem gotowa odpowiedzieć na Twoje pytania dotyczące naszych produktów. Możesz zapytać mnie o α-Cloud, GuardianOps lub nasz program partnerski.`,
     specialists: {
         ceo: {
             name: "Oksana Vlasova",
@@ -441,8 +441,8 @@ const getPlTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Oksana Vlasova",
-            title: "Główny inżynier, Guardian Cloud",
-            greeting: (name: string) => `Cześć ${name}! Nazywam się Oksana Vlasova, główny inżynier Guardian Cloud. Guardian Cloud to inteligentny ekosystem, który automatyzuje rutynowe zadania (logi, łatki, aktualizacje), chroni przed cyberatakami w czasie rzeczywistym i gwarantuje 99,9% uptime. Twoi klienci zawsze mają dostęp do usługi, a Ty oszczędzasz budżet i reputację. Jestem gotowa odpowiedzieć na wszystkie Twoje pytania!`,
+            title: "Główny inżynier, α-Cloud",
+            greeting: (name: string) => `Cześć ${name}! Nazywam się Oksana Vlasova, główny inżynier α-Cloud. α-Cloud to inteligentny ekosystem, który automatyzuje rutynowe zadania (logi, łatki, aktualizacje), chroni przed cyberatakami w czasie rzeczywistym i gwarantuje 99,9% uptime. Twoi klienci zawsze mają dostęp do usługi, a Ty oszczędzasz budżet i reputację. Jestem gotowa odpowiedzieć na wszystkie Twoje pytania!`,
             faq: []
         },
         ops: {
@@ -464,7 +464,7 @@ const getPlTranslations = (): TranslationRecord => ({
         learnTechnology: "Dowiedz się o technologii",
         startChat: "Rozpocznij rozmowę",
         talkToSpecialist: "Porozmawiaj ze specjalistą",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -503,14 +503,14 @@ const getPlTranslations = (): TranslationRecord => ({
         close: "Zamknij",
         selectVideo: "Wybierz film do obejrzenia"
     },
-    systemInstruction: "Jesteś pomocnym asystentem GuardianAI, który pomaga klientom poznać nasze produkty: Guardian Cloud, GuardianOps i program referencyjny.",
+    systemInstruction: "Jesteś pomocnym asystentem GuardianAI, który pomaga klientom poznać nasze produkty: α-Cloud, GuardianOps i program referencyjny.",
     placeholder: "Zadaj swoje pytanie...",
 });
 
 // Italian - full translation by language expert
 const getItTranslations = (): TranslationRecord => ({
     ceoWelcome: "Saluti! Sono l'ingegnere capo del progetto GuardianAI, Oksana Vlasova. Lieta di vederti sulla nostra piattaforma! Guardian AI è un ecosistema intelligente di nuova generazione per il business. Una rete neurale per l'amministrazione di sistema delle piattaforme cloud e la loro sicurezza informatica, nonché un servizio completo di e-commerce. Guardian AI ti aiuta e ti serve 24 ore su 24, 7 giorni su 7. Prima facciamo conoscenza. Per favore, compila il modulo.",
-    postFormMessage: (name: string) => `Piacere di conoscerti, ${name}! Grazie per aver fornito le tue informazioni. Ora sono pronto a rispondere alle tue domande sui nostri prodotti. Puoi chiedermi informazioni su Guardian Cloud, GuardianOps o il nostro programma di referral.`,
+    postFormMessage: (name: string) => `Piacere di conoscerti, ${name}! Grazie per aver fornito le tue informazioni. Ora sono pronto a rispondere alle tue domande sui nostri prodotti. Puoi chiedermi informazioni su α-Cloud, GuardianOps o il nostro programma di referral.`,
     specialists: {
         ceo: {
             name: "Oksana Vlasova",
@@ -518,8 +518,8 @@ const getItTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Oksana Vlasova",
-            title: "Ingegnere Capo, Guardian Cloud",
-            greeting: (name: string) => `Ciao ${name}! Mi chiamo Oksana Vlasova, Ingegnere Capo di Guardian Cloud. Guardian Cloud è un ecosistema intelligente che automatizza le attività di routine (log, patch, aggiornamenti), protegge dagli attacchi informatici in tempo reale e garantisce un uptime del 99,9%. I tuoi clienti hanno sempre accesso al servizio, mentre tu risparmi budget e reputazione. Sono pronta a rispondere a tutte le tue domande!`,
+            title: "Ingegnere Capo, α-Cloud",
+            greeting: (name: string) => `Ciao ${name}! Mi chiamo Oksana Vlasova, Ingegnere Capo di α-Cloud. α-Cloud è un ecosistema intelligente che automatizza le attività di routine (log, patch, aggiornamenti), protegge dagli attacchi informatici in tempo reale e garantisce un uptime del 99,9%. I tuoi clienti hanno sempre accesso al servizio, mentre tu risparmi budget e reputazione. Sono pronta a rispondere a tutte le tue domande!`,
             faq: []
         },
         ops: {
@@ -541,7 +541,7 @@ const getItTranslations = (): TranslationRecord => ({
         learnTechnology: "Scopri la tecnologia",
         startChat: "Inizia la chat",
         talkToSpecialist: "Parla con lo specialista",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -580,14 +580,14 @@ const getItTranslations = (): TranslationRecord => ({
         close: "Chiudi",
         selectVideo: "Seleziona un video da guardare"
     },
-    systemInstruction: "Sei un assistente GuardianAI utile che aiuta i clienti a conoscere i nostri prodotti: Guardian Cloud, GuardianOps e il programma di referral.",
+    systemInstruction: "Sei un assistente GuardianAI utile che aiuta i clienti a conoscere i nostri prodotti: α-Cloud, GuardianOps e il programma di referral.",
     placeholder: "Fai la tua domanda...",
 });
 
 // Ukrainian - full translation by language expert
 const getUaTranslations = (): TranslationRecord => ({
     ceoWelcome: "Вітаю! Я головний інженер проекту GuardianAI, Оксана Власова. Рада бачити вас на нашій платформі! Guardian AI — це інтелектуальна екосистема нового покоління для бізнесу. Нейромережа для системного адміністрування хмарних платформ та їх кібербезпеки, а також комплексного обслуговування e-commerce. Guardian AI допомагає та обслуговує вас 24/7. Давайте спочатку познайомимося. Для цього, будь ласка, заповніть форму.",
-    postFormMessage: (name: string) => `Приємно познайомитися, ${name}! Дякую за надану інформацію. Тепер я готова відповісти на ваші запитання про наші продукти. Ви можете запитати мене про Guardian Cloud, GuardianOps або нашу реферальну програму.`,
+    postFormMessage: (name: string) => `Приємно познайомитися, ${name}! Дякую за надану інформацію. Тепер я готова відповісти на ваші запитання про наші продукти. Ви можете запитати мене про α-Cloud, GuardianOps або нашу реферальну програму.`,
     specialists: {
         ceo: {
             name: "Oksana Vlasova",
@@ -595,8 +595,8 @@ const getUaTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Oksana Vlasova",
-            title: "Головний інженер, Guardian Cloud",
-            greeting: (name: string) => `Привіт, ${name}! Мене звати Оксана Власова, головний інженер Guardian Cloud. Guardian Cloud — це інтелектуальна екосистема, яка автоматизує рутинні завдання (логи, патчі, оновлення), захищає від кібератак у реальному часі та гарантує 99,9% uptime. Ваші клієнти завжди отримують доступ до сервісу, а ви — збережений бюджет та репутацію. Готова відповісти на всі ваші запитання!`,
+            title: "Головний інженер, α-Cloud",
+            greeting: (name: string) => `Привіт, ${name}! Мене звати Оксана Власова, головний інженер α-Cloud. α-Cloud — це інтелектуальна екосистема, яка автоматизує рутинні завдання (логи, патчі, оновлення), захищає від кібератак у реальному часі та гарантує 99,9% uptime. Ваші клієнти завжди отримують доступ до сервісу, а ви — збережений бюджет та репутацію. Готова відповісти на всі ваші запитання!`,
             faq: []
         },
         ops: {
@@ -618,7 +618,7 @@ const getUaTranslations = (): TranslationRecord => ({
         learnTechnology: "Дізнатися про технологію",
         startChat: "Перейти до спілкування",
         talkToSpecialist: "Говорити зі спеціалістом",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -657,14 +657,14 @@ const getUaTranslations = (): TranslationRecord => ({
         close: "Закрити",
         selectVideo: "Виберіть відео для перегляду"
     },
-    systemInstruction: "Ви - корисний асистент GuardianAI, який допомагає клієнтам дізнатися про наші продукти: Guardian Cloud, GuardianOps та реферальну програму.",
+    systemInstruction: "Ви - корисний асистент GuardianAI, який допомагає клієнтам дізнатися про наші продукти: α-Cloud, GuardianOps та реферальну програму.",
     placeholder: "Поставте своє запитання...",
 });
 
 // Turkish - full translation by language expert
 const getTrTranslations = (): TranslationRecord => ({
     ceoWelcome: "Selamlar! GuardianAI projesinin Baş Mühendisiyim, Oksana Vlasova. Platformumuzda sizi görmekten mutluluk duyuyorum! Guardian AI, işletmeler için yeni nesil akıllı bir ekosistemdir. Bulut platformlarının sistem yönetimi ve siber güvenliği için bir sinir ağı ve ayrıca kapsamlı e-ticaret hizmeti. Guardian AI size 7/24 yardımcı olur ve hizmet verir. Önce tanışalım. Bunun için lütfen formu doldurun.",
-    postFormMessage: (name: string) => `Tanıştığımıza memnun oldum, ${name}! Bilgilerinizi sağladığınız için teşekkür ederim. Şimdi ürünlerimiz hakkındaki sorularınızı yanıtlamaya hazırım. Bana Guardian Cloud, GuardianOps veya referans programımız hakkında sorular sorabilirsiniz.`,
+    postFormMessage: (name: string) => `Tanıştığımıza memnun oldum, ${name}! Bilgilerinizi sağladığınız için teşekkür ederim. Şimdi ürünlerimiz hakkındaki sorularınızı yanıtlamaya hazırım. Bana α-Cloud, GuardianOps veya referans programımız hakkında sorular sorabilirsiniz.`,
     specialists: {
         ceo: {
             name: "Oksana Vlasova",
@@ -672,8 +672,8 @@ const getTrTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Oksana Vlasova",
-            title: "Baş Mühendis, Guardian Cloud",
-            greeting: (name: string) => `Merhaba ${name}! Benim adım Oksana Vlasova, Guardian Cloud Baş Mühendisiyim. Guardian Cloud, rutin görevleri (loglar, yamalar, güncellemeler) otomatikleştiren, gerçek zamanlı siber saldırılara karşı koruyan ve %99,9 uptime garanti eden akıllı bir ekosistemdir. Müşterileriniz her zaman hizmete erişim sağlar, siz ise bütçe ve itibar tasarrufu edersiniz. Tüm sorularınızı yanıtlamaya hazırım!`,
+            title: "Baş Mühendis, α-Cloud",
+            greeting: (name: string) => `Merhaba ${name}! Benim adım Oksana Vlasova, α-Cloud Baş Mühendisiyim. α-Cloud, rutin görevleri (loglar, yamalar, güncellemeler) otomatikleştiren, gerçek zamanlı siber saldırılara karşı koruyan ve %99,9 uptime garanti eden akıllı bir ekosistemdir. Müşterileriniz her zaman hizmete erişim sağlar, siz ise bütçe ve itibar tasarrufu edersiniz. Tüm sorularınızı yanıtlamaya hazırım!`,
             faq: []
         },
         ops: {
@@ -695,7 +695,7 @@ const getTrTranslations = (): TranslationRecord => ({
         learnTechnology: "Teknoloji hakkında bilgi al",
         startChat: "Sohbete başla",
         talkToSpecialist: "Uzmanla konuş",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -734,14 +734,14 @@ const getTrTranslations = (): TranslationRecord => ({
         close: "Kapat",
         selectVideo: "İzlemek için bir video seçin"
     },
-    systemInstruction: "Müşterilerin ürünlerimiz hakkında bilgi edinmesine yardımcı olan faydalı bir GuardianAI asistanısınız: Guardian Cloud, GuardianOps ve Referans Programı.",
+    systemInstruction: "Müşterilerin ürünlerimiz hakkında bilgi edinmesine yardımcı olan faydalı bir GuardianAI asistanısınız: α-Cloud, GuardianOps ve Referans Programı.",
     placeholder: "Sorunuzu sorun...",
 });
 
 // Spanish - full translation by language expert
 const getEsTranslations = (): TranslationRecord => ({
     ceoWelcome: "¡Saludos! Soy la Ingeniero Jefe del proyecto GuardianAI, Oksana Vlasova. ¡Me alegra verte en nuestra plataforma! Guardian AI es un ecosistema inteligente de nueva generación para negocios. Una red neuronal para la administración de sistemas de plataformas en la nube y su ciberseguridad, así como un servicio integral de e-commerce. Guardian AI te ayuda y te sirve las 24 horas del día, los 7 días de la semana. Primero, conozcámonos. Por favor, completa el formulario.",
-    postFormMessage: (name: string) => `¡Encantado de conocerte, ${name}! Gracias por proporcionar tu información. Ahora estoy listo para responder tus preguntas sobre nuestros productos. Puedes preguntarme sobre Guardian Cloud, GuardianOps o nuestro programa de referidos.`,
+    postFormMessage: (name: string) => `¡Encantado de conocerte, ${name}! Gracias por proporcionar tu información. Ahora estoy listo para responder tus preguntas sobre nuestros productos. Puedes preguntarme sobre α-Cloud, GuardianOps o nuestro programa de referidos.`,
     specialists: {
         ceo: {
             name: "Oksana Vlasova",
@@ -749,8 +749,8 @@ const getEsTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Oksana Vlasova",
-            title: "Ingeniero Jefe, Guardian Cloud",
-            greeting: (name: string) => `¡Hola ${name}! Mi nombre es Oksana Vlasova, Ingeniero Jefe de Guardian Cloud. Guardian Cloud es un ecosistema inteligente que automatiza tareas rutinarias (registros, parches, actualizaciones), protege contra ciberataques en tiempo real y garantiza un uptime del 99,9%. Tus clientes siempre tienen acceso al servicio, mientras tú ahorras presupuesto y reputación. ¡Estoy lista para responder todas tus preguntas!`,
+            title: "Ingeniero Jefe, α-Cloud",
+            greeting: (name: string) => `¡Hola ${name}! Mi nombre es Oksana Vlasova, Ingeniero Jefe de α-Cloud. α-Cloud es un ecosistema inteligente que automatiza tareas rutinarias (registros, parches, actualizaciones), protege contra ciberataques en tiempo real y garantiza un uptime del 99,9%. Tus clientes siempre tienen acceso al servicio, mientras tú ahorras presupuesto y reputación. ¡Estoy lista para responder todas tus preguntas!`,
             faq: []
         },
         ops: {
@@ -772,7 +772,7 @@ const getEsTranslations = (): TranslationRecord => ({
         learnTechnology: "Conocer la tecnología",
         startChat: "Iniciar chat",
         talkToSpecialist: "Hablar con especialista",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -811,14 +811,14 @@ const getEsTranslations = (): TranslationRecord => ({
         close: "Cerrar",
         selectVideo: "Selecciona un video para ver"
     },
-    systemInstruction: "Eres un asistente útil de GuardianAI que ayuda a los clientes a conocer nuestros productos: Guardian Cloud, GuardianOps y el programa de referidos.",
+    systemInstruction: "Eres un asistente útil de GuardianAI que ayuda a los clientes a conocer nuestros productos: α-Cloud, GuardianOps y el programa de referidos.",
     placeholder: "Haz tu pregunta...",
 });
 
 // Hindi - full translation by language expert
 const getInTranslations = (): TranslationRecord => ({
     ceoWelcome: "नमस्ते! मैं GuardianAI प्रोजेक्ट की मुख्य इंजीनियर, Oksana Vlasova हूं। हमारे प्लेटफॉर्म पर आपका स्वागत है! Guardian AI व्यवसाय के लिए अगली पीढ़ी का एक बुद्धिमान पारिस्थितिकी तंत्र है। क्लाउड प्लेटफार्मों के सिस्टम प्रशासन और साइबर सुरक्षा के लिए एक तंत्रिका नेटवर्क, साथ ही व्यापक ई-कॉमर्स सेवा। Guardian AI आपकी 24/7 मदद करता है और सेवा करता है। आइए पहले परिचय प्राप्त करें। इसके लिए कृपया फॉर्म भरें।",
-    postFormMessage: (name: string) => `आपसे मिलकर खुशी हुई, ${name}! आपकी जानकारी प्रदान करने के लिए धन्यवाद। अब मैं हमारे उत्पादों के बारे में आपके प्रश्नों का उत्तर देने के लिए तैयार हूं। आप मुझसे Guardian Cloud, GuardianOps या हमारे रेफरल प्रोग्राम के बारे में पूछ सकते हैं।`,
+    postFormMessage: (name: string) => `आपसे मिलकर खुशी हुई, ${name}! आपकी जानकारी प्रदान करने के लिए धन्यवाद। अब मैं हमारे उत्पादों के बारे में आपके प्रश्नों का उत्तर देने के लिए तैयार हूं। आप मुझसे α-Cloud, GuardianOps या हमारे रेफरल प्रोग्राम के बारे में पूछ सकते हैं।`,
     specialists: {
         ceo: {
             name: "Oksana Vlasova",
@@ -826,8 +826,8 @@ const getInTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Oksana Vlasova",
-            title: "मुख्य इंजीनियर, Guardian Cloud",
-            greeting: (name: string) => `नमस्ते ${name}! मेरा नाम Oksana Vlasova है, Guardian Cloud की मुख्य इंजीनियर। Guardian Cloud एक बुद्धिमान पारिस्थितिकी तंत्र है जो नियमित कार्यों (लॉग, पैच, अपडेट) को स्वचालित करता है, वास्तविक समय में साइबर हमलों से सुरक्षा करता है और 99.9% uptime की गारंटी देता है। आपके ग्राहकों को हमेशा सेवा तक पहुंच मिलती है, जबकि आप बजट और प्रतिष्ठा बचाते हैं। मैं आपके सभी प्रश्नों का उत्तर देने के लिए तैयार हूं!`,
+            title: "मुख्य इंजीनियर, α-Cloud",
+            greeting: (name: string) => `नमस्ते ${name}! मेरा नाम Oksana Vlasova है, α-Cloud की मुख्य इंजीनियर। α-Cloud एक बुद्धिमान पारिस्थितिकी तंत्र है जो नियमित कार्यों (लॉग, पैच, अपडेट) को स्वचालित करता है, वास्तविक समय में साइबर हमलों से सुरक्षा करता है और 99.9% uptime की गारंटी देता है। आपके ग्राहकों को हमेशा सेवा तक पहुंच मिलती है, जबकि आप बजट और प्रतिष्ठा बचाते हैं। मैं आपके सभी प्रश्नों का उत्तर देने के लिए तैयार हूं!`,
             faq: []
         },
         ops: {
@@ -849,7 +849,7 @@ const getInTranslations = (): TranslationRecord => ({
         learnTechnology: "तकनीक के बारे में जानें",
         startChat: "चैट शुरू करें",
         talkToSpecialist: "विशेषज्ञ से बात करें",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -888,14 +888,14 @@ const getInTranslations = (): TranslationRecord => ({
         close: "बंद करें",
         selectVideo: "देखने के लिए एक वीडियो चुनें"
     },
-    systemInstruction: "आप एक उपयोगी GuardianAI सहायक हैं जो ग्राहकों को हमारे उत्पादों के बारे में जानने में मदद करते हैं: Guardian Cloud, GuardianOps, और रेफरल प्रोग्राम।",
+    systemInstruction: "आप एक उपयोगी GuardianAI सहायक हैं जो ग्राहकों को हमारे उत्पादों के बारे में जानने में मदद करते हैं: α-Cloud, GuardianOps, और रेफरल प्रोग्राम।",
     placeholder: "अपना प्रश्न पूछें...",
 });
 
 // Greek - full translation by language expert
 const getElTranslations = (): TranslationRecord => ({
     ceoWelcome: "Χαιρετισμούς! Είμαι η Αρχιμηχανικός του έργου GuardianAI, Oksana Vlasova. Χαίρομαι που σας βλέπω στην πλατφόρμα μας! Το Guardian AI είναι ένα ευφυές οικοσύστημα νέας γενιάς για επιχειρήσεις. Ένα νευρωνικό δίκτυο για τη διαχείριση συστημάτων πλατφορμών cloud και την κυβερνοασφάλειά τους, καθώς και ολοκληρωμένη υπηρεσία e-commerce. Το Guardian AI σας βοηθά και σας εξυπηρετεί 24/7. Ας γνωριστούμε πρώτα. Για αυτό, παρακαλώ συμπληρώστε τη φόρμα.",
-    postFormMessage: (name: string) => `Χαίρομαι που σας γνωρίζω, ${name}! Ευχαριστώ που παρείχατε τις πληροφορίες σας. Τώρα είμαι έτοιμος να απαντήσω στις ερωτήσεις σας σχετικά με τα προϊόντα μας. Μπορείτε να με ρωτήσετε για το Guardian Cloud, το GuardianOps ή το πρόγραμμα παραπομπών μας.`,
+    postFormMessage: (name: string) => `Χαίρομαι που σας γνωρίζω, ${name}! Ευχαριστώ που παρείχατε τις πληροφορίες σας. Τώρα είμαι έτοιμος να απαντήσω στις ερωτήσεις σας σχετικά με τα προϊόντα μας. Μπορείτε να με ρωτήσετε για το α-Cloud, το GuardianOps ή το πρόγραμμα παραπομπών μας.`,
     specialists: {
         ceo: {
             name: "Oksana Vlasova",
@@ -903,8 +903,8 @@ const getElTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Oksana Vlasova",
-            title: "Αρχιμηχανικός, Guardian Cloud",
-            greeting: (name: string) => `Γεια σας ${name}! Με λένε Oksana Vlasova, Αρχιμηχανικός του Guardian Cloud. Το Guardian Cloud είναι ένα έξυπνο οικοσύστημα που αυτοματοποιεί τις συνήθεις εργασίες (αρχεία καταγραφής, ενημερώσεις, επιδιορθώσεις), προστατεύει από κυβερνοεπιθέσεις σε πραγματικό χρόνο και εγγυάται 99,9% uptime. Οι πελάτες σας έχουν πάντα πρόσβαση στην υπηρεσία, ενώ εσείς εξοικονομείτε προϋπολογισμό και φήμη. Είμαι έτοιμη να απαντήσω σε όλες τις ερωτήσεις σας!`,
+            title: "Αρχιμηχανικός, α-Cloud",
+            greeting: (name: string) => `Γεια σας ${name}! Με λένε Oksana Vlasova, Αρχιμηχανικός του α-Cloud. Το α-Cloud είναι ένα έξυπνο οικοσύστημα που αυτοματοποιεί τις συνήθεις εργασίες (αρχεία καταγραφής, ενημερώσεις, επιδιορθώσεις), προστατεύει από κυβερνοεπιθέσεις σε πραγματικό χρόνο και εγγυάται 99,9% uptime. Οι πελάτες σας έχουν πάντα πρόσβαση στην υπηρεσία, ενώ εσείς εξοικονομείτε προϋπολογισμό και φήμη. Είμαι έτοιμη να απαντήσω σε όλες τις ερωτήσεις σας!`,
             faq: []
         },
         ops: {
@@ -926,7 +926,7 @@ const getElTranslations = (): TranslationRecord => ({
         learnTechnology: "Μάθετε για την τεχνολογία",
         startChat: "Έναρξη συνομιλίας",
         talkToSpecialist: "Μιλήστε με ειδικό",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -965,14 +965,14 @@ const getElTranslations = (): TranslationRecord => ({
         close: "Κλείσιμο",
         selectVideo: "Επιλέξτε ένα βίντεο για παρακολούθηση"
     },
-    systemInstruction: "Είστε ένας χρήσιμος βοηθός GuardianAI που βοηθά τους πελάτες να μάθουν για τα προϊόντα μας: Guardian Cloud, GuardianOps και το πρόγραμμα παραπομπών.",
+    systemInstruction: "Είστε ένας χρήσιμος βοηθός GuardianAI που βοηθά τους πελάτες να μάθουν για τα προϊόντα μας: α-Cloud, GuardianOps και το πρόγραμμα παραπομπών.",
     placeholder: "Κάντε την ερώτησή σας...",
 });
 
 // Czech - full translation by language expert
 const getCsTranslations = (): TranslationRecord => ({
     ceoWelcome: "Zdravím! Jsem hlavní inženýrka projektu GuardianAI, Oksana Vlasova. Ráda vás vidím na naší platformě! Guardian AI je inteligentní ekosystém nové generace pro firmy. Neuronová síť pro správu cloudových platforem a jejich kybernetickou bezpečnost, jakož i komplexní služby pro e-commerce. Guardian AI vám pomáhá a slouží 24/7. Nejprve se seznamme. Proto prosím vyplňte formulář.",
-    postFormMessage: (name: string) => `Těší mě, že vás poznávám, ${name}! Děkuji za poskytnutí vašich informací. Nyní jsem připraven odpovědět na vaše otázky o našich produktech. Můžete se mě zeptat na Guardian Cloud, GuardianOps nebo náš doporučovací program.`,
+    postFormMessage: (name: string) => `Těší mě, že vás poznávám, ${name}! Děkuji za poskytnutí vašich informací. Nyní jsem připraven odpovědět na vaše otázky o našich produktech. Můžete se mě zeptat na α-Cloud, GuardianOps nebo náš doporučovací program.`,
     specialists: {
         ceo: {
             name: "Oksana Vlasova",
@@ -980,8 +980,8 @@ const getCsTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Oksana Vlasova",
-            title: "Hlavní inženýr, Guardian Cloud",
-            greeting: (name: string) => `Ahoj ${name}! Jmenuji se Oksana Vlasova, hlavní inženýr Guardian Cloud. Guardian Cloud je inteligentní ekosystém, který automatizuje rutinní úkoly (logy, opravy, aktualizace), chrání před kybernetickými útoky v reálném čase a zaručuje 99,9% uptime. Vaši klienti mají vždy přístup ke službě, zatímco vy šetříte rozpočet a pověst. Jsem připravena odpovědět na všechny vaše otázky!`,
+            title: "Hlavní inženýr, α-Cloud",
+            greeting: (name: string) => `Ahoj ${name}! Jmenuji se Oksana Vlasova, hlavní inženýr α-Cloud. α-Cloud je inteligentní ekosystém, který automatizuje rutinní úkoly (logy, opravy, aktualizace), chrání před kybernetickými útoky v reálném čase a zaručuje 99,9% uptime. Vaši klienti mají vždy přístup ke službě, zatímco vy šetříte rozpočet a pověst. Jsem připravena odpovědět na všechny vaše otázky!`,
             faq: []
         },
         ops: {
@@ -1003,7 +1003,7 @@ const getCsTranslations = (): TranslationRecord => ({
         learnTechnology: "Zjistit o technologii",
         startChat: "Začít chat",
         talkToSpecialist: "Mluvit se specialistou",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -1042,14 +1042,14 @@ const getCsTranslations = (): TranslationRecord => ({
         close: "Zavřít",
         selectVideo: "Vyberte video ke sledování"
     },
-    systemInstruction: "Jste užitečný asistent GuardianAI, který pomáhá klientům dozvědět se o našich produktech: Guardian Cloud, GuardianOps a doporučovací program.",
+    systemInstruction: "Jste užitečný asistent GuardianAI, který pomáhá klientům dozvědět se o našich produktech: α-Cloud, GuardianOps a doporučovací program.",
     placeholder: "Položte svou otázku...",
 });
 
 // Bulgarian - full translation by language expert
 const getBgTranslations = (): TranslationRecord => ({
     ceoWelcome: "Поздрави! Аз съм главен инженер на проекта GuardianAI, Оксана Власова. Радвам се да ви видя на нашата платформа! Guardian AI е интелигентна екосистема от ново поколение за бизнеса. Невронна мрежа за системно администриране на облачни платформи и тяхната киберсигурност, както и цялостно обслужване на e-commerce. Guardian AI ви помага и обслужва 24/7. Нека първо се запознаем. За това моля попълнете формуляра.",
-    postFormMessage: (name: string) => `Приятно ми е да се запознаем, ${name}! Благодаря ви, че предоставихте информацията си. Сега съм готов да отговоря на вашите въпроси относно нашите продукти. Можете да ме попитате за Guardian Cloud, GuardianOps или нашата реферална програма.`,
+    postFormMessage: (name: string) => `Приятно ми е да се запознаем, ${name}! Благодаря ви, че предоставихте информацията си. Сега съм готов да отговоря на вашите въпроси относно нашите продукти. Можете да ме попитате за α-Cloud, GuardianOps или нашата реферална програма.`,
     specialists: {
         ceo: {
             name: "Oksana Vlasova",
@@ -1057,8 +1057,8 @@ const getBgTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Oksana Vlasova",
-            title: "Главен инженер, Guardian Cloud",
-            greeting: (name: string) => `Здравейте ${name}! Казвам се Oksana Vlasova, главен инженер на Guardian Cloud. Guardian Cloud е интелигентна екосистема, която автоматизира рутинни задачи (логове, кръпки, актуализации), защитава от кибератаки в реално време и гарантира 99,9% uptime. Вашите клиенти винаги имат достъп до услугата, докато вие спестявате бюджет и репутация. Готова съм да отговоря на всички ваши въпроси!`,
+            title: "Главен инженер, α-Cloud",
+            greeting: (name: string) => `Здравейте ${name}! Казвам се Oksana Vlasova, главен инженер на α-Cloud. α-Cloud е интелигентна екосистема, която автоматизира рутинни задачи (логове, кръпки, актуализации), защитава от кибератаки в реално време и гарантира 99,9% uptime. Вашите клиенти винаги имат достъп до услугата, докато вие спестявате бюджет и репутация. Готова съм да отговоря на всички ваши въпроси!`,
             faq: []
         },
         ops: {
@@ -1080,7 +1080,7 @@ const getBgTranslations = (): TranslationRecord => ({
         learnTechnology: "Научи за технологията",
         startChat: "Започни чат",
         talkToSpecialist: "Говори със специалист",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -1119,14 +1119,14 @@ const getBgTranslations = (): TranslationRecord => ({
         close: "Затвори",
         selectVideo: "Изберете видео за гледане"
     },
-    systemInstruction: "Вие сте полезен асистент на GuardianAI, който помага на клиентите да научат за нашите продукти: Guardian Cloud, GuardianOps и реферална програма.",
+    systemInstruction: "Вие сте полезен асистент на GuardianAI, който помага на клиентите да научат за нашите продукти: α-Cloud, GuardianOps и реферална програма.",
     placeholder: "Задайте вашия въпрос...",
 });
 
 // Serbian - full translation by language expert
 const getSrTranslations = (): TranslationRecord => ({
     ceoWelcome: "Поздрав! Ја сам главни инжењер пројекта GuardianAI, Оксана Власова. Драго ми је што вас видим на нашој платформи! Guardian AI је интелигентни екосистем нове генерације за пословање. Неуронска мрежа за системско администрирање облачних платформи и њихову кибер безбедност, као и свеобухватно обслуживање e-commerce. Guardian AI вам помаже и служи 24/7. Да се прво упознамо. За то молим вас попуните формулар.",
-    postFormMessage: (name: string) => `Драго ми је што смо се упознали, ${name}! Хвала што сте доставили своје информације. Сада сам спреман да одговорим на ваша питања о нашим производима. Можете ме питати о Guardian Cloud, GuardianOps или нашем програму препоруке.`,
+    postFormMessage: (name: string) => `Драго ми је што смо се упознали, ${name}! Хвала што сте доставили своје информације. Сада сам спреман да одговорим на ваша питања о нашим производима. Можете ме питати о α-Cloud, GuardianOps или нашем програму препоруке.`,
     specialists: {
         ceo: {
             name: "Oksana Vlasova",
@@ -1134,8 +1134,8 @@ const getSrTranslations = (): TranslationRecord => ({
         },
         cloud: {
             name: "Oksana Vlasova",
-            title: "Главни инжењер, Guardian Cloud",
-            greeting: (name: string) => `Здраво ${name}! Зовем се Oksana Vlasova, главни инжењер Guardian Cloud. Guardian Cloud је интелигентни екосистем који автоматизује рутинске задатке (логове, закрпе, ажурирања), штити од сајбер напада у реалном времену и гарантује 99,9% uptime. Ваши клијенти увек имају приступ услузи, док ви штедите буџет и репутацију. Спремна сам да одговорим на сва ваша питања!`,
+            title: "Главни инжењер, α-Cloud",
+            greeting: (name: string) => `Здраво ${name}! Зовем се Oksana Vlasova, главни инжењер α-Cloud. α-Cloud је интелигентни екосистем који автоматизује рутинске задатке (логове, закрпе, ажурирања), штити од сајбер напада у реалном времену и гарантује 99,9% uptime. Ваши клијенти увек имају приступ услузи, док ви штедите буџет и репутацију. Спремна сам да одговорим на сва ваша питања!`,
             faq: []
         },
         ops: {
@@ -1157,7 +1157,7 @@ const getSrTranslations = (): TranslationRecord => ({
         learnTechnology: "Сазнај о технологији",
         startChat: "Почни ћаскање",
         talkToSpecialist: "Разговарај са специјалистом",
-        selectGuardianCloud: "Guardian Cloud",
+        selectGuardianCloud: "α-Cloud",
         selectGuardianOps: "GuardianOps",
         selectReferralProgram: "Referral Program",
     },
@@ -1196,7 +1196,7 @@ const getSrTranslations = (): TranslationRecord => ({
         close: "Затвори",
         selectVideo: "Изаберите видео за гледање"
     },
-    systemInstruction: "Ви сте корисни асистент GuardianAI који помаже клијентима да сазнају о нашим производима: Guardian Cloud, GuardianOps и програм препоруке.",
+    systemInstruction: "Ви сте корисни асистент GuardianAI који помаже клијентима да сазнају о нашим производима: α-Cloud, GuardianOps и програм препоруке.",
     placeholder: "Поставите своје питање...",
 });
 

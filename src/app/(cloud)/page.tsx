@@ -4,9 +4,9 @@ import CloudModules from '@/components/CloudModules';
 import ProductHuntBadge from '@/components/ProductHuntBadge';
 
 export const metadata = {
-  title: 'Guardian Cloud — Technical Modules',
+  title: 'α-Cloud — Technical Modules',
   description:
-    'Guardian Cloud is an autonomous AI operations and security team for your servers: audit, monitoring, remediation, intrusion response and malware defense — human in the loop.',
+    'α-Cloud is an autonomous AI operations and security team for your servers: audit, monitoring, remediation, intrusion response and malware defense — human in the loop.',
 };
 
 export default function GuardianCloudHub() {

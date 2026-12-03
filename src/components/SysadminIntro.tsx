@@ -174,7 +174,7 @@ export default function SysadminIntro() {
       >
         <div className="container mx-auto max-w-5xl px-4 py-16 text-center">
           <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-cyan-400/80">
-            Guardian Cloud · Module
+            α-Cloud · Module
           </p>
           <div className="mb-4 flex flex-wrap items-center justify-center gap-4">
             <h1 className="gradient-text text-5xl font-bold md:text-7xl">Sysadmin</h1>

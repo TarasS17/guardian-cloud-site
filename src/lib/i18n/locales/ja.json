@@ -31,7 +31,7 @@
       "intro": "私たちが最初に開発したプラットフォームは、ビジネスの中で最も脆弱な領域であるクラウドインフラのために設計されています。",
       "presenting": "2つのプラットフォームをご紹介します。",
       "guardian_cloud": {
-        "name": "Guardian Cloud",
+        "name": "α-Cloud",
         "subtitle": "Infrastructure Intelligence",
         "description": "あらゆるクラウドサービスや閉域データセンターのシステム管理とサイバーセキュリティを完全自動化するプラットフォーム。ヒューマンエラーをゼロに、エラーが許されないシステムに24時間365日の保護を提供します。",
         "cta": "詳しく見る",
@@ -40,7 +40,7 @@
       "mercanon": {
         "name": "ALFACAN α-Team",
         "subtitle": "Operational Intelligence",
-        "description": "あらゆる規模のECストアの全プロセスを自動化するプラットフォーム。マネージャーの業務は自律型ニューラルネットワークエンジニアが実行し、Guardian Cloudの全機能を内包することで取引プラットフォームの無停止稼働を実現します。",
+        "description": "あらゆる規模のECストアの全プロセスを自動化するプラットフォーム。マネージャーの業務は自律型ニューラルネットワークエンジニアが実行し、α-Cloudの全機能を内包することで取引プラットフォームの無停止稼働を実現します。",
         "cta": "詳しく見る",
         "cta_url": "https://alfa-can.com/alfa-team"
       }
@@ -152,9 +152,9 @@
   },
   "cloud": {
     "hero": {
-      "title": "Guardian Cloud",
+      "title": "α-Cloud",
       "subtitle": "決して疲れない、あなたの24時間365日のアシスタント",
-      "description": "すべてのサーバーとシステムを24時間体制で監視する、信頼できるアシスタントがいると想像してください。問題が深刻化する前に検知し、自動的に解決します。それがGuardian Cloudです。"
+      "description": "すべてのサーバーとシステムを24時間体制で監視する、信頼できるアシスタントがいると想像してください。問題が深刻化する前に検知し、自動的に解決します。それがα-Cloudです。"
     },
     "problems": {
       "title": "よくある課題ではありませんか?",
@@ -190,17 +190,17 @@
       "cta": "解決策があります!"
     },
     "howItWorks": {
-      "title": "Guardian Cloudの仕組み",
+      "title": "α-Cloudの仕組み",
       "subtitle": "安心へのシンプルな3ステップ",
       "step1": {
         "title": "ステップ1: インストール(簡単で迅速)",
         "whatToDo": "サーバーに小さなエージェントをインストールします。5分で完了。軽量でリソースにやさしい設計です。",
         "whatItLooksLike": "ターミナルで一つのコマンドを実行するだけ。またはDockerで。技術的な知識がない場合でも、15分でサポートします。",
-        "whatHappensNext": "エージェントがシステムデータの収集を開始し、Guardian Cloudに送信します。"
+        "whatHappensNext": "エージェントがシステムデータの収集を開始し、α-Cloudに送信します。"
       },
       "step2": {
         "title": "ステップ2: 分析(AIが働く)",
-        "whatHappens": "Guardian Cloudは、AIを使ってログ、エラー、パフォーマンス、セキュリティを分析します。",
+        "whatHappens": "α-Cloudは、AIを使ってログ、エラー、パフォーマンス、セキュリティを分析します。",
         "howItWorks": [
           "AIがあなたのシステムにとって何が正常かを学習する",
           "何か異常が起きたときに気づく",
@@ -211,7 +211,7 @@
       },
       "step3": {
         "title": "ステップ3: 自動解決(人手不要)",
-        "whatHappens": "問題が検知されると、Guardian Cloudはあなたが設定したルールに基づいて自動的に修復します。",
+        "whatHappens": "問題が検知されると、α-Cloudはあなたが設定したルールに基づいて自動的に修復します。",
         "examples": [
           "サービスがクラッシュ? Guardianが再起動します。",
           "ディスクが満杯? Guardianが古いファイルを削除します。",
@@ -222,10 +222,10 @@
       }
     },
     "capabilities": {
-      "title": "Guardian Cloudにできること",
+      "title": "α-Cloudにできること",
       "monitoring": {
         "title": "24時間365日の監視",
-        "description": "Guardian Cloudは決して眠りません。1日24時間、週7日、あなたのシステムを監視します。あなたのチーム全員が眠っている間も、Guardianは働き、ビジネスを守り続けます。",
+        "description": "α-Cloudは決して眠りません。1日24時間、週7日、あなたのシステムを監視します。あなたのチーム全員が眠っている間も、Guardianは働き、ビジネスを守り続けます。",
         "benefits": [
           "問題を瞬時に検知",
           "SlackやEメールで通知を受信",
@@ -245,7 +245,7 @@
       },
       "security": {
         "title": "セキュリティ脅威の検知",
-        "description": "Guardian Cloudは不審なアクティビティ、ハッキングの試み、データ漏洩などを監視します。",
+        "description": "α-Cloudは不審なアクティビティ、ハッキングの試み、データ漏洩などを監視します。",
         "benefits": [
           "サイバー脅威から保護される",
           "ハッキングの試みを自動的にブロック",
@@ -395,10 +395,10 @@
       }
     },
     "comparison": {
-      "title": "Guardian Cloud vs. 他のソリューション",
+      "title": "α-Cloud vs. 他のソリューション",
       "header": {
         "criterion": "重要なポイント",
-        "guardianCloud": "Guardian Cloud",
+        "guardianCloud": "α-Cloud",
         "expensiveSystems": "高額なシステム(Datadog、Splunk)",
         "manualMonitoring": "手動監視"
       },
@@ -473,11 +473,11 @@
     "faq": {
       "title": "よくある質問への回答",
       "q1": {
-        "question": "Guardian Cloudのインストールは難しいですか?",
+        "question": "α-Cloudのインストールは難しいですか?",
         "answer": "とても簡単です。ターミナルコマンドを実行できれば、5分でインストールできます。技術的な知識がない場合でも、無料でサポートします。"
       },
       "q2": {
-        "question": "Guardian Cloudはどのようなデータを収集しますか?",
+        "question": "α-Cloudはどのようなデータを収集しますか?",
         "answer": "ログ、パフォーマンス指標、セキュリティイベントです。パスワードや個人データを収集することは決してありません。すべて暗号化されています。"
       },
       "q3": {
@@ -494,21 +494,21 @@
       },
       "q6": {
         "question": "監査用のレポートは必要ですか?",
-        "answer": "はい、Guardian Cloudはすべてのセキュリティ基準(SOC2、ISO27001、GDPR、HIPAA)に対応したレポートを自動的に作成します。監査の準備はすべて整っています。"
+        "answer": "はい、α-Cloudはすべてのセキュリティ基準(SOC2、ISO27001、GDPR、HIPAA)に対応したレポートを自動的に作成します。監査の準備はすべて整っています。"
       },
       "q7": {
-        "question": "Guardian Cloudは私が使っているツールとどう連携しますか?",
-        "answer": "Guardian CloudはSlack、PagerDuty、Datadogなど、多くの人気ツールと連携します。特定のツールとの連携が必要な場合はご連絡ください。サポートいたします。"
+        "question": "α-Cloudは私が使っているツールとどう連携しますか?",
+        "answer": "α-CloudはSlack、PagerDuty、Datadogなど、多くの人気ツールと連携します。特定のツールとの連携が必要な場合はご連絡ください。サポートいたします。"
       },
       "q8": {
         "question": "どのような稼働時間保証がありますか?",
-        "answer": "Small businessプラン: 稼働率99%\nGrowing companiesプラン: 稼働率99.5%\nLarge companiesプラン: 稼働率99.9%\nこれはGuardian Cloudがほぼ常に稼働することを意味します。ダウンタイムは事実上排除されます。"
+        "answer": "Small businessプラン: 稼働率99%\nGrowing companiesプラン: 稼働率99.5%\nLarge companiesプラン: 稼働率99.9%\nこれはα-Cloudがほぼ常に稼働することを意味します。ダウンタイムは事実上排除されます。"
       }
     },
     "finalCTA": {
       "title": "変化する準備はできましたか?",
-      "subtitle": "すでにGuardian Cloudを利用している企業に加わりましょう",
-      "description": "待つ必要はありません。今日、Guardian Cloudを無料でお試しください。10日間フルアクセス。クレジットカード不要。いつでもキャンセル可能です。",
+      "subtitle": "すでにα-Cloudを利用している企業に加わりましょう",
+      "description": "待つ必要はありません。今日、α-Cloudを無料でお試しください。10日間フルアクセス。クレジットカード不要。いつでもキャンセル可能です。",
       "primaryButton": "無料トライアルを始める",
       "secondaryButton": "デモを予約する",
       "note": "クレジットカード不要。いつでもキャンセル可能。24時間365日サポート。"
@@ -656,7 +656,7 @@
         "product": {
           "label": "関心のある製品",
           "options": [
-            "Guardian Cloud",
+            "α-Cloud",
             "ALFACAN α-Team",
             "両方の製品"
           ]
@@ -676,7 +676,7 @@
     "company": "会社",
     "companyDesc": "サイバーセキュリティと自動化のための最先端AIソリューション",
     "products": "製品",
-    "guardianCloud": "Guardian Cloud",
+    "guardianCloud": "α-Cloud",
     "guardianOps": "ALFACAN α-Team",
     "about": "会社概要",
     "aboutUs": "会社概要",
@@ -821,8 +821,8 @@
       "tier_free_name": "質問と計画",
       "tier_free_price": "無料",
       "tier_free_desc": "Ask モードと Architect モードは 1 時間あたり 10 分まで無料です。",
-      "guardian_addon_label": "Guardian Cloudのお客様向け",
-      "guardian_addon_text": "有料の Guardian Cloud プランでは、時間パックとすべての AI Studio 製品が 10% 割引になります。"
+      "guardian_addon_label": "α-Cloudのお客様向け",
+      "guardian_addon_text": "有料の α-Cloud プランでは、時間パックとすべての AI Studio 製品が 10% 割引になります。"
     },
     "section_launch": {
       "title": "プラットフォームは8月10日にローンチします",
@@ -947,7 +947,7 @@
     "section_status": {
       "title": "現在の状況",
       "badge": "バックエンド完成 · エンドツーエンドで検証済み",
-      "text": "バックエンドは完全に完成し、エンドツーエンドで検証されています。ライブインタラクティブAI Boardroomは稼働中です。α-TesterはGuardian Cloudおよびα-Coderと同じ共有モデルフリート上で動作します。1つのGPU環境が3つの製品すべてに対応します。商用ローンチはメインプラットフォームの展開後に続きます。",
+      "text": "バックエンドは完全に完成し、エンドツーエンドで検証されています。ライブインタラクティブAI Boardroomは稼働中です。α-Testerはα-Cloudおよびα-Coderと同じ共有モデルフリート上で動作します。1つのGPU環境が3つの製品すべてに対応します。商用ローンチはメインプラットフォームの展開後に続きます。",
       "cta": "お問い合わせ",
       "cta_url": "/contact"
     },
