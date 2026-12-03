@@ -15,6 +15,13 @@ const transporter = nodemailer.createTransport({
 const MAIL_FROM = process.env.SMTP_USER;
 const MAIL_TO = process.env.MAIL_TO || process.env.SMTP_USER;
 
+// Заявки на тестирование: простое ограничение частоты по IP (в памяти процесса).
+const testHits = new Map<string, number[]>();
+const TEST_WINDOW_MS = 10 * 60 * 1000;
+const TEST_MAX_PER_WINDOW = 5;
+const EMAIL_RE = /^[^\s@<>"']+@[^\s@<>"']+\.[^\s@<>"']+$/;
+const PHONE_RE = /^[+\d][\d\s\-()]*$/;
+
 export async function POST(request: NextRequest) {
   try {
     const raw = await request.json();
@@ -25,6 +32,47 @@ export async function POST(request: NextRequest) {
         : v;
     const formData: Record<string, any> = {};
     for (const [k, v] of Object.entries(raw ?? {})) formData[k] = esc(v);
+    // Заявка на тестирование α-Cloud (владелец 03.12): 5 обязательных полей → info@alfa-can.com.
+    if (raw && raw.testRequest === true) {
+      const field = (k: string) => (typeof raw[k] === 'string' ? (raw[k] as string).trim() : '');
+      // Honeypot: бот заполнил скрытое поле — молча «успех», письмо не шлём.
+      if (field('hp')) return NextResponse.json({ success: true }, { status: 200 });
+      const ip = (request.headers.get('x-forwarded-for') || '').split(',')[0].trim() || 'unknown';
+      const now = Date.now();
+      const hits = (testHits.get(ip) || []).filter((t) => now - t < TEST_WINDOW_MS);
+      if (hits.length >= TEST_MAX_PER_WINDOW) {
+        return NextResponse.json({ error: 'Too many requests' }, { status: 429 });
+      }
+      const contact = field('contact');
+      const position = field('position');
+      const company = field('company');
+      const email = field('email');
+      const phone = field('phone');
+      const lang = field('lang').slice(0, 10);
+      const ok =
+        contact && contact.length <= 120 &&
+        position && position.length <= 120 &&
+        company && company.length <= 120 &&
+        email && email.length <= 254 && EMAIL_RE.test(email) &&
+        phone && phone.length >= 6 && phone.length <= 25 && PHONE_RE.test(phone);
+      if (!ok) return NextResponse.json({ error: 'Invalid form data' }, { status: 400 });
+      hits.push(now);
+      testHits.set(ip, hits);
+      const row = (label: string, value: string) =>
+        `<div style="margin-bottom:12px"><div style="font-weight:bold;color:#2563eb">${label}</div><div>${esc(value)}</div></div>`;
+      await transporter.sendMail({
+        from: MAIL_FROM,
+        to: 'info@alfa-can.com',
+        replyTo: email,
+        subject: `α-Cloud — заявка на тестирование: ${esc(company)}`,
+        html: `<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="font-family:Arial,sans-serif;color:#333">
+          <div style="background:#2563eb;color:#fff;padding:16px"><h2 style="margin:0">α-Cloud — заявка на тестирование</h2></div>
+          <div style="padding:16px">
+          ${row('Контактное лицо', contact)}${row('Должность', position)}${row('Компания', company)}${row('Почта', email)}${row('Телефон', phone)}${row('Язык страницы', lang || '—')}${row('Время (UTC)', new Date().toISOString())}
+          </div></body></html>`,
+      });
+      return NextResponse.json({ success: true, message: 'Email sent successfully' }, { status: 200 });
+    }
     // Лид запуска α-Cloud 10.12.2026 (владелец 02.12): компания, страна, почта — на info@alfa-can.com.
     const isLaunchLead = formData.launchLead === 'cloud-2026-12-10';
     if (isLaunchLead) {
