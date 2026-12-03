@@ -115,7 +115,7 @@
       "jurisdiction": "British jurisdiction, exacting security standards, and full compliance with what the B2B segment requires of a corporate partner.",
       "experience": "The company draws on decades of practical risk management, of logistics conducted under crisis, and of building systems of considerable complexity.",
       "mission": "We build autonomous systems for environments in which failure costs more than development: cloud infrastructure, system administration, cyber defence, and industrial and economic processes.",
-      "contract_lead": "All of it runs within a protected perimeter, and that is settled in a contract rather than promised in a brochure: your data remains yours, and we process it for one purpose only, which is to provide the service.",
+      "contract_lead": "Everything is settled in a contract rather than promised in a brochure: your data remains yours, and we process it for one purpose only, which is to provide the service. Data sent to model providers is limited to what the task needs.",
       "contract_cta": "Service agreement",
       "points": [
         {
@@ -124,7 +124,7 @@
         },
         {
           "title": "Expert and AI in symbiosis",
-          "text": "We train our own models and serve them within a protected perimeter, from development and testing through to the deployment of closed environments, private cloud and air-gapped alike. The engineer sets the task and takes the decision; the system does the work."
+          "text": "We train our own models and choose the right model for each job: our own where it matters most (the ITDR officer), leading models via API everywhere else. The engineer sets the task and takes the decision; the system does the work."
         }
       ]
     },
@@ -137,11 +137,11 @@
         },
         {
           "title": "A single operator that administers and defends",
-          "text": "The market sells these apart: one product maintains the infrastructure, another guards it, and both require people on shift. With us it is one autonomous system. It administers, covering audit, updates and the remedy of faults, and it investigates incidents and answers attacks. Within your perimeter, with a human in the loop, and a complete record of everything done."
+          "text": "The market sells these apart: one product maintains the infrastructure, another guards it, and both require people on shift. With us it is one autonomous system. It administers, covering audit, updates and the remedy of faults, and it investigates incidents and answers attacks. Under your control, with a human in the loop, and a complete record of everything done."
         },
         {
           "title": "Absolute control of access",
-          "text": "You determine rights, roles and the visibility of modules for every employee yourself. Logical isolation between tenants, role-based access, and an air-gapped contour for closed deployments."
+          "text": "You determine rights, roles and the visibility of modules for every employee yourself. Logical isolation between tenants, role-based access, and for Enterprise, our module inside your own perimeter."
         },
         {
           "title": "Pragmatic engineering",
@@ -282,116 +282,6 @@
           "You comply with security standards",
           "Clients see you take security seriously"
         ]
-      }
-    },
-    "pricing": {
-      "title": "Choose a Plan That Fits You",
-      "subtitle": "All plans include a 10-day free trial. No credit card required.",
-      "plans": {
-        "smallBusiness": {
-          "name": "Lite — $500/month",
-          "for": [
-            "Startups",
-            "Small companies",
-            "Those just starting"
-          ],
-          "includes": [
-            "Monitoring up to 10 servers",
-            "Automatic problem resolution — 1 server",
-            "SIEM integration: Wazuh, Elastic",
-            "Log and error analysis",
-            "Problem detection",
-            "Notifications in Slack and email",
-            "Weekly reports",
-            "Email support",
-            "Priority support"
-          ],
-          "whoChooses": [
-            "Startups with small infrastructure",
-            "Companies that want to try",
-            "Those looking for a budget solution"
-          ],
-          "cta": "Start Free Trial"
-        },
-        "growingCompanies": {
-          "name": "Pro — $1500/month",
-          "badge": "MOST POPULAR",
-          "for": [
-            "Mid-size companies",
-            "DevOps teams",
-            "Growing companies"
-          ],
-          "includes": [
-            "Everything from Small Business plan",
-            "Monitoring up to 50 servers",
-            "Automatic problem resolution — 10 servers",
-            "SIEM integration: Wazuh, Elastic",
-            "Custom automation rules",
-            "Learning from examples (RAG Hub)",
-            "Firewall management",
-            "Priority support (response within 4 hours)",
-            "Monthly security reports",
-            "Integration with professional monitoring systems"
-          ],
-          "whoChooses": [
-            "DevOps teams",
-            "Growing companies",
-            "Those who want full automation"
-          ],
-          "cta": "Start Free Trial"
-        },
-        "largeCompanies": {
-          "name": "Business — $3500/month",
-          "for": [
-            "Large companies",
-            "Companies serving other clients",
-            "Companies with high security requirements"
-          ],
-          "includes": [
-            "Monitoring up to 100 servers",
-            "Automatic problem resolution — 50 servers",
-            "SIEM integration: Wazuh, Elastic",
-            "Everything from Growing Companies plan",
-            "Integration with professional monitoring systems",
-            "On-premise deployment (optional)",
-            "AI tuning for your company",
-            "Single sign-on (SSO)",
-            "Dedicated support",
-            "99.9% uptime guarantee",
-            "Quarterly security audits",
-            "White-label (your logo)"
-          ],
-          "whoChooses": [
-            "Large companies",
-            "Companies serving other clients",
-            "Companies with high security requirements",
-            "Financial and medical companies"
-          ],
-          "cta": "Start Free Trial"
-        },
-        "enterprise": {
-          "name": "Enterprise — Custom pricing",
-          "badge": "💎",
-          "for": [
-            "Large corporations",
-            "Banks and financial institutions",
-            "Data centers and hosting providers",
-            "Government organizations",
-            "Companies that need our module inside their own perimeter"
-          ],
-          "paymentModel": [
-            "Initial setup: $3,000 (one-time)",
-            "Annual license: from $12,000/year"
-          ],
-          "includes": [
-            "Everything from Large Companies plan",
-            "Installation on your servers (full isolation)",
-            "Our module inside your own perimeter",
-            "Your logo instead of ours (white-label)",
-            "AI tuning specifically for your company"
-          ],
-          "cta": "Contact Manager"
-        }
       }
     },
     "comparison": {

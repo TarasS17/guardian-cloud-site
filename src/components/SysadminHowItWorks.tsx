@@ -27,7 +27,7 @@ const DATA: Record<string, Data> = {
       'Nothing heavy runs on your server — just one lightweight agent. It talks to the platform over encrypted channels (gRPC + HTTPS) and, by default, changes nothing without your decision. All the compute lives on the platform side, in three layers:',
     topo: [
       { label: 'Control plane', desc: 'Orchestration: the task queue, the Sysadmin Officer logic, the model gateway, the Doctrine knowledge base, monitoring and alerting. All state and your service history live here.' },
-      { label: 'AI model fleet', desc: 'The officers and specialists on GPU, deployed in your region — so your telemetry and code stay inside the contour and never leave. Validation is self-hosted too — GLM-5.2, the main brain, reviews higher-risk changes inside the contour; nothing calls out.' },
+      { label: 'AI model fleet', desc: 'The officers, specialists and validator run on leading models via API, each role with a fallback model; the ITDR officer is our own trained model on our GPU in AWS. Data sent to model providers is limited to what the task needs.' },
       { label: 'Multi-region', desc: 'A platform node is deployed in your region, on any major cloud or on-prem. When demand appears in Asia or the Americas, we stand up a stack there, so both your data and your latency stay local.' },
     ],
     topoNote:
@@ -40,7 +40,7 @@ const DATA: Record<string, Data> = {
       { label: 'Safety-checked execution', desc: 'For each approved item, the platform specialist generates the exact command for your environment (AWS / GCP / Azure / on-prem). The Sysadmin Officer reviews it — approve, narrow to least privilege, or escalate to a human. The Execution Agent then runs it (dry-run first) and writes the exact result and return code into the service history.' },
       { label: 'Continuous monitoring', desc: 'The Monitoring Agent streams metrics in real time; the platform compares them against thresholds, de-duplicates them and turns them into prioritized recommendations. It sees an anomaly or a brewing incident in an instant — and offers a fix before the problem becomes yours.' },
       { label: 'Threat detection & response', desc: 'At the first sign of an attack or a virus, the agent or an officer alerts the Sysadmin Officer in an instant, and it calls the ITDR module — automatic interception, defense and virus removal. The Sysadmin module then cleans up after the incident and restores the server to its original healthy state, so your users never notice a thing.' },
-      { label: 'Modernization through AI Studio', desc: 'Need to extend or scale the system? You describe the task to the AI Sysadmin/Cybersecurity employee in α-Team, the Sysadmin Officer turns it into a job, AI Studio writes the architecture and code, GLM-5.2 reviews every line for correctness and vulnerabilities, the tests run — and after your approval the update integrates into your servers and goes live.' },
+      { label: 'Modernization through AI Studio', desc: 'Need to extend or scale the system? You describe the task to the AI Sysadmin/Cybersecurity employee in α-Team, the Sysadmin Officer turns it into a job, AI Studio writes the architecture and code, the validator reviews every line for correctness and vulnerabilities, the tests run — and after your approval the update integrates into your servers and goes live.' },
     ],
     closing:
       'Two rules run through all seven steps: dry-run by default, and the final word is always yours on anything risky. And every change lands in your service history, audit-ready at any time.',
@@ -53,7 +53,7 @@ const DATA: Record<string, Data> = {
       'На вашем сервере не крутится ничего тяжёлого — только один лёгкий агент. Он общается с платформой по зашифрованным каналам (gRPC + HTTPS) и по умолчанию ничего не меняет без вашего решения. Вся вычислительная нагрузка — на стороне платформы, в трёх слоях:',
     topo: [
       { label: 'Управляющий слой (control plane)', desc: 'Оркестрация: очередь задач, логика Sysadmin Officer, шлюз к моделям, база знаний Doctrine, мониторинг и уведомления. Здесь же хранится всё состояние и ваша История обслуживания.' },
-      { label: 'Флот AI-моделей', desc: 'Офицеры и специалисты на GPU, развёрнуты в вашем регионе — поэтому ваша телеметрия и код остаются внутри контура и не уходят наружу. Валидация тоже self-hosted — GLM-5.2, главный мозг, проверяет изменения повышенного риска внутри контура; наружу ничего не уходит.' },
+      { label: 'Флот AI-моделей', desc: 'Офицеры, специалисты и валидатор работают на ведущих моделях по API, у каждой роли есть запасная модель; ITDR-офицер — наша собственная обученная модель на нашем GPU в AWS. Провайдерам моделей уходит только то, что нужно для задачи.' },
       { label: 'Мульти-регион', desc: 'Узел платформы разворачивается в вашем регионе, на любом крупном облаке или on-prem. Появляется спрос в Азии или Америке, поднимаем стек там, чтобы и данные, и задержки оставались локальными.' },
     ],
     topoNote:
@@ -66,7 +66,7 @@ const DATA: Record<string, Data> = {
       { label: 'Исполнение с проверкой безопасности', desc: 'По каждому одобренному пункту платформенный специалист готовит точную команду под вашу среду (AWS / GCP / Azure / on-prem). Sysadmin Officer проверяет её — одобрить, сузить до минимально достаточной или эскалировать человеку. Execution Agent выполняет, сначала в dry-run, и возвращает точный результат с кодом возврата в Историю.' },
       { label: 'Непрерывный мониторинг', desc: 'Monitoring Agent непрерывно стримит метрики, они сверяются с порогами, дедуплицируются и превращаются в приоритизированные рекомендации. Аномалию или назревающий инцидент система видит сразу — и предлагает решение раньше, чем проблема станет вашей.' },
       { label: 'Обнаружение и реакция на угрозы', desc: 'При первых признаках атаки или вируса агент или офицер мгновенно передаёт сигнал Sysadmin Officer, и тот вызывает ITDR Module — он автоматически блокирует и отражает атаку или уничтожает вирус. После этого Sysadmin устраняет последствия инцидента и восстанавливает сервер в исходное состояние; ваши пользователи даже не заметят, что что-то было.' },
-      { label: 'Модернизация через AI Studio', desc: 'Нужно доработать или масштабировать систему? Вы описываете задачу ИИ-сотруднику «Сисадмин/Кибербез» в α-Team, Sysadmin Officer ставит её в работу, AI Studio пишет архитектуру и код, GLM-5.2 проверяет каждую строку на корректность и уязвимости, прогоняются тесты — и после вашего одобрения обновление интегрируется в ваши серверы и уходит в эксплуатацию.' },
+      { label: 'Модернизация через AI Studio', desc: 'Нужно доработать или масштабировать систему? Вы описываете задачу ИИ-сотруднику «Сисадмин/Кибербез» в α-Team, Sysadmin Officer ставит её в работу, AI Studio пишет архитектуру и код, валидатор проверяет каждую строку на корректность и уязвимости, прогоняются тесты — и после вашего одобрения обновление интегрируется в ваши серверы и уходит в эксплуатацию.' },
     ],
     closing:
       'Через все семь шагов проходят два неизменных правила: dry-run по умолчанию и последнее слово за вами на всём рискованном. А каждое действие — в Истории обслуживания, готовой к аудиту.',
@@ -79,7 +79,7 @@ const DATA: Record<string, Data> = {
       '您的伺服器端無需承載任何高負載運算 —— 僅需運行一個輕量化 Agent。它透過加密通道（gRPC + HTTPS）與平台進行通訊，且預設情況下未經您的授權絕不擅自更改任何設定。所有的運算核心負載均由平台端承擔，並劃分為以下三個架構層：',
     topo: [
       { label: '控制層（Control Plane）', desc: '負責全局編排，包括：任務佇列（Task Queue）、Sysadmin Officer 核心邏輯、模型閘道（Model Gateway）、「Doctrine」知識庫、系統監控與告警通知。同時，所有系統狀態與您的「維運歷史」均安全儲存於此。' },
-      { label: 'AI 模型叢集（AI Model Fleet）', desc: '部署於您所在區域專屬 GPU 上的核心 Officer 與專家模型。這確保了您的遙測數據與原始碼完全鎖定在本地安全邊界之內，絕不外流。驗證同樣採自託管——由核心大腦 GLM-5.2 在邊界內審查高風險變更，絕不對外呼叫。' },
+      { label: 'AI 模型叢集（AI Model Fleet）', desc: 'Officer、專家與驗證模型透過 API 使用領先模型，每個角色都有備援模型；ITDR 安全官是我們自行訓練的模型，運行於我們在 AWS 的 GPU 上。傳送給模型供應商的資料僅限於任務所需。' },
       { label: '多區域架構（Multi-Region）', desc: '平台節點會部署在您所在的區域，可選任一主流雲端或地端。當亞洲或美洲出現需求，我們便在當地建立節點，讓您的資料與延遲都保持在本地。' },
     ],
     topoNote:
@@ -92,7 +92,7 @@ const DATA: Record<string, Data> = {
       { label: '安全驗證與指令執行', desc: '針對每個獲得您核准的項目，平台專職 AI 專家會根據您的實際環境（AWS / GCP / Azure / On-prem）生成精確的底層指令。Sysadmin Officer 將對指令進行嚴格安全審查 —— 決定直接批准、縮小至最小權限原則（Least Privilege），或是向上提報給人工審查。Execution Agent 隨後執行操作（優先採用 Dry-run 模擬），並將精確的執行結果與回傳碼（Return Code）完整同步至維運歷史中。' },
       { label: '持續性智慧監控', desc: 'Monitoring Agent 實時且不間斷地串流系統指標。平台會自動將數據與安全閾值（Thresholds）進行比對，執行去重複化（De-duplication）處理，並將其轉化為具備優先級的維運建議。系統能在毫秒間洞察任何異常行為或潛在事故徵兆 —— 在風險演變成真實災難前，為您提前提供解決方案。' },
       { label: '威脅偵測與即時回應', desc: '一旦偵測到任何攻擊或病毒侵入的初期跡象，端點 Agent 或核心 Officer 將在瞬間向 Sysadmin Officer 發出警報，並立即調用 ITDR 模組 —— 執行全自動化的精確攔截、防禦擊退與病毒清除。隨後，Sysadmin 會自動處理事故善後，將伺服器完美復原至初始健康狀態，確保您的終端用戶完全察覺不到任何業務中斷。' },
-      { label: '透過 AI Studio 實現架構升級', desc: '當您需要對系統進行二次開發或彈性擴展時，只需將您的需求描述給 α-Team 中的 AI 系統管理／資安員工。Sysadmin Officer 會自動將其建立為開發任務，並交由 AI Studio 撰寫系統架構與原始碼。隨後由核心大腦 GLM-5.2 逐行審查程式碼正確性與漏洞，並跑完自動化測試。在獲得您的最終核准後，更新將流暢地整合至您的伺服器並正式上線。' },
+      { label: '透過 AI Studio 實現架構升級', desc: '當您需要對系統進行二次開發或彈性擴展時，只需將您的需求描述給 α-Team 中的 AI 系統管理／資安員工。Sysadmin Officer 會自動將其建立為開發任務，並交由 AI Studio 撰寫系統架構與原始碼。隨後由驗證模型逐行審查程式碼正確性與漏洞，並跑完自動化測試。在獲得您的最終核准後，更新將流暢地整合至您的伺服器並正式上線。' },
     ],
     closing:
       '貫穿所有流程的兩大鐵律：系統預設採用 Dry-run（模擬運行）機制，且所有具備風險的操作最終決定權始終掌握在您手中。每一次的系統變更與操作行為都將沉澱於「維運歷史」中，隨時應對最高規格的合規審計。',
@@ -105,7 +105,7 @@ const DATA: Record<string, Data> = {
       'Rien de lourd ne tourne sur votre serveur — juste un agent léger. Il communique avec la plateforme via des canaux chiffrés (gRPC + HTTPS) et, par défaut, ne change rien sans votre décision. Tout le calcul se trouve côté plateforme, en trois couches :',
     topo: [
       { label: 'Control plane', desc: 'Orchestration : la file de tâches, la logique du Sysadmin Officer, la passerelle de modèles, la base de connaissances Doctrine, le monitoring et les alertes. Tout l’état et votre historique de service vivent ici.' },
-      { label: 'Flotte de modèles IA', desc: 'Les officiers et spécialistes sur GPU, déployés dans votre région — ainsi votre télémétrie et votre code restent à l’intérieur du contour et ne le quittent jamais. La validation est aussi auto-hébergée — GLM-5.2, le cerveau principal, examine les changements à plus haut risque à l’intérieur du contour ; rien ne sort.' },
+      { label: 'Flotte de modèles IA', desc: 'Les officiers, les spécialistes et le validateur s’appuient sur des modèles de pointe via API, chaque rôle avec un modèle de secours ; l’officer ITDR est notre propre modèle entraîné, sur notre GPU dans AWS. Les données envoyées aux fournisseurs de modèles se limitent à ce que la tâche exige.' },
       { label: 'Multi-région', desc: 'Un nœud de plateforme est déployé dans votre région, sur n’importe quel grand cloud ou on-prem. Quand la demande apparaît en Asie ou aux Amériques, nous y montons une pile, afin que vos données et votre latence restent locales.' },
     ],
     topoNote:
@@ -118,7 +118,7 @@ const DATA: Record<string, Data> = {
       { label: 'Exécution vérifiée pour la sécurité', desc: 'Pour chaque élément approuvé, le spécialiste de plateforme génère la commande exacte pour votre environnement (AWS / GCP / Azure / on-prem). Le Sysadmin Officer la vérifie — approuver, restreindre au moindre privilège, ou escalader vers un humain. L’Execution Agent l’exécute ensuite (d’abord en dry-run) et consigne le résultat exact et le code de retour dans l’historique de service.' },
       { label: 'Surveillance continue', desc: 'Le Monitoring Agent diffuse les métriques en temps réel ; la plateforme les compare à des seuils, les déduplique et les transforme en recommandations priorisées. Elle repère une anomalie ou un incident naissant en un instant — et propose une solution avant que le problème ne devienne le vôtre.' },
       { label: 'Détection et réponse aux menaces', desc: 'Au premier signe d’une attaque ou d’un virus, l’agent ou un officier alerte instantanément le Sysadmin Officer, qui appelle le module ITDR — interception, défense et suppression du virus automatiques. Le module Sysadmin nettoie ensuite les séquelles de l’incident et restaure le serveur dans son état sain d’origine, sans que vos utilisateurs ne remarquent rien.' },
-      { label: 'Modernisation via AI Studio', desc: 'Besoin d’étendre ou de faire évoluer le système ? Vous décrivez la tâche à l’employé IA Sysadmin/Cybersécurité d’α-Team, le Sysadmin Officer la transforme en travail, AI Studio écrit l’architecture et le code, GLM-5.2 vérifie chaque ligne pour la justesse et les vulnérabilités, les tests s’exécutent — et après votre approbation, la mise à jour s’intègre à vos serveurs et passe en production.' },
+      { label: 'Modernisation via AI Studio', desc: 'Besoin d’étendre ou de faire évoluer le système ? Vous décrivez la tâche à l’employé IA Sysadmin/Cybersécurité d’α-Team, le Sysadmin Officer la transforme en travail, AI Studio écrit l’architecture et le code, le validateur vérifie chaque ligne pour la justesse et les vulnérabilités, les tests s’exécutent — et après votre approbation, la mise à jour s’intègre à vos serveurs et passe en production.' },
     ],
     closing:
       'Deux règles traversent les sept étapes : dry-run par défaut, et le dernier mot est toujours le vôtre sur tout ce qui est risqué. Et chaque changement atterrit dans votre historique de service, prêt pour l’audit à tout moment.',
@@ -131,7 +131,7 @@ const DATA: Record<string, Data> = {
       'Auf Ihrem Server läuft nichts Schweres — nur ein leichter Agent. Er kommuniziert mit der Plattform über verschlüsselte Kanäle (gRPC + HTTPS) und ändert standardmäßig nichts ohne Ihre Entscheidung. Die gesamte Rechenlast liegt auf Plattformseite, in drei Schichten:',
     topo: [
       { label: 'Control Plane', desc: 'Orchestrierung: die Aufgabenwarteschlange, die Sysadmin-Officer-Logik, das Modell-Gateway, die Doctrine-Wissensdatenbank, Monitoring und Alarmierung. Hier liegen der gesamte Zustand und Ihre Service-Historie.' },
-      { label: 'KI-Modellflotte', desc: 'Die Offiziere und Spezialisten auf GPU, bereitgestellt in Ihrer Region — sodass Ihre Telemetrie und Ihr Code innerhalb des Konturs bleiben und ihn nie verlassen. Auch die Validierung ist selbst gehostet — GLM-5.2, das Hauptgehirn, prüft risikoreichere Änderungen innerhalb des Konturs; nichts ruft nach außen.' },
+      { label: 'KI-Modellflotte', desc: 'Officers, Spezialisten und Validator laufen auf führenden Modellen per API, jede Rolle mit einem Ersatzmodell; der ITDR-Officer ist unser eigenes trainiertes Modell auf unserer GPU in AWS. An Modellanbieter gehen nur die Daten, die die Aufgabe braucht.' },
       { label: 'Multi-Region', desc: 'Ein Plattform-Knoten wird in Ihrer Region bereitgestellt, auf jeder großen Cloud oder On-Prem. Entsteht Bedarf in Asien oder Amerika, richten wir dort einen Stack ein, damit sowohl Ihre Daten als auch Ihre Latenz lokal bleiben.' },
     ],
     topoNote:
@@ -144,7 +144,7 @@ const DATA: Record<string, Data> = {
       { label: 'Sicherheitsgeprüfte Ausführung', desc: 'Für jeden genehmigten Punkt erzeugt der Plattform-Spezialist den exakten Befehl für Ihre Umgebung (AWS / GCP / Azure / On-Prem). Der Sysadmin Officer prüft ihn — genehmigen, auf das Mindestprivileg einschränken oder an einen Menschen eskalieren. Der Execution Agent führt ihn dann aus (zunächst als Dry-Run) und schreibt das exakte Ergebnis und den Rückgabecode in die Service-Historie.' },
       { label: 'Kontinuierliches Monitoring', desc: 'Der Monitoring Agent streamt Metriken in Echtzeit; die Plattform vergleicht sie mit Schwellenwerten, dedupliziert sie und verwandelt sie in priorisierte Empfehlungen. Sie erkennt eine Anomalie oder einen aufkommenden Vorfall augenblicklich — und bietet eine Lösung an, bevor das Problem Ihres wird.' },
       { label: 'Bedrohungserkennung & -reaktion', desc: 'Beim ersten Anzeichen eines Angriffs oder eines Virus alarmiert der Agent oder ein Offizier sofort den Sysadmin Officer, der das ITDR-Modul ruft — automatisches Abfangen, Abwehr und Virenentfernung. Das Sysadmin-Modul beseitigt anschließend die Folgen des Vorfalls und stellt den Server in seinen ursprünglichen gesunden Zustand zurück, sodass Ihre Nutzer nichts bemerken.' },
-      { label: 'Modernisierung über AI Studio', desc: 'Müssen Sie das System erweitern oder skalieren? Sie beschreiben die Aufgabe dem KI-Mitarbeiter Sysadmin/Cybersecurity in α-Team, der Sysadmin Officer macht daraus einen Auftrag, AI Studio schreibt Architektur und Code, GLM-5.2 prüft jede Zeile auf Korrektheit und Schwachstellen, die Tests laufen — und nach Ihrer Genehmigung wird das Update in Ihre Server integriert und geht live.' },
+      { label: 'Modernisierung über AI Studio', desc: 'Müssen Sie das System erweitern oder skalieren? Sie beschreiben die Aufgabe dem KI-Mitarbeiter Sysadmin/Cybersecurity in α-Team, der Sysadmin Officer macht daraus einen Auftrag, AI Studio schreibt Architektur und Code, der Validator prüft jede Zeile auf Korrektheit und Schwachstellen, die Tests laufen — und nach Ihrer Genehmigung wird das Update in Ihre Server integriert und geht live.' },
     ],
     closing:
       'Zwei Regeln ziehen sich durch alle sieben Schritte: Dry-Run standardmäßig, und das letzte Wort bei allem Riskanten haben immer Sie. Und jede Änderung landet in Ihrer Service-Historie, jederzeit auditbereit.',
@@ -157,7 +157,7 @@ const DATA: Record<string, Data> = {
       'En su servidor no se ejecuta nada pesado, solo un agente ligero. Se comunica con la plataforma a través de canales cifrados (gRPC + HTTPS) y, por defecto, no cambia nada sin su decisión. Toda la computación reside en el lado de la plataforma, en tres capas:',
     topo: [
       { label: 'Plano de control', desc: 'Orquestación: la cola de tareas, la lógica del Sysadmin Officer, la puerta de enlace de modelos, la base de conocimiento Doctrine, monitoreo y alertas. Aquí residen todo el estado y su historial de servicio.' },
-      { label: 'Flota de modelos de IA', desc: 'Los oficiales y especialistas en GPU, desplegados en su región, de modo que su telemetría y código permanecen dentro del contorno y nunca salen. La validación también es autoalojada: GLM-5.2, el cerebro principal, revisa los cambios de mayor riesgo dentro del contorno; nada sale al exterior.' },
+      { label: 'Flota de modelos de IA', desc: 'Los officers, especialistas y el validador funcionan con modelos líderes vía API, cada rol con un modelo de respaldo; el officer ITDR es nuestro propio modelo entrenado, en nuestra GPU en AWS. Los datos enviados a los proveedores de modelos se limitan a lo que la tarea necesita.' },
       { label: 'Multi-región', desc: 'Se despliega un nodo de la plataforma en su región, en cualquier nube importante u on-prem. Cuando aparece demanda en Asia o América, montamos allí una pila, para que tanto sus datos como su latencia permanezcan locales.' },
     ],
     topoNote:
@@ -170,7 +170,7 @@ const DATA: Record<string, Data> = {
       { label: 'Ejecución verificada de seguridad', desc: 'Para cada elemento aprobado, el especialista de la plataforma genera el comando exacto para su entorno (AWS / GCP / Azure / on-prem). El Sysadmin Officer lo revisa: aprobar, reducir al mínimo privilegio o escalar a un humano. El Execution Agent lo ejecuta entonces (primero en dry-run) y escribe el resultado exacto y el código de retorno en el historial de servicio.' },
       { label: 'Monitoreo continuo', desc: 'El Monitoring Agent transmite métricas en tiempo real; la plataforma las compara con umbrales, las desduplica y las convierte en recomendaciones priorizadas. Detecta una anomalía o un incidente en gestación al instante, y ofrece una solución antes de que el problema sea suyo.' },
       { label: 'Detección y respuesta a amenazas', desc: 'Ante el primer indicio de un ataque o un virus, el agente o un oficial alerta al instante al Sysadmin Officer, que llama al módulo ITDR: intercepción, defensa y eliminación de virus automáticas. Después, el módulo Sysadmin limpia las secuelas del incidente y restaura el servidor a su estado saludable original, sin que sus usuarios noten nada.' },
-      { label: 'Modernización a través de AI Studio', desc: '¿Necesita ampliar o escalar el sistema? Describe la tarea al empleado IA de Sysadmin/Ciberseguridad en α-Team, el Sysadmin Officer la convierte en un trabajo, AI Studio escribe la arquitectura y el código, GLM-5.2 revisa cada línea en busca de corrección y vulnerabilidades, se ejecutan las pruebas, y tras su aprobación la actualización se integra en sus servidores y entra en producción.' },
+      { label: 'Modernización a través de AI Studio', desc: '¿Necesita ampliar o escalar el sistema? Describe la tarea al empleado IA de Sysadmin/Ciberseguridad en α-Team, el Sysadmin Officer la convierte en un trabajo, AI Studio escribe la arquitectura y el código, el validador revisa cada línea en busca de corrección y vulnerabilidades, se ejecutan las pruebas, y tras su aprobación la actualización se integra en sus servidores y entra en producción.' },
     ],
     closing:
       'Dos reglas atraviesan los siete pasos: dry-run por defecto, y la última palabra sobre cualquier riesgo siempre es suya. Y cada cambio queda en su historial de servicio, listo para auditoría en cualquier momento.',
@@ -183,7 +183,7 @@ const DATA: Record<string, Data> = {
       'Sul vostro server non gira nulla di pesante — solo un agente leggero. Comunica con la piattaforma tramite canali cifrati (gRPC + HTTPS) e, per impostazione predefinita, non cambia nulla senza la vostra decisione. Tutto il calcolo risiede lato piattaforma, in tre livelli:',
     topo: [
       { label: 'Control plane', desc: 'Orchestrazione: la coda dei task, la logica del Sysadmin Officer, il gateway dei modelli, la base di conoscenza Doctrine, monitoraggio e allerte. Qui risiedono tutto lo stato e la vostra cronologia di servizio.' },
-      { label: 'Flotta di modelli IA', desc: 'Gli ufficiali e gli specialisti su GPU, distribuiti nella vostra regione — così telemetria e codice restano all’interno del contorno e non ne escono mai. Anche la validazione è self-hosted — GLM-5.2, il cervello principale, esamina le modifiche a rischio più elevato all’interno del contorno; nulla esce.' },
+      { label: 'Flotta di modelli IA', desc: 'Gli officer, gli specialisti e il validatore usano modelli leader via API, ogni ruolo con un modello di riserva; l’officer ITDR è il nostro modello addestrato, sulla nostra GPU in AWS. I dati inviati ai fornitori dei modelli sono limitati a ciò che serve al compito.' },
       { label: 'Multi-regione', desc: 'Un nodo della piattaforma viene distribuito nella vostra regione, su qualsiasi cloud principale o on-prem. Quando emerge domanda in Asia o nelle Americhe, allestiamo uno stack lì, così dati e latenza restano locali.' },
     ],
     topoNote:
@@ -196,7 +196,7 @@ const DATA: Record<string, Data> = {
       { label: 'Esecuzione verificata per la sicurezza', desc: 'Per ogni elemento approvato, lo specialista di piattaforma genera il comando esatto per il vostro ambiente (AWS / GCP / Azure / on-prem). Il Sysadmin Officer lo esamina — approva, restringe al privilegio minimo, o lo inoltra a un umano. L’Execution Agent lo esegue quindi (prima in dry-run) e scrive il risultato esatto e il codice di ritorno nella cronologia di servizio.' },
       { label: 'Monitoraggio continuo', desc: 'Il Monitoring Agent trasmette le metriche in tempo reale; la piattaforma le confronta con soglie, le deduplica e le trasforma in raccomandazioni prioritizzate. Rileva un’anomalia o un incidente in formazione in un istante — e propone una soluzione prima che il problema diventi vostro.' },
       { label: 'Rilevamento e risposta alle minacce', desc: 'Al primo segno di un attacco o di un virus, l’agente o un ufficiale allerta istantaneamente il Sysadmin Officer, che chiama il modulo ITDR — intercettazione, difesa e rimozione del virus automatiche. Il modulo Sysadmin ripulisce quindi le conseguenze dell’incidente e riporta il server al suo stato sano originale, senza che i vostri utenti si accorgano di nulla.' },
-      { label: 'Modernizzazione tramite AI Studio', desc: 'Dovete estendere o scalare il sistema? Descrivete il compito al dipendente IA Sysadmin/Cybersecurity di α-Team, il Sysadmin Officer lo trasforma in un lavoro, AI Studio scrive architettura e codice, GLM-5.2 esamina ogni riga per correttezza e vulnerabilità, i test vengono eseguiti — e dopo la vostra approvazione l’aggiornamento si integra nei vostri server e va in produzione.' },
+      { label: 'Modernizzazione tramite AI Studio', desc: 'Dovete estendere o scalare il sistema? Descrivete il compito al dipendente IA Sysadmin/Cybersecurity di α-Team, il Sysadmin Officer lo trasforma in un lavoro, AI Studio scrive architettura e codice, il validatore esamina ogni riga per correttezza e vulnerabilità, i test vengono eseguiti — e dopo la vostra approvazione l’aggiornamento si integra nei vostri server e va in produzione.' },
     ],
     closing:
       'Due regole attraversano tutti e sette i passaggi: dry-run per impostazione predefinita, e l’ultima parola su tutto ciò che è rischioso è sempre vostra. E ogni modifica finisce nella vostra cronologia di servizio, pronta per l’audit in qualsiasi momento.',
@@ -209,7 +209,7 @@ const DATA: Record<string, Data> = {
       'あなたのサーバー上では重い処理は何も動きません——軽量なエージェントが一つだけです。暗号化されたチャネル（gRPC + HTTPS）でプラットフォームと通信し、デフォルトではあなたの判断なしに何も変更しません。すべての計算処理はプラットフォーム側の3層で行われます。',
     topo: [
       { label: 'コントロールプレーン', desc: 'オーケストレーション：タスクキュー、Sysadmin Officerのロジック、モデルゲートウェイ、Doctrineナレッジベース、モニタリングとアラート。すべての状態とあなたのサービス履歴はここにあります。' },
-      { label: 'AIモデルフリート', desc: 'あなたのリージョンにデプロイされたGPU上のオフィサーと専門家——これによりテレメトリとコードはコンター内にとどまり、決して外に出ません。検証も自社ホスティングです——主脳であるGLM-5.2が、コンター内でリスクの高い変更をレビューします。外部呼び出しは一切ありません。' },
+      { label: 'AIモデルフリート', desc: 'オフィサー、専門家、バリデーターはAPI経由の主要モデルで動作し、各ロールにバックアップ用モデルがあります。ITDRオフィサーは当社が訓練した独自モデルで、AWS上の当社GPUで稼働します。モデル提供元に送るデータはタスクに必要なものに限られます。' },
       { label: 'マルチリージョン', desc: 'プラットフォームノードはあなたのリージョン内に、主要クラウドまたはオンプレミス上にデプロイされます。アジアやアメリカで需要が生まれれば、そこにスタックを立ち上げ、データとレイテンシの両方をローカルに保ちます。' },
     ],
     topoNote:
@@ -222,7 +222,7 @@ const DATA: Record<string, Data> = {
       { label: '安全性確認済みの実行', desc: '承認された各項目について、プラットフォーム専門officerがあなたの環境（AWS／GCP／Azure／オンプレミス）に対する正確なコマンドを生成します。Sysadmin Officerがそれをレビューします——承認、最小権限への縮小、または人間へのエスカレーション。その後、Execution Agentが実行し（まずdry-run）、正確な結果とリターンコードをサービス履歴に記録します。' },
       { label: '継続的なモニタリング', desc: 'Monitoring Agentがリアルタイムでメトリクスをストリーミングし、プラットフォームがそれらをしきい値と比較し、重複を除去し、優先順位付けされた推奨事項に変換します。異常や芽生えつつあるインシデントを瞬時に検知し、問題があなたのものになる前に解決策を提示します。' },
       { label: '脅威の検知と対応', desc: '攻撃やウイルスの最初の兆候で、エージェントまたはオフィサーが即座にSysadmin Officerに警告し、それがITDRモジュールを呼び出します——自動的な遮断、防御、ウイルス除去。その後、Sysadminモジュールがインシデントの後始末をし、サーバーを元の健全な状態に復元します。ユーザーは何も気づきません。' },
-      { label: 'AI Studioによるモダナイゼーション', desc: 'システムの拡張やスケーリングが必要ですか？α-TeamのAI社員「シスアド／サイバーセキュリティ」にタスクを説明すると、Sysadmin Officerがそれをジョブに変換し、AI Studioがアーキテクチャとコードを書き、GLM-5.2がすべての行の正確性と脆弱性をレビューし、テストが実行されます——そしてあなたの承認後、更新がサーバーに統合され本番稼働します。' },
+      { label: 'AI Studioによるモダナイゼーション', desc: 'システムの拡張やスケーリングが必要ですか？α-TeamのAI社員「シスアド／サイバーセキュリティ」にタスクを説明すると、Sysadmin Officerがそれをジョブに変換し、AI Studioがアーキテクチャとコードを書き、バリデーターがすべての行の正確性と脆弱性をレビューし、テストが実行されます——そしてあなたの承認後、更新がサーバーに統合され本番稼働します。' },
     ],
     closing:
       '7つのステップすべてを貫く2つのルール：デフォルトでdry-run、そしてリスクを伴う事項の最終判断は常にあなたにあります。そしてすべての変更はサービス履歴に記録され、いつでも監査に対応できます。',
@@ -235,7 +235,7 @@ const DATA: Record<string, Data> = {
       'На вашому сервері не крутиться нічого важкого — лише один легкий агент. Він спілкується з платформою зашифрованими каналами (gRPC + HTTPS) і за замовчуванням нічого не змінює без вашого рішення. Усе обчислювальне навантаження — на боці платформи, у трьох шарах:',
     topo: [
       { label: 'Керуючий шар (control plane)', desc: 'Оркестрація: черга завдань, логіка Sysadmin Officer, шлюз до моделей, база знань Doctrine, моніторинг і сповіщення. Тут же зберігається весь стан і ваша Історія обслуговування.' },
-      { label: 'Флот AI-моделей', desc: 'Офіцери та спеціалісти на GPU, розгорнуті у вашому регіоні — тому ваша телеметрія та код залишаються всередині контуру і не йдуть назовні. Валідація теж self-hosted — GLM-5.2, головний мозок, перевіряє зміни підвищеного ризику всередині контуру; назовні нічого не йде.' },
+      { label: 'Флот AI-моделей', desc: 'Офіцери, спеціалісти та валідатор працюють на провідних моделях через API, у кожної ролі є запасна модель; ITDR-офіцер — наша власна навчена модель на нашому GPU в AWS. Постачальникам моделей передається лише те, що потрібно для завдання.' },
       { label: 'Мульти-регіон', desc: 'Вузол платформи розгортається у вашому регіоні, на будь-якій великій хмарі чи on-prem. З’являється попит в Азії чи Америці — піднімаємо стек там, щоб і дані, і затримки залишалися локальними.' },
     ],
     topoNote:
@@ -248,7 +248,7 @@ const DATA: Record<string, Data> = {
       { label: 'Виконання з перевіркою безпеки', desc: 'За кожним схваленим пунктом платформний спеціаліст готує точну команду під ваше середовище (AWS / GCP / Azure / on-prem). Sysadmin Officer перевіряє її — схвалити, звузити до мінімально достатньої або ескалувати людині. Execution Agent виконує, спочатку в dry-run, і повертає точний результат з кодом повернення до Історії.' },
       { label: 'Безперервний моніторинг', desc: 'Monitoring Agent безперервно стрімить метрики, вони звіряються з порогами, дедуплікуються і перетворюються на пріоритизовані рекомендації. Аномалію чи назріваючий інцидент система бачить одразу — і пропонує рішення раніше, ніж проблема стане вашою.' },
       { label: 'Виявлення та реакція на загрози', desc: 'При перших ознаках атаки чи вірусу агент чи офіцер миттєво передає сигнал Sysadmin Officer, і той викликає ITDR Module — він автоматично блокує і відбиває атаку чи знищує вірус. Після цього Sysadmin усуває наслідки інциденту й відновлює сервер у вихідний стан; ваші користувачі навіть не помітять, що щось було.' },
-      { label: 'Модернізація через AI Studio', desc: 'Потрібно доопрацювати чи масштабувати систему? Ви описуєте задачу ШІ-співробітнику «Сисадмін/Кібербезпека» в α-Team, Sysadmin Officer ставить її в роботу, AI Studio пише архітектуру та код, GLM-5.2 перевіряє кожен рядок на коректність і вразливості, проганяються тести — і після вашого схвалення оновлення інтегрується у ваші сервери й іде в експлуатацію.' },
+      { label: 'Модернізація через AI Studio', desc: 'Потрібно доопрацювати чи масштабувати систему? Ви описуєте задачу ШІ-співробітнику «Сисадмін/Кібербезпека» в α-Team, Sysadmin Officer ставить її в роботу, AI Studio пише архітектуру та код, валідатор перевіряє кожен рядок на коректність і вразливості, проганяються тести — і після вашого схвалення оновлення інтегрується у ваші сервери й іде в експлуатацію.' },
     ],
     closing:
       'Крізь усі сім кроків проходять два незмінних правила: dry-run за замовчуванням і останнє слово за вами на всьому ризикованому. А кожна дія — в Історії обслуговування, готовій до аудиту.',
@@ -261,7 +261,7 @@ const DATA: Record<string, Data> = {
       'Na vašem serveru ne radi ništa teško — samo jedan lagani agent. On komunicira sa platformom putem šifrovanih kanala (gRPC + HTTPS) i podrazumevano ne menja ništa bez vaše odluke. Sav proračun se odvija na strani platforme, u tri sloja:',
     topo: [
       { label: 'Kontrolna ravan (control plane)', desc: 'Orkestracija: red zadataka, logika Sysadmin Officer-a, mrežni prolaz ka modelima, baza znanja Doctrine, monitoring i obaveštenja. Ovde se čuva celokupno stanje i vaša istorija servisa.' },
-      { label: 'Flota AI modela', desc: 'Oficiri i specijalisti na GPU, raspoređeni u vašem regionu — tako da vaša telemetrija i kod ostaju unutar konture i nikada je ne napuštaju. Validacija je takođe samostalno hostovana — GLM-5.2, glavni mozak, proverava izmene višeg rizika unutar konture; ništa ne izlazi napolje.' },
+      { label: 'Flota AI modela', desc: 'Oficiri, specijalisti i validator rade na vodećim modelima preko API-ja, svaka uloga sa rezervnim modelom; ITDR oficir je naš sopstveni obučeni model na našem GPU-u u AWS-u. Provajderima modela šalju se samo podaci potrebni za zadatak.' },
       { label: 'Multi-region', desc: 'Čvor platforme se postavlja u vašem regionu, na bilo kom velikom cloud-u ili on-prem. Kada se pojavi potražnja u Aziji ili Americi, podižemo stek tamo, tako da i podaci i kašnjenje ostaju lokalni.' },
     ],
     topoNote:
@@ -274,7 +274,7 @@ const DATA: Record<string, Data> = {
       { label: 'Izvršenje sa bezbednosnom proverom', desc: 'Za svaku odobrenu stavku, platformski specijalista generiše tačnu komandu za vaše okruženje (AWS / GCP / Azure / on-prem). Sysadmin Officer je proverava — odobrava, sužava na najmanju privilegiju ili eskalira čoveku. Execution Agent je zatim izvršava (prvo dry-run) i upisuje tačan rezultat i povratni kod u istoriju servisa.' },
       { label: 'Kontinuirani monitoring', desc: 'Monitoring Agent u realnom vremenu strimuje metrike; platforma ih upoređuje sa pragovima, deduplikuje i pretvara u prioritizovane preporuke. Trenutno uočava anomaliju ili incident u nastajanju — i nudi rešenje pre nego što problem postane vaš.' },
       { label: 'Detekcija i odgovor na pretnje', desc: 'Na prvi znak napada ili virusa, agent ili oficir trenutno upozorava Sysadmin Officer-a, koji poziva ITDR modul — automatsko presretanje, odbranu i uklanjanje virusa. Sysadmin modul zatim čisti posledice incidenta i vraća server u prvobitno zdravo stanje, tako da vaši korisnici ništa ne primete.' },
-      { label: 'Modernizacija kroz AI Studio', desc: 'Treba li vam proširenje ili skaliranje sistema? Opisujete zadatak AI zaposlenom Sysadmin/Sajber bezbednost u α-Team, Sysadmin Officer ga pretvara u posao, AI Studio piše arhitekturu i kod, GLM-5.2 proverava svaku liniju radi ispravnosti i ranjivosti, testovi se izvršavaju — i nakon vašeg odobrenja ažuriranje se integriše u vaše servere i pušta u rad.' },
+      { label: 'Modernizacija kroz AI Studio', desc: 'Treba li vam proširenje ili skaliranje sistema? Opisujete zadatak AI zaposlenom Sysadmin/Sajber bezbednost u α-Team, Sysadmin Officer ga pretvara u posao, AI Studio piše arhitekturu i kod, validator proverava svaku liniju radi ispravnosti i ranjivosti, testovi se izvršavaju — i nakon vašeg odobrenja ažuriranje se integriše u vaše servere i pušta u rad.' },
     ],
     closing:
       'Dva pravila prožimaju svih sedam koraka: podrazumevani dry-run, i poslednja reč o svemu rizičnom je uvek vaša. A svaka promena završava u vašoj istoriji servisa, spremna za reviziju u svakom trenutku.',
@@ -287,7 +287,7 @@ const DATA: Record<string, Data> = {
       'No seu servidor não corre nada pesado — apenas um agente leve. Ele comunica com a plataforma através de canais encriptados (gRPC + HTTPS) e, por defeito, não altera nada sem a sua decisão. Toda a computação reside do lado da plataforma, em três camadas:',
     topo: [
       { label: 'Control plane', desc: 'Orquestração: a fila de tarefas, a lógica do Sysadmin Officer, o gateway de modelos, a base de conhecimento Doctrine, monitorização e alertas. Todo o estado e o seu histórico de serviço residem aqui.' },
-      { label: 'Frota de modelos de IA', desc: 'Os oficiais e especialistas em GPU, implantados na sua região — assim a sua telemetria e código permanecem dentro do contorno e nunca saem. A validação também é autoalojada — o GLM-5.2, o cérebro principal, revê alterações de maior risco dentro do contorno; nada sai.' },
+      { label: 'Frota de modelos de IA', desc: 'Os oficiais, especialistas e o validador usam modelos líderes via API, cada papel com um modelo de reserva; o oficial ITDR é o nosso próprio modelo treinado, na nossa GPU na AWS. Os dados enviados aos provedores de modelos se limitam ao que a tarefa precisa.' },
       { label: 'Multi-região', desc: 'Um nó da plataforma é implantado na sua região, em qualquer cloud principal ou on-prem. Quando surge procura na Ásia ou nas Américas, montamos uma stack lá, para que os seus dados e a sua latência permaneçam locais.' },
     ],
     topoNote:
@@ -300,7 +300,7 @@ const DATA: Record<string, Data> = {
       { label: 'Execução verificada quanto à segurança', desc: 'Para cada item aprovado, o especialista de plataforma gera o comando exato para o seu ambiente (AWS / GCP / Azure / on-prem). O Sysadmin Officer revê-o — aprova, restringe ao privilégio mínimo, ou escala para um humano. O Execution Agent executa-o então (primeiro em dry-run) e escreve o resultado exato e o código de retorno no histórico de serviço.' },
       { label: 'Monitorização contínua', desc: 'O Monitoring Agent transmite métricas em tempo real; a plataforma compara-as com limiares, remove duplicados e transforma-as em recomendações priorizadas. Deteta uma anomalia ou um incidente em formação num instante — e oferece uma correção antes de o problema se tornar seu.' },
       { label: 'Deteção e resposta a ameaças', desc: 'Ao primeiro sinal de um ataque ou vírus, o agente ou um oficial alerta instantaneamente o Sysadmin Officer, que chama o módulo ITDR — interceção, defesa e remoção de vírus automáticas. O módulo Sysadmin limpa depois as sequelas do incidente e restaura o servidor ao seu estado saudável original, sem que os seus utilizadores notem nada.' },
-      { label: 'Modernização através do AI Studio', desc: 'Precisa de expandir ou escalar o sistema? Descreve a tarefa ao colaborador IA Sysadmin/Cibersegurança no α-Team, o Sysadmin Officer transforma-a num trabalho, o AI Studio escreve a arquitetura e o código, o GLM-5.2 revê cada linha quanto a correção e vulnerabilidades, os testes são executados — e após a sua aprovação a atualização integra-se nos seus servidores e entra em produção.' },
+      { label: 'Modernização através do AI Studio', desc: 'Precisa de expandir ou escalar o sistema? Descreve a tarefa ao colaborador IA Sysadmin/Cibersegurança no α-Team, o Sysadmin Officer transforma-a num trabalho, o AI Studio escreve a arquitetura e o código, o validador revê cada linha quanto a correção e vulnerabilidades, os testes são executados — e após a sua aprovação a atualização integra-se nos seus servidores e entra em produção.' },
     ],
     closing:
       'Duas regras percorrem os sete passos: dry-run por defeito, e a última palavra sobre tudo o que é arriscado é sempre sua. E cada alteração fica registada no seu histórico de serviço, pronto para auditoria a qualquer momento.',
@@ -313,7 +313,7 @@ const DATA: Record<string, Data> = {
       'आपके सर्वर पर कुछ भी भारी नहीं चलता — सिर्फ एक हल्का एजेंट। यह एन्क्रिप्टेड चैनलों (gRPC + HTTPS) पर प्लेटफ़ॉर्म से बात करता है और डिफ़ॉल्ट रूप से आपके निर्णय के बिना कुछ नहीं बदलता। सारी कंप्यूटिंग प्लेटफ़ॉर्म की ओर, तीन परतों में होती है:',
     topo: [
       { label: 'कंट्रोल प्लेन', desc: 'ऑर्केस्ट्रेशन: टास्क कतार, Sysadmin Officer तर्क, मॉडल गेटवे, Doctrine नॉलेज बेस, मॉनिटरिंग और अलर्टिंग। सारी स्थिति और आपकी सेवा इतिहास यहीं रहता है।' },
-      { label: 'AI मॉडल फ्लीट', desc: 'GPU पर ऑफिसर और विशेषज्ञ, आपके क्षेत्र में तैनात — इसलिए आपका टेलीमेट्री और कोड कॉन्टूर के भीतर रहता है और कभी बाहर नहीं जाता। सत्यापन भी सेल्फ-होस्टेड है — GLM-5.2, मुख्य मस्तिष्क, कॉन्टूर के भीतर उच्च-जोखिम वाले बदलावों की समीक्षा करता है; कुछ भी बाहर नहीं जाता।' },
+      { label: 'AI मॉडल फ्लीट', desc: 'ऑफ़िसर, विशेषज्ञ और वैलिडेटर API के ज़रिए अग्रणी मॉडलों पर चलते हैं, हर भूमिका के पास बैकअप मॉडल है; ITDR ऑफ़िसर हमारा अपना प्रशिक्षित मॉडल है, जो AWS में हमारे GPU पर चलता है। मॉडल प्रदाताओं को केवल वही डेटा भेजा जाता है जो काम के लिए ज़रूरी है।' },
       { label: 'मल्टी-रीजन', desc: 'एक प्लेटफ़ॉर्म नोड आपके क्षेत्र में, किसी भी प्रमुख क्लाउड या on-prem पर तैनात होता है। जब एशिया या अमेरिका में मांग दिखती है, हम वहां एक स्टैक खड़ा करते हैं, ताकि आपका डेटा और लेटेंसी दोनों स्थानीय रहें।' },
     ],
     topoNote:
@@ -326,7 +326,7 @@ const DATA: Record<string, Data> = {
       { label: 'सुरक्षा-जाँचित निष्पादन', desc: 'हर स्वीकृत मद के लिए, प्लेटफ़ॉर्म विशेषज्ञ आपके वातावरण (AWS / GCP / Azure / on-prem) के लिए सटीक कमांड बनाता है। Sysadmin Officer इसकी समीक्षा करता है — स्वीकृत करें, न्यूनतम विशेषाधिकार तक सीमित करें, या किसी इंसान को बढ़ाएं। फिर Execution Agent इसे चलाता है (पहले dry-run) और सटीक परिणाम और रिटर्न कोड सेवा इतिहास में लिखता है।' },
       { label: 'निरंतर मॉनिटरिंग', desc: 'Monitoring Agent रीयल-टाइम में मेट्रिक्स स्ट्रीम करता है; प्लेटफ़ॉर्म उन्हें थ्रेशोल्ड से तुलना करता है, उन्हें डिड्यूप्लिकेट करता है, और उन्हें प्राथमिकता वाली सिफारिशों में बदल देता है। यह तुरंत विसंगति या पनपती हुई घटना देखता है — और समस्या आपकी बनने से पहले समाधान प्रस्तुत करता है।' },
       { label: 'खतरे की पहचान और प्रतिक्रिया', desc: 'हमले या वायरस के पहले संकेत पर, एजेंट या ऑफिसर तुरंत Sysadmin Officer को सचेत करता है, और यह ITDR मॉड्यूल को बुलाता है — स्वचालित अवरोधन, बचाव और वायरस हटाना। इसके बाद Sysadmin मॉड्यूल घटना के बाद की सफाई करता है और सर्वर को उसकी मूल स्वस्थ स्थिति में बहाल करता है, ताकि आपके उपयोगकर्ताओं को कुछ भी नज़र न आए।' },
-      { label: 'AI Studio के माध्यम से आधुनिकीकरण', desc: 'सिस्टम को विस्तारित या स्केल करना है? आप α-Team के सिसएडमिन/साइबर सुरक्षा AI कर्मचारी को कार्य का वर्णन करते हैं, Sysadmin Officer इसे एक कार्य में बदलता है, AI Studio आर्किटेक्चर और कोड लिखता है, GLM-5.2 हर पंक्ति की शुद्धता और कमजोरियों की समीक्षा करता है, टेस्ट चलते हैं — और आपकी मंजूरी के बाद अपडेट आपके सर्वरों में एकीकृत होकर लाइव हो जाता है।' },
+      { label: 'AI Studio के माध्यम से आधुनिकीकरण', desc: 'सिस्टम को विस्तारित या स्केल करना है? आप α-Team के सिसएडमिन/साइबर सुरक्षा AI कर्मचारी को कार्य का वर्णन करते हैं, Sysadmin Officer इसे एक कार्य में बदलता है, AI Studio आर्किटेक्चर और कोड लिखता है, वैलिडेटर हर पंक्ति की शुद्धता और कमजोरियों की समीक्षा करता है, टेस्ट चलते हैं — और आपकी मंजूरी के बाद अपडेट आपके सर्वरों में एकीकृत होकर लाइव हो जाता है।' },
     ],
     closing:
       'सातों चरणों में दो नियम चलते हैं: डिफ़ॉल्ट रूप से dry-run, और किसी भी जोखिम भरी चीज़ पर अंतिम शब्द हमेशा आपका है। और हर बदलाव आपकी सेवा इतिहास में दर्ज होता है, किसी भी समय ऑडिट के लिए तैयार।',
@@ -339,7 +339,7 @@ const DATA: Record<string, Data> = {
       'Sunucunuzda ağır hiçbir şey çalışmaz — sadece hafif bir ajan. Şifreli kanallar (gRPC + HTTPS) üzerinden platformla konuşur ve varsayılan olarak sizin kararınız olmadan hiçbir şeyi değiştirmez. Tüm hesaplama, üç katmanda platform tarafında yaşar:',
     topo: [
       { label: 'Kontrol düzlemi', desc: 'Orkestrasyon: görev kuyruğu, Sysadmin Officer mantığı, model ağ geçidi, Doctrine bilgi tabanı, izleme ve uyarılar. Tüm durum ve hizmet geçmişiniz burada yaşar.' },
-      { label: 'AI model filosu', desc: 'Bölgenizde dağıtılan GPU üzerindeki subaylar ve uzmanlar — böylece telemetriniz ve kodunuz kontur içinde kalır ve asla dışarı çıkmaz. Doğrulama da kendi barındırılır — ana beyin GLM-5.2, kontur içinde daha yüksek riskli değişiklikleri inceler; hiçbir şey dışarıyı aramaz.' },
+      { label: 'AI model filosu', desc: 'Subaylar, uzmanlar ve doğrulayıcı API üzerinden öncü modellerle çalışır, her rolün yedek bir modeli vardır; ITDR subayı AWS’deki GPU’muzda çalışan kendi eğittiğimiz modeldir. Model sağlayıcılarına yalnızca görevin ihtiyaç duyduğu veri gönderilir.' },
       { label: 'Çoklu bölge', desc: 'Bir platform düğümü, herhangi bir büyük bulut veya on-prem üzerinde bölgenizde dağıtılır. Asya veya Amerika’da talep ortaya çıktığında, orada bir yığın kurarız, böylece hem verileriniz hem de gecikmeniz yerel kalır.' },
     ],
     topoNote:
@@ -352,7 +352,7 @@ const DATA: Record<string, Data> = {
       { label: 'Güvenlik kontrollü yürütme', desc: 'Onaylanan her öğe için platform uzmanı, ortamınıza (AWS / GCP / Azure / on-prem) özgü tam komutu üretir. Sysadmin Officer bunu inceler — onaylar, en az ayrıcalığa daraltır veya bir insana yükseltir. Ardından Execution Agent onu çalıştırır (önce dry-run) ve tam sonucu ve dönüş kodunu hizmet geçmişine yazar.' },
       { label: 'Sürekli izleme', desc: 'Monitoring Agent metrikleri gerçek zamanlı olarak akıtır; platform bunları eşiklerle karşılaştırır, tekrarları ayıklar ve önceliklendirilmiş önerilere dönüştürür. Bir anomaliyi veya oluşmakta olan bir olayı anında görür — ve sorun sizin olmadan önce bir çözüm sunar.' },
       { label: 'Tehdit tespiti ve müdahale', desc: 'Bir saldırının veya virüsün ilk belirtisinde, ajan veya subay Sysadmin Officer’ı anında uyarır ve o da ITDR modülünü çağırır — otomatik engelleme, savunma ve virüs temizleme. Sysadmin modülü ardından olayın izlerini temizler ve sunucuyu orijinal sağlıklı durumuna geri getirir, böylece kullanıcılarınız hiçbir şey fark etmez.' },
-      { label: 'AI Studio ile modernizasyon', desc: 'Sistemi genişletmeniz veya ölçeklendirmeniz mi gerekiyor? Görevi α-Team’deki Sysadmin/Siber Güvenlik yapay zekâ çalışanına anlatırsınız, Sysadmin Officer onu bir işe dönüştürür, AI Studio mimariyi ve kodu yazar, GLM-5.2 her satırı doğruluk ve zafiyetler açısından inceler, testler çalıştırılır — ve onayınızdan sonra güncelleme sunucularınıza entegre olur ve canlıya alınır.' },
+      { label: 'AI Studio ile modernizasyon', desc: 'Sistemi genişletmeniz veya ölçeklendirmeniz mi gerekiyor? Görevi α-Team’deki Sysadmin/Siber Güvenlik yapay zekâ çalışanına anlatırsınız, Sysadmin Officer onu bir işe dönüştürür, AI Studio mimariyi ve kodu yazar, doğrulayıcı her satırı doğruluk ve zafiyetler açısından inceler, testler çalıştırılır — ve onayınızdan sonra güncelleme sunucularınıza entegre olur ve canlıya alınır.' },
     ],
     closing:
       'Yedi adımın tamamında iki kural geçerlidir: varsayılan olarak dry-run ve riskli her konuda son söz her zaman sizindir. Ve her değişiklik hizmet geçmişinize düşer, her an denetime hazır halde.',
@@ -365,7 +365,7 @@ const DATA: Record<string, Data> = {
       'لا يعمل شيء ثقيل على خادمك — فقط عميل واحد خفيف الوزن. يتحدث مع المنصة عبر قنوات مشفّرة (gRPC + HTTPS) ولا يغيّر شيئًا افتراضيًا دون قرارك. يعيش كل الحساب في جانب المنصة، ضمن ثلاث طبقات:',
     topo: [
       { label: 'مستوى التحكم (control plane)', desc: 'التنسيق: طابور المهام، منطق Sysadmin Officer، بوابة النماذج، قاعدة معرفة Doctrine، المراقبة والتنبيهات. هنا تعيش كل الحالة وسجل خدمتك.' },
-      { label: 'أسطول نماذج الذكاء الاصطناعي', desc: 'الضباط والمتخصصون على وحدات معالجة الرسوميات (GPU)، منشورون في منطقتك — بحيث تبقى بياناتك القياسية وكودك داخل الكنتور ولا يغادرانه أبدًا. التحقق أيضًا مستضاف ذاتيًا — GLM-5.2، العقل الرئيسي، يراجع التغييرات الأعلى خطورة داخل الكنتور؛ لا شيء يستدعي الخارج.' },
+      { label: 'أسطول نماذج الذكاء الاصطناعي', desc: 'يعمل الضباط والمتخصصون والمدقق على نماذج رائدة عبر API، ولكل دور نموذج احتياطي؛ أما ضابط ITDR فهو نموذجنا الخاص المدرَّب ويعمل على وحدة GPU لدينا في AWS. والبيانات المرسلة إلى مزوّدي النماذج تقتصر على ما تحتاجه المهمة.' },
       { label: 'متعدد المناطق', desc: 'يُنشر عقدة من المنصة في منطقتك، على أي سحابة رئيسية أو بنية محلية. عندما يظهر طلب في آسيا أو الأمريكتين، ننشئ حزمة هناك، بحيث تبقى بياناتك وزمن الاستجابة محليين.' },
     ],
     topoNote:
@@ -378,7 +378,7 @@ const DATA: Record<string, Data> = {
       { label: 'التنفيذ المتحقق من أمانه', desc: 'لكل بند تمت الموافقة عليه، يولّد متخصص المنصة الأمر الدقيق لبيئتك (AWS / GCP / Azure / بنية محلية). يراجعه Sysadmin Officer — الموافقة، أو التضييق إلى أقل امتياز، أو التصعيد إلى إنسان. ثم ينفّذه Execution Agent (كتجربة جافة أولاً) ويسجّل النتيجة الدقيقة ورمز الإرجاع في سجل الخدمة.' },
       { label: 'المراقبة المستمرة', desc: 'يبث Monitoring Agent المقاييس في الوقت الفعلي؛ تقارنها المنصة بالحدود، وتزيل التكرار منها، وتحوّلها إلى توصيات مرتبة حسب الأولوية. يرى شذوذًا أو حادثًا وشيكًا في لحظة — ويقدّم حلاً قبل أن تصبح المشكلة مشكلتك.' },
       { label: 'كشف التهديدات والاستجابة لها', desc: 'عند أول علامة على هجوم أو فيروس، ينبّه العميل أو الضابط Sysadmin Officer على الفور، الذي يستدعي وحدة ITDR — اعتراض ودفاع وإزالة فيروس تلقائيًا. تنظّف وحدة Sysadmin بعد ذلك آثار الحادث وتعيد الخادم إلى حالته السليمة الأصلية، بحيث لا يلاحظ مستخدموك أي شيء.' },
-      { label: 'التحديث عبر AI Studio', desc: 'تحتاج إلى توسيع النظام أو تكبيره؟ تصف المهمة لموظف الذكاء الاصطناعي لإدارة الأنظمة/الأمن السيبراني في α-Team، ويحوّلها Sysadmin Officer إلى عمل، ويكتب AI Studio البنية والكود، ويراجع GLM-5.2 كل سطر من حيث الصحة والثغرات، وتُشغَّل الاختبارات — وبعد موافقتك، يُدمَج التحديث في خوادمك ويُطلَق فعليًا.' },
+      { label: 'التحديث عبر AI Studio', desc: 'تحتاج إلى توسيع النظام أو تكبيره؟ تصف المهمة لموظف الذكاء الاصطناعي لإدارة الأنظمة/الأمن السيبراني في α-Team، ويحوّلها Sysadmin Officer إلى عمل، ويكتب AI Studio البنية والكود، ويراجع المدقق كل سطر من حيث الصحة والثغرات، وتُشغَّل الاختبارات — وبعد موافقتك، يُدمَج التحديث في خوادمك ويُطلَق فعليًا.' },
     ],
     closing:
       'قاعدتان تسريان عبر الخطوات السبع كلها: التجربة الجافة افتراضيًا، والكلمة الأخيرة في أي أمر محفوف بالمخاطر تبقى دائمًا لك. وكل تغيير يُسجَّل في سجل خدمتك، جاهزًا للتدقيق في أي وقت.',
@@ -391,7 +391,7 @@ const DATA: Record<string, Data> = {
       'Στον διακομιστή σας δεν εκτελείται τίποτα βαρύ — μόνο ένας ελαφρύς agent. Επικοινωνεί με την πλατφόρμα μέσω κρυπτογραφημένων καναλιών (gRPC + HTTPS) και, από προεπιλογή, δεν αλλάζει τίποτα χωρίς τη δική σας απόφαση. Όλη η υπολογιστική ισχύς βρίσκεται στην πλευρά της πλατφόρμας, σε τρία επίπεδα:',
     topo: [
       { label: 'Επίπεδο ελέγχου (control plane)', desc: 'Ενορχήστρωση: η ουρά εργασιών, η λογική του Sysadmin Officer, η πύλη μοντέλων, η βάση γνώσεων Doctrine, monitoring και ειδοποιήσεις. Εδώ ζουν όλη η κατάσταση και το ιστορικό υπηρεσίας σας.' },
-      { label: 'Στόλος μοντέλων AI', desc: 'Οι αξιωματικοί και οι ειδικοί σε GPU, αναπτυγμένοι στην περιοχή σας — έτσι η τηλεμετρία και ο κώδικάς σας παραμένουν εντός του περιγράμματος και δεν το εγκαταλείπουν ποτέ. Η επικύρωση είναι επίσης αυτοφιλοξενούμενη — το GLM-5.2, ο κύριος εγκέφαλος, εξετάζει αλλαγές υψηλότερου κινδύνου εντός του περιγράμματος· τίποτα δεν καλεί προς τα έξω.' },
+      { label: 'Στόλος μοντέλων AI', desc: 'Οι αξιωματικοί, οι ειδικοί και ο επικυρωτής τρέχουν σε κορυφαία μοντέλα μέσω API, κάθε ρόλος με εφεδρικό μοντέλο· ο αξιωματικός ITDR είναι το δικό μας εκπαιδευμένο μοντέλο, στη GPU μας στο AWS. Στους παρόχους μοντέλων στέλνονται μόνο όσα χρειάζεται η εργασία.' },
       { label: 'Πολλαπλές περιοχές', desc: 'Ένας κόμβος πλατφόρμας αναπτύσσεται στην περιοχή σας, σε οποιοδήποτε μεγάλο cloud ή on-prem. Όταν εμφανίζεται ζήτηση στην Ασία ή στην Αμερική, στήνουμε ένα stack εκεί, ώστε τα δεδομένα και η καθυστέρησή σας να παραμένουν τοπικά.' },
     ],
     topoNote:
@@ -404,7 +404,7 @@ const DATA: Record<string, Data> = {
       { label: 'Εκτέλεση με έλεγχο ασφαλείας', desc: 'Για κάθε εγκεκριμένο στοιχείο, ο ειδικός της πλατφόρμας δημιουργεί την ακριβή εντολή για το περιβάλλον σας (AWS / GCP / Azure / on-prem). Ο Sysadmin Officer την εξετάζει — εγκρίνει, τη στενεύει στο ελάχιστο προνόμιο, ή την κλιμακώνει σε άνθρωπο. Στη συνέχεια, ο Execution Agent την εκτελεί (πρώτα ως dry-run) και καταγράφει το ακριβές αποτέλεσμα και τον κωδικό επιστροφής στο ιστορικό υπηρεσίας.' },
       { label: 'Συνεχής παρακολούθηση', desc: 'Ο Monitoring Agent μεταδίδει μετρήσεις σε πραγματικό χρόνο· η πλατφόρμα τις συγκρίνει με όρια, τις αποδιπλασιάζει και τις μετατρέπει σε ιεραρχημένες συστάσεις. Εντοπίζει μια ανωμαλία ή ένα αναδυόμενο περιστατικό σε μια στιγμή — και προσφέρει λύση πριν το πρόβλημα γίνει δικό σας.' },
       { label: 'Εντοπισμός & απόκριση απειλών', desc: 'Στο πρώτο σημάδι μιας επίθεσης ή ενός ιού, ο agent ή ένας αξιωματικός ειδοποιεί άμεσα τον Sysadmin Officer, ο οποίος καλεί το module ITDR — αυτόματη αναχαίτιση, άμυνα και αφαίρεση ιού. Το module Sysadmin στη συνέχεια καθαρίζει τις συνέπειες του περιστατικού και επαναφέρει τον διακομιστή στην αρχική υγιή κατάστασή του, ώστε οι χρήστες σας να μην αντιληφθούν τίποτα.' },
-      { label: 'Εκσυγχρονισμός μέσω AI Studio', desc: 'Χρειάζεστε επέκταση ή κλιμάκωση του συστήματος; Περιγράφετε την εργασία στον υπάλληλο ΤΝ Sysadmin/Κυβερνοασφάλειας στο α-Team, ο Sysadmin Officer τη μετατρέπει σε εργασία, το AI Studio γράφει την αρχιτεκτονική και τον κώδικα, το GLM-5.2 εξετάζει κάθε γραμμή για ορθότητα και τρωτά σημεία, εκτελούνται τα tests — και μετά την έγκρισή σας η ενημέρωση ενσωματώνεται στους διακομιστές σας και τίθεται σε λειτουργία.' },
+      { label: 'Εκσυγχρονισμός μέσω AI Studio', desc: 'Χρειάζεστε επέκταση ή κλιμάκωση του συστήματος; Περιγράφετε την εργασία στον υπάλληλο ΤΝ Sysadmin/Κυβερνοασφάλειας στο α-Team, ο Sysadmin Officer τη μετατρέπει σε εργασία, το AI Studio γράφει την αρχιτεκτονική και τον κώδικα, ο επικυρωτής εξετάζει κάθε γραμμή για ορθότητα και τρωτά σημεία, εκτελούνται τα tests — και μετά την έγκρισή σας η ενημέρωση ενσωματώνεται στους διακομιστές σας και τίθεται σε λειτουργία.' },
     ],
     closing:
       'Δύο κανόνες διατρέχουν και τα επτά βήματα: dry-run από προεπιλογή, και ο τελευταίος λόγος σε οτιδήποτε ριψοκίνδυνο είναι πάντα δικός σας. Και κάθε αλλαγή καταλήγει στο ιστορικό υπηρεσίας σας, έτοιμη για έλεγχο ανά πάσα στιγμή.',
@@ -430,7 +430,7 @@ const STEP_NODES = ['Connect', 'Audit', 'Decide', 'Execute', 'Monitor', 'ITDR re
 const GATE_NODES = ['Specialist → command', 'Officer review', 'Dry-run', 'Your approval (if risky)', 'Execute', 'Service history'];
 const MONITOR_NODES = ['Metrics stream', 'Threshold check', 'De-duplicate', 'Prioritized recommendation'];
 const ITDR_NODES = ['Attack / virus signal', 'Sysadmin Officer', 'ITDR Module — block · repel · remove', 'Cleanup & restore', 'Service history'];
-const STUDIO_NODES = ['Request → α-Team', 'Sysadmin Officer', 'AI Studio writes code', 'GLM-5.2 review', 'Tests', 'Your approval', 'Live'];
+const STUDIO_NODES = ['Request → α-Team', 'Sysadmin Officer', 'AI Studio writes code', 'Validator review', 'Tests', 'Your approval', 'Live'];
 
 /** Block 4 — deployment + full operating cycle. Text broken up by six schemas. Prose en/ru/zh; diagrams EN. */
 export default function SysadminHowItWorks() {

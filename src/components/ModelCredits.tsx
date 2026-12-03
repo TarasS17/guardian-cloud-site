@@ -8,7 +8,7 @@ type Data = { h: string; lead: string; makers: Maker[]; anthropicH: string; anth
 const DATA: Record<string, Data> = {
   en: {
     h: 'Model credits & thanks',
-    lead: 'Guardian’s fleet is built on the work of leading model labs. Our thanks to the teams whose models we fine-tune and self-host — each adapted for its own specialization.',
+    lead: 'Guardian’s fleet is built on the work of leading model labs. Our thanks to the teams whose models we use and fine-tune — each adapted for its own specialization.',
     makers: [
       { name: 'Qwen Team — Alibaba', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },
@@ -19,7 +19,7 @@ const DATA: Record<string, Data> = {
   },
   ru: {
     h: 'Благодарности и используемые модели',
-    lead: 'Парк Guardian построен на труде ведущих модельных лабораторий. Спасибо командам, чьи модели мы дообучаем и держим на собственных серверах — каждую под свою специализацию.',
+    lead: 'Парк Guardian построен на труде ведущих модельных лабораторий. Спасибо командам, чьи модели мы используем и дообучаем — каждую под свою специализацию.',
     makers: [
       { name: 'Qwen Team — Alibaba', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },
@@ -30,7 +30,7 @@ const DATA: Record<string, Data> = {
   },
   zh: {
     h: '致謝與所用模型',
-    lead: 'Guardian 艦隊建立在頂尖模型實驗室的成果之上。感謝這些團隊——我們對其模型進行微調並自託管，每一個都針對其專屬領域。',
+    lead: 'Guardian 艦隊建立在頂尖模型實驗室的成果之上。感謝這些團隊——我們使用並微調其模型，每一個都針對其專屬領域。',
     makers: [
       { name: 'Qwen 團隊 — 阿里巴巴', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },
@@ -41,7 +41,7 @@ const DATA: Record<string, Data> = {
   },
   fr: {
     h: 'Crédits et remerciements des modèles',
-    lead: "La flotte de Guardian s'appuie sur le travail des principaux laboratoires de modèles. Merci aux équipes dont nous affinons et hébergeons nous-mêmes les modèles — chacun adapté à sa propre spécialisation.",
+    lead: 'La flotte de Guardian s\'appuie sur le travail des principaux laboratoires de modèles. Merci aux équipes dont nous utilisons et affinons les modèles — chacun adapté à sa propre spécialisation.',
     makers: [
       { name: 'Qwen Team — Alibaba', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },
@@ -52,7 +52,7 @@ const DATA: Record<string, Data> = {
   },
   de: {
     h: 'Modell-Credits & Danksagungen',
-    lead: 'Die Flotte von Guardian basiert auf der Arbeit führender Modelllabore. Unser Dank gilt den Teams, deren Modelle wir feinabstimmen und selbst hosten — jedes für seine eigene Spezialisierung angepasst.',
+    lead: 'Die Flotte von Guardian basiert auf der Arbeit führender Modelllabore. Unser Dank gilt den Teams, deren Modelle wir einsetzen und feinabstimmen — jedes für seine eigene Spezialisierung angepasst.',
     makers: [
       { name: 'Qwen Team — Alibaba', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },
@@ -63,7 +63,7 @@ const DATA: Record<string, Data> = {
   },
   es: {
     h: 'Créditos de modelos y agradecimientos',
-    lead: 'La flota de Guardian se construye sobre el trabajo de los principales laboratorios de modelos. Nuestro agradecimiento a los equipos cuyos modelos ajustamos y alojamos nosotros mismos — cada uno adaptado a su propia especialización.',
+    lead: 'La flota de Guardian se construye sobre el trabajo de los principales laboratorios de modelos. Nuestro agradecimiento a los equipos cuyos modelos usamos y ajustamos — cada uno adaptado a su propia especialización.',
     makers: [
       { name: 'Qwen Team — Alibaba', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },
@@ -74,7 +74,7 @@ const DATA: Record<string, Data> = {
   },
   it: {
     h: 'Crediti dei modelli e ringraziamenti',
-    lead: "La flotta di Guardian si basa sul lavoro dei principali laboratori di modelli. Un ringraziamento ai team i cui modelli affiniamo e ospitiamo autonomamente — ciascuno adattato alla propria specializzazione.",
+    lead: 'La flotta di Guardian si basa sul lavoro dei principali laboratori di modelli. Un ringraziamento ai team i cui modelli utilizziamo e affiniamo — ciascuno adattato alla propria specializzazione.',
     makers: [
       { name: 'Qwen Team — Alibaba', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },
@@ -85,7 +85,7 @@ const DATA: Record<string, Data> = {
   },
   ja: {
     h: 'モデルへの謝辞とクレジット',
-    lead: 'Guardianのフリートは、主要なモデル研究機関の成果の上に構築されています。私たちがファインチューニングし自社ホストしているモデルのチームに感謝します——それぞれが独自の専門分野に適応しています。',
+    lead: 'Guardianのフリートは、主要なモデル研究機関の成果の上に構築されています。私たちが利用しファインチューニングしているモデルのチームに感謝します——それぞれが独自の専門分野に適応しています。',
     makers: [
       { name: 'Qwen Team — Alibaba', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },
@@ -96,7 +96,7 @@ const DATA: Record<string, Data> = {
   },
   uk: {
     h: 'Подяки та використані моделі',
-    lead: 'Флот Guardian побудований на роботі провідних модельних лабораторій. Дякуємо командам, чиї моделі ми донавчаємо та тримаємо на власних серверах — кожну під свою спеціалізацію.',
+    lead: 'Флот Guardian побудований на роботі провідних модельних лабораторій. Дякуємо командам, чиї моделі ми використовуємо та донавчаємо — кожну під свою спеціалізацію.',
     makers: [
       { name: 'Qwen Team — Alibaba', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },
@@ -107,7 +107,7 @@ const DATA: Record<string, Data> = {
   },
   sr: {
     h: 'Захвалнице и коришћени модели',
-    lead: 'Guardian флота је изграђена на раду водећих модел лабораторија. Хвала тимовима чије моделе фино подешавамо и хостујемо сами — сваки прилагођен својој специјализацији.',
+    lead: 'Guardian флота је изграђена на раду водећих модел лабораторија. Хвала тимовима чије моделе користимо и фино подешавамо — сваки прилагођен својој специјализацији.',
     makers: [
       { name: 'Qwen Team — Alibaba', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },
@@ -118,7 +118,7 @@ const DATA: Record<string, Data> = {
   },
   pt: {
     h: 'Créditos de modelos e agradecimentos',
-    lead: 'A frota da Guardian é construída sobre o trabalho de laboratórios de modelos líderes. Os nossos agradecimentos às equipas cujos modelos afinamos e alojamos nós próprios — cada um adaptado à sua especialização.',
+    lead: 'A frota da Guardian é construída sobre o trabalho de laboratórios de modelos líderes. Os nossos agradecimentos às equipas cujos modelos usamos e afinamos — cada um adaptado à sua especialização.',
     makers: [
       { name: 'Qwen Team — Alibaba', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },
@@ -129,7 +129,7 @@ const DATA: Record<string, Data> = {
   },
   hi: {
     h: 'मॉडल क्रेडिट और धन्यवाद',
-    lead: 'Guardian का फ्लीट अग्रणी मॉडल लैब्स के काम पर आधारित है। उन टीमों का धन्यवाद जिनके मॉडल हम फाइन-ट्यून करके स्वयं होस्ट करते हैं — प्रत्येक अपनी विशेषज्ञता के अनुसार अनुकूलित।',
+    lead: 'Guardian का फ्लीट अग्रणी मॉडल लैब्स के काम पर आधारित है। उन टीमों का धन्यवाद जिनके मॉडल हम इस्तेमाल करते हैं और फाइन-ट्यून करते हैं — प्रत्येक अपनी विशेषज्ञता के अनुसार अनुकूलित।',
     makers: [
       { name: 'Qwen Team — Alibaba', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },
@@ -140,7 +140,7 @@ const DATA: Record<string, Data> = {
   },
   tr: {
     h: 'Model teşekkürleri ve katkıları',
-    lead: "Guardian'ın filosu önde gelen model laboratuvarlarının çalışmaları üzerine kuruludur. İnce ayar yaptığımız ve kendi sunucularımızda barındırdığımız modellerin ekiplerine teşekkür ederiz — her biri kendi uzmanlığına göre uyarlanmıştır.",
+    lead: 'Guardian\'ın filosu önde gelen model laboratuvarlarının çalışmaları üzerine kuruludur. Kullandığımız ve ince ayar yaptığımız modellerin ekiplerine teşekkür ederiz — her biri kendi uzmanlığına göre uyarlanmıştır.',
     makers: [
       { name: 'Qwen Team — Alibaba', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },
@@ -151,7 +151,7 @@ const DATA: Record<string, Data> = {
   },
   ar: {
     h: 'شكر وتقدير للنماذج',
-    lead: 'يعتمد أسطول Guardian على عمل مختبرات النماذج الرائدة. شكرًا للفرق التي نقوم بضبط نماذجها واستضافتها ذاتيًا — كل واحدة مُكيّفة لتخصصها الخاص.',
+    lead: 'يعتمد أسطول Guardian على عمل مختبرات النماذج الرائدة. شكرًا للفرق التي نستخدم نماذجها ونضبطها — كل واحدة مُكيّفة لتخصصها الخاص.',
     makers: [
       { name: 'Qwen Team — Alibaba', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },
@@ -162,7 +162,7 @@ const DATA: Record<string, Data> = {
   },
   el: {
     h: 'Ευχαριστίες και μοντέλα που χρησιμοποιήθηκαν',
-    lead: 'Ο στόλος του Guardian βασίζεται στη δουλειά κορυφαίων εργαστηρίων μοντέλων. Ευχαριστούμε τις ομάδες των οποίων τα μοντέλα βελτιστοποιούμε και φιλοξενούμε οι ίδιοι — το καθένα προσαρμοσμένο στην εξειδίκευσή του.',
+    lead: 'Ο στόλος του Guardian βασίζεται στη δουλειά κορυφαίων εργαστηρίων μοντέλων. Ευχαριστούμε τις ομάδες των οποίων τα μοντέλα χρησιμοποιούμε και βελτιστοποιούμε — το καθένα προσαρμοσμένο στην εξειδίκευσή του.',
     makers: [
       { name: 'Qwen Team — Alibaba', models: 'Qwen3-Coder-30B-A3B-Instruct · Qwen3-30B-A3B-Thinking-2507 · Qwen3-4B-Instruct-2507 · Qwen3-VL-Embedding-8B · Qwen3-VL-Reranker-2B', note: '' },
       { name: 'Google DeepMind', models: 'Gemma-4-26B-A4B · Gemma-4-26B-A4B-it', note: '' },

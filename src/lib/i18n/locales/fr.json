@@ -115,7 +115,7 @@
       "jurisdiction": "Juridiction britannique, normes de sécurité rigoureuses, et pleine conformité avec ce que le segment B2B exige d'un partenaire d'entreprise.",
       "experience": "L'entreprise s'appuie sur des décennies de gestion pratique des risques, de logistique menée en situation de crise, et de construction de systèmes d'une grande complexité.",
       "mission": "Nous construisons des systèmes autonomes pour des environnements où l'échec coûte plus cher que le développement : infrastructure cloud, administration système, cyberdéfense, et processus industriels et économiques.",
-      "contract_lead": "Tout cela s'inscrit dans un périmètre protégé, et cela est stipulé dans un contrat plutôt que promis dans une brochure : vos données restent les vôtres, et nous ne les traitons que dans un seul but, fournir le service.",
+      "contract_lead": "Tout est réglé par contrat plutôt que promis dans une brochure : vos données restent les vôtres, et nous les traitons dans un seul but, fournir le service. Les données envoyées aux fournisseurs de modèles se limitent à ce que la tâche exige.",
       "contract_cta": "Contrat de service",
       "points": [
         {
@@ -124,7 +124,7 @@
         },
         {
           "title": "Expert et IA en symbiose",
-          "text": "Nous entraînons nos propres modèles et les servons au sein d'un périmètre protégé, du développement et des tests jusqu'au déploiement d'environnements fermés, cloud privé et air-gapped compris. L'ingénieur fixe la tâche et prend la décision ; le système fait le travail."
+          "text": "Nous entraînons nos propres modèles et choisissons le bon modèle pour chaque tâche : le nôtre là où c'est critique (l'officer ITDR), des modèles de pointe via API partout ailleurs. L'ingénieur fixe la tâche et prend la décision ; le système fait le travail."
         }
       ]
     },
@@ -137,11 +137,11 @@
         },
         {
           "title": "Un seul opérateur qui administre et défend",
-          "text": "Le marché vend ces deux fonctions séparément : un produit maintient l'infrastructure, un autre la protège, et les deux nécessitent des personnes en poste. Chez nous, c'est un seul système autonome. Il administre, couvrant l'audit, les mises à jour et la résolution des pannes, et il enquête sur les incidents et répond aux attaques. Dans votre périmètre, avec un humain dans la boucle, et un registre complet de tout ce qui a été fait."
+          "text": "Le marché vend ces fonctions séparément : un produit entretient l'infrastructure, un autre la protège, et les deux exigent des équipes de garde. Chez nous, c'est un seul système autonome. Il administre (audit, mises à jour, correction des pannes), enquête sur les incidents et répond aux attaques. Sous votre contrôle, avec un humain dans la boucle et une trace complète de tout ce qui est fait."
         },
         {
           "title": "Contrôle absolu des accès",
-          "text": "Vous déterminez vous-même les droits, les rôles et la visibilité des modules pour chaque employé. Isolation logique entre locataires, accès basé sur les rôles, et un contour air-gapped pour les déploiements fermés."
+          "text": "Vous définissez vous-même les droits, les rôles et la visibilité des modules pour chaque collaborateur. Isolation logique entre locataires, accès par rôles et, pour Enterprise, notre module à l'intérieur de votre propre périmètre."
         },
         {
           "title": "Ingénierie pragmatique",
@@ -282,116 +282,6 @@
           "Vous respectez les normes de sécurité",
           "Les clients voient que vous prenez la sécurité au sérieux"
         ]
-      }
-    },
-    "pricing": {
-      "title": "Choisissez la formule qui vous convient",
-      "subtitle": "Toutes les formules incluent un essai gratuit de 10 jours. Aucune carte bancaire requise.",
-      "plans": {
-        "smallBusiness": {
-          "name": "Lite — 500 $/mois",
-          "for": [
-            "Startups",
-            "Petites entreprises",
-            "Ceux qui débutent"
-          ],
-          "includes": [
-            "Surveillance jusqu'à 10 serveurs",
-            "Résolution automatique des problèmes — 1 serveur",
-            "Intégration SIEM : Wazuh, Elastic",
-            "Analyse des journaux et des erreurs",
-            "Détection des problèmes",
-            "Notifications sur Slack et par e-mail",
-            "Rapports hebdomadaires",
-            "Support par e-mail",
-            "Support prioritaire"
-          ],
-          "whoChooses": [
-            "Startups avec une petite infrastructure",
-            "Entreprises qui veulent essayer",
-            "Ceux qui recherchent une solution économique"
-          ],
-          "cta": "Démarrer l'essai gratuit"
-        },
-        "growingCompanies": {
-          "name": "Pro — 1500 $/mois",
-          "badge": "LE PLUS POPULAIRE",
-          "for": [
-            "Entreprises de taille moyenne",
-            "Équipes DevOps",
-            "Entreprises en croissance"
-          ],
-          "includes": [
-            "Tout de la formule Small Business",
-            "Surveillance jusqu'à 50 serveurs",
-            "Résolution automatique des problèmes — 10 serveurs",
-            "Intégration SIEM : Wazuh, Elastic",
-            "Règles d'automatisation personnalisées",
-            "Apprentissage à partir d'exemples (RAG Hub)",
-            "Gestion du pare-feu",
-            "Support prioritaire (réponse sous 4 heures)",
-            "Rapports de sécurité mensuels",
-            "Intégration avec des systèmes de surveillance professionnels"
-          ],
-          "whoChooses": [
-            "Équipes DevOps",
-            "Entreprises en croissance",
-            "Ceux qui veulent une automatisation complète"
-          ],
-          "cta": "Démarrer l'essai gratuit"
-        },
-        "largeCompanies": {
-          "name": "Business — 3500 $/mois",
-          "for": [
-            "Grandes entreprises",
-            "Entreprises servant d'autres clients",
-            "Entreprises avec des exigences de sécurité élevées"
-          ],
-          "includes": [
-            "Surveillance jusqu'à 100 serveurs",
-            "Résolution automatique des problèmes — 50 serveurs",
-            "Intégration SIEM : Wazuh, Elastic",
-            "Tout de la formule Growing Companies",
-            "Intégration avec des systèmes de surveillance professionnels",
-            "Déploiement sur site (en option)",
-            "Réglage de l'IA pour votre entreprise",
-            "Authentification unique (SSO)",
-            "Support dédié",
-            "Garantie de disponibilité de 99,9 %",
-            "Audits de sécurité trimestriels",
-            "Marque blanche (votre logo)"
-          ],
-          "whoChooses": [
-            "Grandes entreprises",
-            "Entreprises servant d'autres clients",
-            "Entreprises avec des exigences de sécurité élevées",
-            "Entreprises financières et médicales"
-          ],
-          "cta": "Démarrer l'essai gratuit"
-        },
-        "enterprise": {
-          "name": "Enterprise — Tarification personnalisée",
-          "badge": "💎",
-          "for": [
-            "Grandes entreprises",
-            "Banques et institutions financières",
-            "Centres de données et hébergeurs",
-            "Organisations gouvernementales",
-            "Entreprises qui veulent notre module dans leur propre périmètre"
-          ],
-          "paymentModel": [
-            "Configuration initiale : 3 000 $ (unique)",
-            "Licence annuelle : à partir de 12 000 $/an"
-          ],
-          "includes": [
-            "Tout de la formule Large Companies",
-            "Installation sur vos serveurs (isolation complète)",
-            "Notre module à l'intérieur de votre périmètre",
-            "Votre logo à la place du nôtre (marque blanche)",
-            "Réglage de l'IA spécifiquement pour votre entreprise"
-          ],
-          "cta": "Contacter un responsable"
-        }
       }
     },
     "comparison": {

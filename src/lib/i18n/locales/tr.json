@@ -115,7 +115,7 @@
       "jurisdiction": "İngiliz yargı yetkisi, titiz güvenlik standartları ve B2B segmentinin bir kurumsal ortaktan beklediği her şeye tam uyum.",
       "experience": "Şirket, onlarca yıllık pratik risk yönetimi, kriz altında yürütülen lojistik ve önemli ölçekte karmaşık sistemler inşa etme deneyimine dayanır.",
       "mission": "Başarısızlığın gelişim maliyetinden daha pahalıya mal olduğu ortamlar için otonom sistemler inşa ediyoruz: bulut altyapısı, sistem yönetimi, siber savunma ve endüstriyel ile ekonomik süreçler.",
-      "contract_lead": "Bütün bunlar korunan bir çevre içinde işler ve bu, bir broşürde vaat edilmez, sözleşmede kayıt altına alınır: verileriniz sizin kalır ve onu yalnızca hizmeti sunmak amacıyla işleriz.",
+      "contract_lead": "Her şey bir broşürde vaat edilmek yerine sözleşmeyle belirlenir: verileriniz sizin kalır ve onları yalnızca tek bir amaçla, hizmeti sunmak için işleriz. Model sağlayıcılarına gönderilen veriler görevin ihtiyaç duyduğuyla sınırlıdır.",
       "contract_cta": "Hizmet sözleşmesi",
       "points": [
         {
@@ -124,7 +124,7 @@
         },
         {
           "title": "Uzman ve yapay zeka simbiyozu",
-          "text": "Kendi modellerimizi eğitiyor ve korunan bir çevre içinde sunuyoruz — geliştirme ve testten özel bulut ile hava boşluklu (air-gapped) ortamların devreye alınmasına kadar. Mühendis görevi belirler ve kararı verir; sistemi ise işi yapar."
+          "text": "Kendi modellerimizi eğitiriz ve her iş için doğru modeli seçeriz: en kritik yerde kendi modelimizi (ITDR subayı), diğer her yerde API üzerinden öncü modelleri. Mühendis görevi belirler ve kararı verir; sistem işi yapar."
         }
       ]
     },
@@ -137,11 +137,11 @@
         },
         {
           "title": "Yöneten ve koruyan tek bir operatör",
-          "text": "Piyasa bunları ayrı satar: bir ürün altyapıyı sürdürür, bir başkası onu korur ve her ikisi de nöbet tutan insanlar gerektirir. Bizde ise tek bir otonom sistem var. Denetimi, güncellemeleri ve arıza giderimini kapsayarak yönetir; olayları araştırır ve saldırılara yanıt verir. Çevreniz içinde, döngüde bir insanla ve yapılan her şeyin eksiksiz kaydıyla."
+          "text": "Pazar bunları ayrı satar: bir ürün altyapıyı bakımda tutar, bir diğeri korur ve ikisi de vardiyada insan gerektirir. Bizde bu tek bir otonom sistemdir. Yönetir (denetim, güncellemeler, arızaların giderilmesi), olayları araştırır ve saldırılara yanıt verir. Sizin denetiminizde, döngüde bir insanla ve yapılan her şeyin eksiksiz kaydıyla."
         },
         {
           "title": "Erişim üzerinde mutlak kontrol",
-          "text": "Her çalışan için hakları, rolleri ve modül görünürlüğünü kendiniz belirlersiniz. Kiracılar arasında mantıksal izolasyon, rol tabanlı erişim ve kapalı dağıtımlar için hava boşluklu bir çevre."
+          "text": "Her çalışan için hakları, rolleri ve modül görünürlüğünü kendiniz belirlersiniz. Kiracılar arasında mantıksal yalıtım, rol tabanlı erişim ve Enterprise için modülümüz kendi çevrenizin içinde."
         },
         {
           "title": "Pragmatik mühendislik",

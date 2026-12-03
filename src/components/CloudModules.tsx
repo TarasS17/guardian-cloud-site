@@ -415,7 +415,7 @@ const MODULES: Module[] = [
         points: [
           'A model per job',
           'Cloud specialists validated at 97% / 94% / 91%',
-          'Your telemetry and code stay inside your contour',
+          'Data sent to model providers is limited to what the task needs',
         ],
       },
       ru: {
@@ -424,7 +424,7 @@ const MODULES: Module[] = [
         points: [
           'Своя модель под каждую задачу',
           'Облачные специалисты с точностью 97% / 94% / 91%',
-          'Ваша телеметрия и код остаются внутри вашего контура',
+          'Провайдерам моделей уходит только то, что нужно для задачи',
         ],
       },
       zh: {
@@ -433,7 +433,7 @@ const MODULES: Module[] = [
         points: [
           '每項任務專屬一個模型',
           '雲端專家經驗證達 97%／94%／91%',
-          '您的遙測資料與程式碼留在您的安全邊界內',
+          '傳送給模型供應商的資料僅限於任務所需',
         ],
       },
       fr: {
@@ -442,7 +442,7 @@ const MODULES: Module[] = [
         points: [
           'Un modèle par tâche',
           'Spécialistes cloud validés à 97 % / 94 % / 91 %',
-          'Vos télémétries et votre code restent à l\'intérieur de votre périmètre',
+          'Les données envoyées aux fournisseurs de modèles se limitent à ce que la tâche exige',
         ],
       },
       de: {
@@ -451,7 +451,7 @@ const MODULES: Module[] = [
         points: [
           'Ein Modell pro Aufgabe',
           'Cloud-Spezialisten validiert mit 97 % / 94 % / 91 %',
-          'Ihre Telemetrie und Ihr Code bleiben innerhalb Ihrer Kontur',
+          'An Modellanbieter gehen nur die Daten, die die Aufgabe braucht',
         ],
       },
       es: {
@@ -460,7 +460,7 @@ const MODULES: Module[] = [
         points: [
           'Un modelo por tarea',
           'Especialistas en la nube validados con 97 % / 94 % / 91 %',
-          'Su telemetría y código permanecen dentro de su contorno',
+          'Los datos enviados a los proveedores de modelos se limitan a lo que la tarea necesita',
         ],
       },
       it: {
@@ -469,7 +469,7 @@ const MODULES: Module[] = [
         points: [
           'Un modello per ogni compito',
           'Specialisti cloud validati al 97% / 94% / 91%',
-          'La tua telemetria e il tuo codice restano all\'interno del tuo contorno',
+          'I dati inviati ai fornitori dei modelli sono limitati a ciò che serve al compito',
         ],
       },
       ja: {
@@ -478,7 +478,7 @@ const MODULES: Module[] = [
         points: [
           'タスクごとに専用モデル',
           'クラウドスペシャリストは97%／94%／91%の精度で検証済み',
-          'テレメトリとコードはお客様のコントゥア内に留まります',
+          'モデル提供元に送るデータはタスクに必要なものに限定',
         ],
       },
       uk: {
@@ -487,7 +487,7 @@ const MODULES: Module[] = [
         points: [
           'Окрема модель під кожну задачу',
           'Хмарні спеціалісти з підтвердженою точністю 97% / 94% / 91%',
-          'Ваша телеметрія та код залишаються всередині вашого контуру',
+          'Постачальникам моделей передається лише те, що потрібно для завдання',
         ],
       },
       sr: {
@@ -496,7 +496,7 @@ const MODULES: Module[] = [
         points: [
           'Po jedan model za svaki zadatak',
           'Cloud specijalisti validirani sa 97% / 94% / 91%',
-          'Vaša telemetrija i kod ostaju unutar vašeg konture',
+          'Provajderima modela šalju se samo podaci potrebni za zadatak',
         ],
       },
       pt: {
@@ -505,7 +505,7 @@ const MODULES: Module[] = [
         points: [
           'Um modelo por tarefa',
           'Especialistas de nuvem validados em 97% / 94% / 91%',
-          'Sua telemetria e código permanecem dentro do seu contorno',
+          'Os dados enviados aos provedores de modelos se limitam ao que a tarefa precisa',
         ],
       },
       hi: {
@@ -514,7 +514,7 @@ const MODULES: Module[] = [
         points: [
           'हर कार्य के लिए एक मॉडल',
           'क्लाउड स्पेशलिस्ट 97% / 94% / 91% पर मान्य',
-          'आपकी टेलीमेट्री और कोड आपके कॉन्टूर के भीतर ही रहते हैं',
+          'मॉडल प्रदाताओं को केवल वही डेटा भेजा जाता है जो काम के लिए ज़रूरी है',
         ],
       },
       tr: {
@@ -523,7 +523,7 @@ const MODULES: Module[] = [
         points: [
           'Her görev için ayrı bir model',
           'Bulut uzmanları %97 / %94 / %91 doğrulukla doğrulandı',
-          'Telemetriniz ve kodunuz kendi çevrenizin içinde kalır',
+          'Model sağlayıcılarına yalnızca görevin ihtiyaç duyduğu veri gönderilir',
         ],
       },
       ar: {
@@ -532,7 +532,7 @@ const MODULES: Module[] = [
         points: [
           'نموذج لكل مهمة',
           'تم التحقق من متخصصي السحابة بدقة 97% / 94% / 91%',
-          'تبقى بيانات القياس عن بُعد والكود الخاص بك داخل محيطك',
+          'البيانات المرسلة إلى مزوّدي النماذج تقتصر على ما تحتاجه المهمة',
         ],
       },
       el: {
@@ -541,7 +541,7 @@ const MODULES: Module[] = [
         points: [
           'Ένα μοντέλο ανά εργασία',
           'Οι ειδικοί cloud επικυρωμένοι στο 97% / 94% / 91%',
-          'Η τηλεμετρία και ο κώδικάς σας παραμένουν εντός του δικού σας περιγράμματος',
+          'Στους παρόχους μοντέλων στέλνονται μόνο όσα χρειάζεται η εργασία',
         ],
       },
     },

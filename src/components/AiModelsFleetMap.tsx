@@ -6,63 +6,63 @@ import { DefsSheen, SvgNode, SvgLink } from '@/components/diagramParts';
 const HEAD: Record<string, { h: string; lead: string }> = {
   en: {
     h: 'The fleet',
-    lead: 'A model gateway routes each task to the model built for it — officers reason, shields detect, specialists generate commands, coders write code, the embedder retrieves doctrine. A frontier cloud model is consulted only on the highest-risk changes.',
+    lead: 'A model gateway routes each task to the model built for it — officers reason, shields detect, specialists generate commands, coders write code, the embedder retrieves doctrine. The ITDR officer is our own trained model; other roles run on leading models via API, and the validator is consulted on higher-risk changes.',
   },
   ru: {
     h: 'Парк моделей',
-    lead: 'Шлюз моделей направляет каждую задачу той модели, что создана под неё — офицеры рассуждают, щиты детектят, специалисты генерируют команды, кодеры пишут код, embedder достаёт доктрину. Флагманская облачная модель подключается только на изменениях наивысшего риска.',
+    lead: 'Шлюз моделей направляет каждую задачу той модели, что создана под неё — офицеры рассуждают, щиты детектят, специалисты генерируют команды, кодеры пишут код, embedder достаёт доктрину. ITDR-офицер — наша собственная обученная модель; остальные роли работают на ведущих моделях по API, а валидатор подключается на изменениях повышенного риска.',
   },
   zh: {
     h: '模型艦隊',
-    lead: '模型閘道將每一項任務導向為其打造的模型——安全官負責推理、護盾負責偵測、專家生成指令、編碼模型撰寫程式碼、嵌入模型檢索知識庫。僅在風險最高的變更上，才會引入頂尖雲端模型。',
+    lead: '模型閘道將每一項任務導向為其打造的模型——安全官負責推理、護盾負責偵測、專家生成指令、編碼模型撰寫程式碼、嵌入模型檢索知識庫。ITDR 安全官是我們自行訓練的模型；其餘角色透過 API 使用領先模型，風險較高的變更則由驗證模型把關。',
   },
   fr: {
     h: 'La flotte',
-    lead: "Une passerelle de modèles route chaque tâche vers le modèle conçu pour elle — les officiers raisonnent, les boucliers détectent, les spécialistes génèrent des commandes, les modèles de code écrivent du code, l'embedder récupère la doctrine. Un modèle cloud de pointe n'est consulté que pour les changements à plus haut risque.",
+    lead: 'Une passerelle de modèles route chaque tâche vers le modèle conçu pour elle — les officiers raisonnent, les boucliers détectent, les spécialistes génèrent des commandes, les modèles de code écrivent du code, l\'embedder récupère la doctrine. L\'officer ITDR est notre propre modèle entraîné ; les autres rôles s\'appuient sur des modèles de pointe via API, et le validateur est consulté pour les changements à plus haut risque.',
   },
   de: {
     h: 'Die Flotte',
-    lead: 'Ein Modell-Gateway leitet jede Aufgabe an das dafür gebaute Modell weiter — Officers schließen, Shields erkennen, Spezialisten generieren Befehle, Coder schreiben Code, der Embedder ruft Doktrin ab. Ein führendes Cloud-Modell wird nur bei den risikoreichsten Änderungen hinzugezogen.',
+    lead: 'Ein Modell-Gateway leitet jede Aufgabe an das dafür gebaute Modell weiter — Officers schließen, Shields erkennen, Spezialisten generieren Befehle, Coder schreiben Code, der Embedder ruft Doktrin ab. Der ITDR-Officer ist unser eigenes trainiertes Modell; die übrigen Rollen laufen auf führenden Modellen per API, und der Validator wird bei Änderungen mit höherem Risiko hinzugezogen.',
   },
   es: {
     h: 'La flota',
-    lead: 'Una puerta de enlace de modelos dirige cada tarea al modelo creado para ella — los officers razonan, los shields detectan, los especialistas generan comandos, los modelos de código escriben código, el embedder recupera la doctrina. Un modelo cloud de vanguardia solo se consulta en los cambios de mayor riesgo.',
+    lead: 'Una puerta de enlace de modelos dirige cada tarea al modelo creado para ella — los officers razonan, los shields detectan, los especialistas generan comandos, los modelos de código escriben código, el embedder recupera la doctrina. El officer ITDR es nuestro propio modelo entrenado; los demás roles funcionan con modelos líderes vía API, y el validador se consulta en los cambios de mayor riesgo.',
   },
   it: {
     h: 'La flotta',
-    lead: "Un gateway di modelli instrada ogni compito al modello costruito per esso — gli officer ragionano, gli shield rilevano, gli specialisti generano comandi, i modelli di codice scrivono codice, l'embedder recupera la dottrina. Un modello cloud di punta viene consultato solo per le modifiche a rischio più alto.",
+    lead: 'Un gateway di modelli instrada ogni compito al modello costruito per esso — gli officer ragionano, gli shield rilevano, gli specialisti generano comandi, i modelli di codice scrivono codice, l\'embedder recupera la dottrina. L\'officer ITDR è il nostro modello addestrato; gli altri ruoli usano modelli leader via API e il validatore viene consultato sulle modifiche a rischio più alto.',
   },
   ja: {
     h: 'モデルの艦隊',
-    lead: 'モデルゲートウェイが各タスクをそのために構築されたモデルへ振り分けます——オフィサーは推論し、シールドは検知し、スペシャリストはコマンドを生成し、コーダーはコードを書き、埋め込みモデルはドクトリンを検索します。最上位のクラウドモデルはリスクが最も高い変更の場合にのみ参照されます。',
+    lead: 'モデルゲートウェイが各タスクをそのために構築されたモデルへ振り分けます——オフィサーは推論し、シールドは検知し、スペシャリストはコマンドを生成し、コーダーはコードを書き、埋め込みモデルはドクトリンを検索します。ITDRオフィサーは当社が訓練した独自モデルです。その他のロールはAPI経由の主要モデルで動作し、リスクの高い変更ではバリデーターが参照されます。',
   },
   uk: {
     h: 'Флот моделей',
-    lead: 'Шлюз моделей спрямовує кожне завдання до моделі, створеної саме для нього — офіцери міркують, щити виявляють, спеціалісти генерують команди, кодери пишуть код, embedder дістає доктрину. Флагманська хмарна модель підключається лише для змін найвищого ризику.',
+    lead: 'Шлюз моделей спрямовує кожне завдання до моделі, створеної саме для нього — офіцери міркують, щити виявляють, спеціалісти генерують команди, кодери пишуть код, embedder дістає доктрину. ITDR-офіцер — наша власна навчена модель; решта ролей працюють на провідних моделях через API, а валідатор підключається на змінах підвищеного ризику.',
   },
   sr: {
     h: 'Флота модела',
-    lead: 'Гејтвеј модела усмерава сваки задатак ка моделу направљеном за њега — официри закључују, штитови детектују, специјалисти генеришу команде, кодери пишу код, embedder преузима доктрину. Водећи cloud модел се консултује само код промена највишег ризика.',
+    lead: 'Гејтвеј модела усмерава сваки задатак ка моделу направљеном за њега — официри закључују, штитови детектују, специјалисти генеришу команде, кодери пишу код, embedder преузима доктрину. ITDR официр је наш сопствени обучени модел; остале улоге раде на водећим моделима преко API-ја, а валидатор се консултује код промена вишег ризика.',
   },
   pt: {
     h: 'A frota',
-    lead: 'Um gateway de modelos direciona cada tarefa ao modelo criado para ela — os officers raciocinam, os shields detectam, os especialistas geram comandos, os coders escrevem código, o embedder recupera a doutrina. Um modelo de nuvem de ponta só é consultado nas mudanças de maior risco.',
+    lead: 'Um gateway de modelos direciona cada tarefa ao modelo criado para ela — os officers raciocinam, os shields detectam, os especialistas geram comandos, os coders escrevem código, o embedder recupera a doutrina. O officer ITDR é o nosso próprio modelo treinado; os demais papéis rodam em modelos líderes via API, e o validador é consultado nas mudanças de maior risco.',
   },
   hi: {
     h: 'मॉडलों का बेड़ा',
-    lead: 'एक मॉडल गेटवे हर कार्य को उसके लिए बने मॉडल तक भेजता है — ऑफ़िसर तर्क करते हैं, शील्ड डिटेक्ट करती हैं, विशेषज्ञ कमांड जनरेट करते हैं, कोडर कोड लिखते हैं, एम्बेडर सिद्धांत (doctrine) को खोजता है। एक अग्रणी क्लाउड मॉडल केवल सबसे अधिक जोखिम वाले बदलावों पर परामर्श किया जाता है।',
+    lead: 'एक मॉडल गेटवे हर कार्य को उसके लिए बने मॉडल तक भेजता है — ऑफ़िसर तर्क करते हैं, शील्ड डिटेक्ट करती हैं, विशेषज्ञ कमांड जनरेट करते हैं, कोडर कोड लिखते हैं, एम्बेडर सिद्धांत (doctrine) को खोजता है। ITDR ऑफ़िसर हमारा अपना प्रशिक्षित मॉडल है; बाकी भूमिकाएँ API के ज़रिए अग्रणी मॉडलों पर चलती हैं, और अधिक जोखिम वाले बदलावों पर वैलिडेटर से परामर्श किया जाता है।',
   },
   tr: {
     h: 'Filo',
-    lead: 'Bir model ağ geçidi her görevi onun için tasarlanmış modele yönlendirir — subaylar akıl yürütür, kalkanlar tespit eder, uzmanlar komut üretir, kodlayıcılar kod yazar, gömme (embedding) modeli doktrini getirir. Öncü bir bulut modeline yalnızca en yüksek riskli değişikliklerde danışılır.',
+    lead: 'Bir model ağ geçidi her görevi onun için tasarlanmış modele yönlendirir — subaylar akıl yürütür, kalkanlar tespit eder, uzmanlar komut üretir, kodlayıcılar kod yazar, gömme (embedding) modeli doktrini getirir. ITDR subayı kendi eğittiğimiz modeldir; diğer roller API üzerinden öncü modellerle çalışır ve daha yüksek riskli değişikliklerde doğrulayıcıya danışılır.',
   },
   ar: {
     h: 'الأسطول',
-    lead: 'توجّه بوابة النماذج كل مهمة إلى النموذج المُصمَّم لها — الضباط يستدلّون، والدروع تكتشف، والمتخصصون يولّدون الأوامر، ونماذج البرمجة تكتب الشيفرة، ونموذج التضمين يسترجع العقيدة. لا يُستشار نموذج سحابي متقدّم إلا في التغييرات الأعلى خطورة.',
+    lead: 'توجّه بوابة النماذج كل مهمة إلى النموذج المُصمَّم لها — الضباط يستدلّون، والدروع تكتشف، والمتخصصون يولّدون الأوامر، ونماذج البرمجة تكتب الشيفرة، ونموذج التضمين يسترجع العقيدة. ضابط ITDR هو نموذجنا الخاص المدرَّب؛ وتعمل بقية الأدوار على نماذج رائدة عبر API، ويُستشار المدقق في التغييرات الأعلى خطورة.',
   },
   el: {
     h: 'Ο στόλος',
-    lead: 'Μια πύλη μοντέλων δρομολογεί κάθε εργασία στο μοντέλο που έχει φτιαχτεί για αυτήν — οι αξιωματικοί συλλογίζονται, οι ασπίδες εντοπίζουν, οι ειδικοί δημιουργούν εντολές, οι κωδικοποιητές γράφουν κώδικα, το μοντέλο ενσωμάτωσης ανακτά το δόγμα. Ένα κορυφαίο cloud μοντέλο συμβουλεύεται μόνο στις αλλαγές υψηλότερου κινδύνου.',
+    lead: 'Μια πύλη μοντέλων δρομολογεί κάθε εργασία στο μοντέλο που έχει φτιαχτεί για αυτήν — οι αξιωματικοί συλλογίζονται, οι ασπίδες εντοπίζουν, οι ειδικοί δημιουργούν εντολές, οι κωδικοποιητές γράφουν κώδικα, το μοντέλο ενσωμάτωσης ανακτά το δόγμα. Ο αξιωματικός ITDR είναι το δικό μας εκπαιδευμένο μοντέλο· οι υπόλοιποι ρόλοι τρέχουν σε κορυφαία μοντέλα μέσω API και ο επικυρωτής συμβουλεύεται στις αλλαγές υψηλότερου κινδύνου.',
   },
 };
 

@@ -903,7 +903,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       'A single lightweight agent is installed on each server. It registers with its own personal token, talks to the platform only over encrypted channels, and runs in dry-run mode by default: it reads and proposes, but changes nothing without your decision.',
       'To administer and protect the server, the agent collects operational telemetry: the state and version of the OS, running services, disk, memory and network load, installed packages, key configurations, log metadata and security signals. For the initial audit this is a set of 18 checks — the AI officer builds its report from them.',
-      'We receive exactly what is needed to maintain and protect — and nothing beyond that. All of the platform’s AI models run on our GPUs in your region, so your telemetry stays inside the contour and is not passed to third parties. Every action the agent takes is visible to you in the service history, and the final decision always stays with a human.',
+      'We receive exactly what is needed to maintain and protect — and nothing beyond that. Data sent to model providers is limited to what the task needs (node logs and metrics), and the agent masks secrets. Every action the agent takes is visible to you in the service history, and the final decision always stays with a human.',
       'If you wish, the agent can run a full audit of your code for bugs and vulnerabilities and give you the results. Once you have reviewed them, you can tell the agent to fix them. This protects you from all sorts of trouble down the line as you run your servers.',
     ],
     cta: 'Connect Cloud',
@@ -922,7 +922,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       'На каждый сервер устанавливается один лёгкий агент. Он регистрируется по персональному токену, общается с платформой только по зашифрованным каналам и по умолчанию работает в режиме «сухого прогона»: читает и предлагает, но ничего не меняет без вашего решения.',
       'Чтобы администрировать и защищать сервер, агент собирает рабочую телеметрию: состояние и версию ОС, запущенные службы, загрузку диска, памяти и сети, установленные пакеты, ключевые конфигурации, метаданные логов и сигналы безопасности. Для первичного аудита это набор из 18 проверок — на их основе AI-офицер строит отчёт.',
-      'Мы получаем ровно то, что нужно для обслуживания и защиты, — и ничего сверх этого. Все AI-модели платформы работают на наших GPU в вашем регионе, поэтому ваша телеметрия остаётся внутри контура и не передаётся третьим сторонам. Каждое действие агента видно вам в Истории обслуживания, а финальное решение всегда остаётся за человеком.',
+      'Мы получаем ровно то, что нужно для обслуживания и защиты, — и ничего сверх этого. Провайдерам моделей уходит только то, что нужно для задачи (логи и метрики нода), а секреты агент маскирует. Каждое действие агента видно вам в Истории обслуживания, а финальное решение всегда остаётся за человеком.',
       'По вашему желанию агент может провести полный аудит кода на ошибки и уязвимости и дать вам его результаты. Ознакомившись с ними, вы можете дать агенту команду исправить их. Это обезопасит вас от различных неприятностей в дальнейшей эксплуатации ваших серверов.',
     ],
     cta: 'Подключить Cloud',
@@ -941,7 +941,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       '輕量化代理程式（Agent）：每台伺服器僅需安裝一個輕量化 Agent。它透過專屬憑證（Token）進行註冊，完全經由加密通道與平台通訊。預設情況下，Agent 將以「模擬運行」（Dry-run）模式運作：僅進行讀取並提供優化建議，未經您的授權，絕不擅自更改任何系統設定。',
       '安全收集運作遙測資料（Telemetry）：為了提供維運與安全防護，Agent 僅會收集必要的運作遙測數據，包括：作業系統狀態與版本、執行中的服務（Services）、磁碟／記憶體／網路負載、已安裝的套件、關鍵組態設定、日誌中繼資料（Log Metadata）以及資安風險訊號。針對首次稽核，系統會執行 18 項核心指標檢查，並由 AI 安全官據此生成完整的分析報告。',
-      '資料不落地，隱私絕不妥協：我們僅獲取維護與防護所需的必要數據，絕不越界。本平台的所有 AI 模型均在您所在區域的專屬 GPU 基礎設施上運行，確保您的遙測資料完全鎖定在本地安全邊界之內，絕不外流給任何第三方。Agent 的每一步操作都將透明地記錄在「維運歷史」中，最終決定權始終掌握在您手中。',
+      '資料不落地，隱私絕不妥協：我們僅獲取維護與防護所需的必要數據，絕不越界。傳送給模型供應商的資料僅限於任務所需（節點日誌與指標），機密由代理遮蔽。Agent 的每一步操作都將透明地記錄在「維運歷史」中，最終決定權始終掌握在您手中。',
       '原始碼安全稽核：依據您的需求，Agent 還能對您的程式碼進行全方位的自動化漏洞與錯誤掃描。在您查閱稽核報告後，可直接向 Agent 下達修復指令。這將從根本上杜絕伺服器在後續運行中可能遭遇的各類潛在隱患。',
     ],
     cta: '連接 Cloud',
@@ -960,7 +960,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       "Un agent léger unique est installé sur chaque serveur. Il s'enregistre avec son propre jeton personnel, ne communique avec la plateforme que via des canaux chiffrés, et fonctionne par défaut en mode simulation : il lit et propose, mais ne change rien sans votre décision.",
       "Pour administrer et protéger le serveur, l'agent collecte des télémétries opérationnelles : l'état et la version du système d'exploitation, les services en cours, la charge disque, mémoire et réseau, les paquets installés, les configurations clés, les métadonnées de journaux et les signaux de sécurité. Pour l'audit initial, il s'agit d'un ensemble de 18 vérifications — l'officier IA construit son rapport à partir de celles-ci.",
-      "Nous recevons exactement ce qui est nécessaire pour maintenir et protéger — et rien de plus. Tous les modèles IA de la plateforme tournent sur nos GPU dans votre région, de sorte que votre télémétrie reste dans le périmètre et n'est transmise à aucun tiers. Chaque action de l'agent est visible dans l'historique de service, et la décision finale reste toujours entre les mains d'un humain.",
+      "Nous recevons exactement ce qui est nécessaire pour maintenir et protéger — et rien de plus. Les données envoyées aux fournisseurs de modèles se limitent à ce que la tâche exige (journaux et métriques du nœud), et l'agent masque les secrets. Chaque action de l'agent est visible dans l'historique de service, et la décision finale reste toujours entre les mains d'un humain.",
       "Si vous le souhaitez, l'agent peut effectuer un audit complet de votre code à la recherche de bugs et de vulnérabilités et vous fournir les résultats. Une fois que vous les aurez examinés, vous pourrez demander à l'agent de les corriger. Cela vous protège de toutes sortes de problèmes ultérieurs dans l'exploitation de vos serveurs.",
     ],
     cta: 'Connecter Cloud',
@@ -979,7 +979,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       'Auf jedem Server wird ein einziger leichtgewichtiger Agent installiert. Er registriert sich mit einem eigenen persönlichen Token, kommuniziert mit der Plattform nur über verschlüsselte Kanäle und läuft standardmäßig im Dry-Run-Modus: Er liest und schlägt vor, ändert aber nichts ohne Ihre Entscheidung.',
       'Um den Server zu administrieren und zu schützen, sammelt der Agent operative Telemetrie: Status und Version des Betriebssystems, laufende Dienste, Festplatten-, Speicher- und Netzwerklast, installierte Pakete, Schlüsselkonfigurationen, Log-Metadaten und Sicherheitssignale. Für das erste Audit ist dies ein Satz von 18 Prüfungen — der KI-Officer erstellt daraus seinen Bericht.',
-      'Wir erhalten genau das, was zur Wartung und zum Schutz nötig ist — und nichts darüber hinaus. Alle KI-Modelle der Plattform laufen auf unseren GPUs in Ihrer Region, sodass Ihre Telemetrie innerhalb des Perimeters bleibt und nicht an Dritte weitergegeben wird. Jede Aktion des Agenten ist für Sie in der Service-Historie sichtbar, und die endgültige Entscheidung liegt immer beim Menschen.',
+      'Wir erhalten genau das, was zur Wartung und zum Schutz nötig ist — und nichts darüber hinaus. An Modellanbieter gehen nur die Daten, die die Aufgabe braucht (Logs und Metriken des Knotens); Secrets maskiert der Agent. Jede Aktion des Agenten ist für Sie in der Service-Historie sichtbar, und die endgültige Entscheidung liegt immer beim Menschen.',
       'Auf Wunsch kann der Agent ein vollständiges Audit Ihres Codes auf Fehler und Schwachstellen durchführen und Ihnen die Ergebnisse liefern. Nachdem Sie diese geprüft haben, können Sie dem Agenten die Behebung auftragen. Das schützt Sie vor allerlei Ärger beim weiteren Betrieb Ihrer Server.',
     ],
     cta: 'Cloud verbinden',
@@ -998,7 +998,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       'En cada servidor se instala un único agente ligero. Se registra con su propio token personal, habla con la plataforma solo por canales cifrados y funciona por defecto en modo de simulación: lee y propone, pero no cambia nada sin su decisión.',
       'Para administrar y proteger el servidor, el agente recopila telemetría operativa: el estado y la versión del SO, los servicios en ejecución, la carga de disco, memoria y red, los paquetes instalados, las configuraciones clave, los metadatos de registros y las señales de seguridad. Para la auditoría inicial esto es un conjunto de 18 comprobaciones, a partir de las cuales el oficial de IA elabora su informe.',
-      'Recibimos exactamente lo necesario para mantener y proteger, y nada más. Todos los modelos de IA de la plataforma funcionan en nuestras GPU en su región, por lo que su telemetría permanece dentro del contorno y no se pasa a terceros. Cada acción del agente es visible para usted en el historial de servicio, y la decisión final siempre recae en una persona.',
+      'Recibimos exactamente lo necesario para mantener y proteger, y nada más. Los datos enviados a los proveedores de modelos se limitan a lo que la tarea necesita (registros y métricas del nodo), y el agente enmascara los secretos. Cada acción del agente es visible para usted en el historial de servicio, y la decisión final siempre recae en una persona.',
       'Si lo desea, el agente puede realizar una auditoría completa de su código en busca de errores y vulnerabilidades y darle los resultados. Una vez revisados, puede indicarle al agente que los corrija. Esto le protege de todo tipo de problemas más adelante en la operación de sus servidores.',
     ],
     cta: 'Conectar Cloud',
@@ -1017,7 +1017,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       "Su ogni server viene installato un unico agente leggero. Si registra con un proprio token personale, comunica con la piattaforma solo tramite canali crittografati e funziona di default in modalità dry-run: legge e propone, ma non modifica nulla senza la vostra decisione.",
       "Per amministrare e proteggere il server, l'agente raccoglie telemetria operativa: stato e versione del sistema operativo, servizi in esecuzione, carico di disco, memoria e rete, pacchetti installati, configurazioni chiave, metadati dei log e segnali di sicurezza. Per l'audit iniziale si tratta di un set di 18 controlli, da cui l'officer IA costruisce il proprio report.",
-      "Riceviamo esattamente ciò che serve per mantenere e proteggere — e nulla di più. Tutti i modelli IA della piattaforma girano sulle nostre GPU nella vostra regione, quindi la vostra telemetria resta all'interno del perimetro e non viene trasmessa a terzi. Ogni azione dell'agente è visibile a voi nella cronologia dei servizi, e la decisione finale rimane sempre a un essere umano.",
+      "Riceviamo esattamente ciò che serve per mantenere e proteggere — e nulla di più. I dati inviati ai fornitori dei modelli sono limitati a ciò che serve al compito (log e metriche del nodo), e l'agente maschera i segreti. Ogni azione dell'agente è visibile a voi nella cronologia dei servizi, e la decisione finale rimane sempre a un essere umano.",
       "Se lo desiderate, l'agente può eseguire un audit completo del vostro codice alla ricerca di bug e vulnerabilità e fornirvi i risultati. Dopo averli esaminati, potete chiedere all'agente di correggerli. Questo vi protegge da ogni sorta di problema futuro nella gestione dei vostri server.",
     ],
     cta: 'Connetti Cloud',
@@ -1036,7 +1036,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       '各サーバーには軽量エージェントが1つインストールされます。専用の個人トークンで登録し、暗号化されたチャネルのみでプラットフォームと通信し、デフォルトではドライラン・モードで動作します。読み取りと提案のみを行い、あなたの判断なしには何も変更しません。',
       'サーバーを管理・保護するため、エージェントは運用テレメトリを収集します。OSの状態とバージョン、稼働中のサービス、ディスク・メモリ・ネットワークの負荷、インストール済みパッケージ、主要な設定、ログのメタデータ、セキュリティシグナルです。初回監査では18項目のチェックからなり、AIオフィサーがこれをもとにレポートを作成します。',
-      '私たちが受け取るのは、維持と保護に必要なものだけで、それ以上ではありません。プラットフォームのすべてのAIモデルはあなたのリージョン内の自社GPU上で稼働するため、テレメトリはコンター内にとどまり、第三者には渡されません。エージェントのすべての行動はサービス履歴で確認でき、最終決定は常に人間の手にあります。',
+      '私たちが受け取るのは、維持と保護に必要なものだけで、それ以上ではありません。モデル提供元に送るデータはタスクに必要なもの（ノードのログとメトリクス）に限られ、シークレットはエージェントがマスクします。エージェントのすべての行動はサービス履歴で確認でき、最終決定は常に人間の手にあります。',
       'ご希望があれば、エージェントはコードの完全な監査を実施してバグや脆弱性を検出し、結果をお渡しします。確認後、修正をエージェントに指示できます。これにより、サーバー運用における今後のあらゆるトラブルからあなたを守ります。',
     ],
     cta: 'Cloud に接続',
@@ -1055,7 +1055,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       'На кожен сервер встановлюється один легкий агент. Він реєструється за персональним токеном, спілкується з платформою лише зашифрованими каналами і за замовчуванням працює в режимі «сухого прогону»: читає і пропонує, але нічого не змінює без вашого рішення.',
       'Щоб адмініструвати й захищати сервер, агент збирає робочу телеметрію: стан і версію ОС, запущені служби, завантаження диска, пам\'яті та мережі, встановлені пакети, ключові конфігурації, метадані логів і сигнали безпеки. Для первинного аудиту це набір із 18 перевірок — на їх основі AI-офіцер будує звіт.',
-      'Ми отримуємо рівно те, що потрібно для обслуговування й захисту, — і нічого понад це. Усі AI-моделі платформи працюють на наших GPU у вашому регіоні, тому ваша телеметрія залишається всередині контуру і не передається третім сторонам. Кожна дія агента видна вам в Історії обслуговування, а фінальне рішення завжди залишається за людиною.',
+      'Ми отримуємо рівно те, що потрібно для обслуговування й захисту, — і нічого понад це. Постачальникам моделей передається лише те, що потрібно для завдання (логи та метрики вузла), а секрети агент маскує. Кожна дія агента видна вам в Історії обслуговування, а фінальне рішення завжди залишається за людиною.',
       'За вашим бажанням агент може провести повний аудит коду на помилки й вразливості та надати вам його результати. Ознайомившись із ними, ви можете дати агенту команду виправити їх. Це вбереже вас від різних неприємностей у подальшій експлуатації ваших серверів.',
     ],
     cta: 'Підключити Cloud',
@@ -1074,7 +1074,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       'Na svaki server se instalira jedan lagani agent. Registruje se putem ličnog tokena, komunicira sa platformom samo preko šifrovanih kanala i podrazumevano radi u režimu „suvog pogona": čita i predlaže, ali ništa ne menja bez vaše odluke.',
       'Da bi administrirao i štitio server, agent prikuplja operativnu telemetriju: stanje i verziju OS-a, pokrenute servise, opterećenje diska, memorije i mreže, instalirane pakete, ključne konfiguracije, metapodatke logova i bezbednosne signale. Za početnu reviziju ovo je skup od 18 provera — na osnovu njih AI oficir gradi svoj izveštaj.',
-      'Dobijamo tačno ono što je potrebno za održavanje i zaštitu — i ništa više od toga. Svi AI modeli platforme rade na našim GPU-ovima u vašem regionu, tako da vaša telemetrija ostaje unutar konture i ne prenosi se trećim stranama. Svaka radnja agenta vam je vidljiva u Istoriji servisiranja, a konačna odluka uvek ostaje na čoveku.',
+      'Dobijamo tačno ono što je potrebno za održavanje i zaštitu — i ništa više od toga. Provajderima modela šalju se samo podaci potrebni za zadatak (logovi i metrike čvora), a tajne agent maskira. Svaka radnja agenta vam je vidljiva u Istoriji servisiranja, a konačna odluka uvek ostaje na čoveku.',
       'Ako želite, agent može sprovesti potpunu reviziju vašeg koda na greške i ranjivosti i dati vam rezultate. Nakon što ih pregledate, možete narediti agentu da ih ispravi. Ovo vas štiti od svakojakih problema u daljem radu vaših servera.',
     ],
     cta: 'Poveži Cloud',
@@ -1093,7 +1093,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       'Um único agente leve é instalado em cada servidor. Ele se registra com seu próprio token pessoal, conversa com a plataforma apenas por canais criptografados e roda por padrão em modo dry-run: lê e propõe, mas nada altera sem sua decisão.',
       'Para administrar e proteger o servidor, o agente coleta telemetria operacional: estado e versão do SO, serviços em execução, carga de disco, memória e rede, pacotes instalados, configurações-chave, metadados de logs e sinais de segurança. Para a auditoria inicial, isso é um conjunto de 18 verificações — o oficial de IA constrói seu relatório a partir delas.',
-      'Recebemos exatamente o necessário para manter e proteger — e nada além disso. Todos os modelos de IA da plataforma rodam em nossas GPUs em sua região, então sua telemetria permanece dentro do contorno e não é passada a terceiros. Cada ação do agente é visível para você no histórico de serviço, e a decisão final sempre permanece com um humano.',
+      'Recebemos exatamente o necessário para manter e proteger — e nada além disso. Os dados enviados aos provedores de modelos se limitam ao que a tarefa precisa (logs e métricas do nó), e o agente mascara os segredos. Cada ação do agente é visível para você no histórico de serviço, e a decisão final sempre permanece com um humano.',
       'Se desejar, o agente pode realizar uma auditoria completa do seu código em busca de bugs e vulnerabilidades e fornecer os resultados. Depois de revisá-los, você pode instruir o agente a corrigi-los. Isso o protege de todo tipo de problema no futuro na operação de seus servidores.',
     ],
     cta: 'Conectar Cloud',
@@ -1112,7 +1112,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       'प्रत्येक सर्वर पर एक हल्का एजेंट स्थापित किया जाता है। यह अपने स्वयं के व्यक्तिगत टोकन से पंजीकृत होता है, प्लेटफ़ॉर्म से केवल एन्क्रिप्टेड चैनलों पर बात करता है, और डिफ़ॉल्ट रूप से ड्राई-रन मोड में चलता है: यह पढ़ता और प्रस्तावित करता है, लेकिन आपके निर्णय के बिना कुछ भी नहीं बदलता।',
       'सर्वर को प्रशासित और सुरक्षित करने के लिए, एजेंट परिचालन टेलीमेट्री एकत्र करता है: OS की स्थिति और संस्करण, चल रही सेवाएं, डिस्क, मेमोरी और नेटवर्क लोड, स्थापित पैकेज, प्रमुख कॉन्फ़िगरेशन, लॉग मेटाडेटा और सुरक्षा संकेत। प्रारंभिक ऑडिट के लिए यह 18 जांचों का एक सेट है — AI अधिकारी इसी से अपनी रिपोर्ट बनाता है।',
-      'हमें ठीक वही मिलता है जो रखरखाव और सुरक्षा के लिए आवश्यक है — और उससे अधिक कुछ नहीं। प्लेटफ़ॉर्म के सभी AI मॉडल आपके क्षेत्र में हमारे GPU पर चलते हैं, इसलिए आपकी टेलीमेट्री कॉन्टूर के भीतर रहती है और तीसरे पक्षों को नहीं दी जाती। एजेंट की हर क्रिया आपको सेवा इतिहास में दिखाई देती है, और अंतिम निर्णय हमेशा मनुष्य के पास रहता है।',
+      'हमें ठीक वही मिलता है जो रखरखाव और सुरक्षा के लिए आवश्यक है — और उससे अधिक कुछ नहीं। मॉडल प्रदाताओं को केवल वही डेटा भेजा जाता है जो काम के लिए ज़रूरी है (नोड के लॉग और मेट्रिक्स), और सीक्रेट्स को एजेंट मास्क करता है। एजेंट की हर क्रिया आपको सेवा इतिहास में दिखाई देती है, और अंतिम निर्णय हमेशा मनुष्य के पास रहता है।',
       'यदि आप चाहें, तो एजेंट बग और कमजोरियों के लिए आपके कोड का पूर्ण ऑडिट चला सकता है और आपको परिणाम दे सकता है। उन्हें देखने के बाद, आप एजेंट को उन्हें ठीक करने के लिए कह सकते हैं। यह आपके सर्वरों के आगे संचालन में हर प्रकार की परेशानी से आपकी रक्षा करता है।',
     ],
     cta: 'Cloud से जुड़ें',
@@ -1131,7 +1131,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       "Her sunucuya tek bir hafif ajan kurulur. Kendi kişisel token'ıyla kayıt olur, platformla yalnızca şifreli kanallar üzerinden konuşur ve varsayılan olarak deneme modunda (dry-run) çalışır: okur ve önerir, ancak sizin kararınız olmadan hiçbir şeyi değiştirmez.",
       "Sunucuyu yönetmek ve korumak için ajan operasyonel telemetri toplar: işletim sisteminin durumu ve sürümü, çalışan hizmetler, disk, bellek ve ağ yükü, kurulu paketler, kilit yapılandırmalar, log meta verileri ve güvenlik sinyalleri. İlk denetim için bu, 18 kontrolden oluşan bir settir — AI görevlisi raporunu bunlardan oluşturur.",
-      "Bakım ve koruma için gerekli olan tam olarak neyse onu alırız — bunun ötesinde hiçbir şey değil. Platformun tüm AI modelleri bölgenizdeki GPU'larımızda çalışır, bu yüzden telemetriniz kontur içinde kalır ve üçüncü taraflara aktarılmaz. Ajanın her eylemi hizmet geçmişinde size görünür ve nihai karar her zaman bir insanda kalır.",
+      "Bakım ve koruma için gerekli olan tam olarak neyse onu alırız — bunun ötesinde hiçbir şey değil. Model sağlayıcılarına yalnızca görevin ihtiyaç duyduğu veri (düğümün logları ve metrikleri) gönderilir; sırları ajan maskeler. Ajanın her eylemi hizmet geçmişinde size görünür ve nihai karar her zaman bir insanda kalır.",
       "İsterseniz, ajan kodunuzun hata ve güvenlik açıkları için tam bir denetimini yapabilir ve sonuçları size verebilir. Bunları inceledikten sonra, ajana düzeltmesini söyleyebilirsiniz. Bu, sunucularınızı işletirken karşılaşabileceğiniz her türlü sorundan sizi korur.",
     ],
     cta: "Cloud'a Bağlan",
@@ -1150,7 +1150,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       'يُثبَّت عميل واحد خفيف على كل خادم. يُسجَّل برمز مميز خاص به، ويتواصل مع المنصة فقط عبر قنوات مشفرة، ويعمل افتراضيًا في وضع المحاكاة (dry-run): يقرأ ويقترح، لكنه لا يغيّر شيئًا دون قراركم.',
       'لإدارة الخادم وحمايته، يجمع العميل بيانات تشغيلية: حالة نظام التشغيل وإصداره، الخدمات قيد التشغيل، حمل القرص والذاكرة والشبكة، الحزم المثبتة، الإعدادات الرئيسية، بيانات وصفية للسجلات، وإشارات أمنية. بالنسبة للتدقيق الأولي، هذه مجموعة من 18 فحصًا — يبني الضابط الذكي تقريره منها.',
-      'نتلقى بالضبط ما هو ضروري للصيانة والحماية — ولا شيء أكثر من ذلك. تعمل جميع نماذج الذكاء الاصطناعي في المنصة على وحدات معالجة الرسومات الخاصة بنا في منطقتكم، لذا تبقى بياناتكم داخل المحيط ولا تُنقل إلى أطراف ثالثة. تظهر لكم كل إجراء يقوم به العميل في سجل الخدمة، ويبقى القرار النهائي دائمًا بيد إنسان.',
+      'نتلقى بالضبط ما هو ضروري للصيانة والحماية — ولا شيء أكثر من ذلك. البيانات المرسلة إلى مزوّدي النماذج تقتصر على ما تحتاجه المهمة (سجلات العقدة ومقاييسها)، والوكيل يخفي الأسرار. تظهر لكم كل إجراء يقوم به العميل في سجل الخدمة، ويبقى القرار النهائي دائمًا بيد إنسان.',
       'إذا رغبتم، يمكن للعميل إجراء تدقيق كامل لشيفرتكم بحثًا عن الأخطاء والثغرات وتزويدكم بالنتائج. وبعد مراجعتها، يمكنكم أن تطلبوا من العميل إصلاحها. هذا يحميكم من جميع أنواع المشاكل لاحقًا أثناء تشغيل خوادمكم.',
     ],
     cta: 'الاتصال بـ Cloud',
@@ -1169,7 +1169,7 @@ const BLOCK6: Record<string, Block6> = {
     paras2: [
       'Σε κάθε διακομιστή εγκαθίσταται ένας ενιαίος ελαφρύς agent. Καταχωρείται με το δικό του προσωπικό token, επικοινωνεί με την πλατφόρμα μόνο μέσω κρυπτογραφημένων καναλιών και λειτουργεί από προεπιλογή σε λειτουργία δοκιμαστικής εκτέλεσης (dry-run): διαβάζει και προτείνει, αλλά δεν αλλάζει τίποτα χωρίς την απόφασή σας.',
       'Για τη διαχείριση και προστασία του διακομιστή, ο agent συλλέγει επιχειρησιακή τηλεμετρία: την κατάσταση και έκδοση του λειτουργικού συστήματος, τις υπηρεσίες που εκτελούνται, το φόρτο δίσκου, μνήμης και δικτύου, τα εγκατεστημένα πακέτα, τις βασικές διαμορφώσεις, τα μεταδεδομένα αρχείων καταγραφής και τα σήματα ασφαλείας. Για τον αρχικό έλεγχο πρόκειται για ένα σύνολο 18 ελέγχων — ο αξιωματικός AI χτίζει την αναφορά του από αυτούς.',
-      'Λαμβάνουμε ακριβώς ό,τι χρειάζεται για τη συντήρηση και την προστασία — και τίποτα πέρα από αυτό. Όλα τα μοντέλα AI της πλατφόρμας λειτουργούν στις GPU μας στην περιοχή σας, οπότε η τηλεμετρία σας παραμένει εντός του περιγράμματος και δεν διαβιβάζεται σε τρίτους. Κάθε ενέργεια του agent είναι ορατή σε εσάς στο ιστορικό υπηρεσιών, και η τελική απόφαση παραμένει πάντα στον άνθρωπο.',
+      'Λαμβάνουμε ακριβώς ό,τι χρειάζεται για τη συντήρηση και την προστασία — και τίποτα πέρα από αυτό. Στους παρόχους μοντέλων στέλνονται μόνο όσα χρειάζεται η εργασία (αρχεία καταγραφής και μετρικές του κόμβου)· τα μυστικά τα καλύπτει ο πράκτορας. Κάθε ενέργεια του agent είναι ορατή σε εσάς στο ιστορικό υπηρεσιών, και η τελική απόφαση παραμένει πάντα στον άνθρωπο.',
       'Εάν το επιθυμείτε, ο agent μπορεί να πραγματοποιήσει πλήρη έλεγχο του κώδικά σας για σφάλματα και ευπάθειες και να σας δώσει τα αποτελέσματα. Αφού τα εξετάσετε, μπορείτε να ζητήσετε από τον agent να τα διορθώσει. Αυτό σας προστατεύει από κάθε είδους μπελά στη μελλοντική λειτουργία των διακομιστών σας.',
     ],
     cta: 'Σύνδεση Cloud',

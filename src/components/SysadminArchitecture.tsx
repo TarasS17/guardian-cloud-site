@@ -69,7 +69,7 @@ const ARCH: Record<string, Arch> = {
     roleH: 'Sysadmin — the platform’s control module',
     role: [
       'When an agent or an officer spots signs of a cyber-attack or a virus on your server, it relays this to the Sysadmin Officer in an instant, and it immediately calls the ITDR module, which removes the threat completely. After that, the Sysadmin module clears every aftereffect of the incident and restores your servers to their original healthy state. Your users will not even notice anything was wrong — because the whole thing takes minutes, perhaps seconds.',
-      'The Sysadmin module also drives every upgrade of your servers. Want to scale? Done. The module carries out all the work and the integration of the new features you have in mind. You only set the vision; the Sysadmin Officer runs every process: AI Studio writes the architecture and code needed, and the Sysadmin Officer tests it all and integrates it into your servers. Validation is performed by GLM-5.2, our self-hosted main brain — it reviews every line of code for correctness and vulnerabilities inside the contour and produces recommendations that the Sysadmin Officer implements in full. And you get the best possible result.',
+      'The Sysadmin module also drives every upgrade of your servers. Want to scale? Done. The module carries out all the work and the integration of the new features you have in mind. You only set the vision; the Sysadmin Officer runs every process: AI Studio writes the architecture and code needed, and the Sysadmin Officer tests it all and integrates it into your servers. Validation is performed by our validator, running on a leading model via API — it reviews every line of code for correctness and vulnerabilities and produces recommendations that the Sysadmin Officer implements in full. And you get the best possible result.',
     ],
     diag: {
       input: 'Audit · Incident · Your task',
@@ -78,7 +78,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: 'Platform specialists',
       tAgents: 'Agents on your server',
       tConnected: 'Connected modules',
-      validation: 'AI Studio validation: GLM-5.2 (self-hosted)',
+      validation: 'AI Studio validation: validator (via API)',
     },
   },
   ru: {
@@ -112,7 +112,7 @@ const ARCH: Record<string, Arch> = {
     roleH: 'Sysadmin — управляющий модуль платформы',
     role: [
       'Когда агент или офицер обнаруживает признаки кибератаки или вируса на вашем сервере, он моментально передаёт это Sysadmin Officer, и тот сразу вызывает ITDR Module, который полностью устраняет проблему. После этого Sysadmin Module устраняет все последствия инцидента и восстанавливает работу ваших серверов в первоначальное состояние. Ваши пользователи даже не увидят, что были какие-либо проблемы, — потому что это займёт считаные минуты, а возможно, и секунды.',
-      'Sysadmin Module ведёт и все работы по модернизации ваших серверов. Хотите масштабироваться? — Пожалуйста. Модуль полностью проведёт все работы и интеграцию новых функций, которые вы задумали. Вы задаёте только ваше видение, а Sysadmin Officer управляет всеми процессами: AI Studio пишет нужную архитектуру и код, Sysadmin Officer всё тестирует и интегрирует в ваши серверы. Валидацию выполняет GLM-5.2, наш self-hosted главный мозг — он проверяет каждую строчку кода на корректность и уязвимости внутри контура и выдаёт рекомендации, которые Sysadmin Officer реализует полностью. И вы получаете наилучший результат.',
+      'Sysadmin Module ведёт и все работы по модернизации ваших серверов. Хотите масштабироваться? — Пожалуйста. Модуль полностью проведёт все работы и интеграцию новых функций, которые вы задумали. Вы задаёте только ваше видение, а Sysadmin Officer управляет всеми процессами: AI Studio пишет нужную архитектуру и код, Sysadmin Officer всё тестирует и интегрирует в ваши серверы. Валидацию выполняет наш валидатор на ведущей модели по API — он проверяет каждую строчку кода на корректность и уязвимости и выдаёт рекомендации, которые Sysadmin Officer реализует полностью. И вы получаете наилучший результат.',
     ],
     diag: {
       input: 'Аудит · Инцидент · Ваша задача',
@@ -121,7 +121,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: 'Платформенные специалисты',
       tAgents: 'Агенты на вашем сервере',
       tConnected: 'Связанные модули',
-      validation: 'Валидация AI Studio: GLM-5.2 (self-hosted)',
+      validation: 'Валидация AI Studio: валидатор (по API)',
     },
   },
   zh: {
@@ -156,7 +156,7 @@ const ARCH: Record<string, Arch> = {
     role: [
       '當部署在伺服器端的 Agent 或核心 Officer 偵測到任何網路攻擊或惡意病毒的跡象時，資訊將在毫秒間同步至 Sysadmin Officer。後者會立即調用 ITDR 模組進行徹底的威脅清除。隨後，Sysadmin 模組將全自動接管事故善後工作，將您的伺服器架構完美復原至初始健康狀態。您的終端用戶甚至完全不會察覺到任何異常 —— 因為整個防禦與復原流程將在短短數分鐘甚至數秒鐘之內完成。',
       '同時，Sysadmin 模組也是您伺服器架構升級與擴展的發動機。想要彈性擴展？沒問題。該模組會全權負責您所規劃的新功能整合與全面架構部署。您只需負責勾勒願景，Sysadmin Officer 則負責指揮全局：AI Studio 將自動撰寫所需的系統架構與原始碼，並由 Sysadmin Officer 完成全套自動化測試與環境整合。',
-      '在上線前，系統將由自託管的核心大腦 GLM-5.2 執行頂級驗證（Validation）—— 在安全邊界內逐行審查程式碼的正確性與潛在安全漏洞，並輸出優化建議，由 Sysadmin Officer 100% 落地執行。這確保了您最終獲得最高規格、安全無虞的升級成果。',
+      '在上線前，系統將由我們的驗證模型（透過 API 的領先模型） 執行頂級驗證（Validation）—— 逐行審查程式碼的正確性與潛在安全漏洞，並輸出優化建議，由 Sysadmin Officer 100% 落地執行。這確保了您最終獲得最高規格、安全無虞的升級成果。',
     ],
     diag: {
       input: '稽核 · 事件 · 您的任務',
@@ -165,7 +165,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: '平台專家官員',
       tAgents: '伺服器端代理',
       tConnected: '關聯模組',
-      validation: 'AI Studio 驗證：GLM-5.2（自託管）',
+      validation: 'AI Studio 驗證：驗證模型（透過 API）',
     },
   },
   fr: {
@@ -211,7 +211,7 @@ const ARCH: Record<string, Arch> = {
     roleH: 'Sysadmin — le module de contrôle de la plateforme',
     role: [
       'Lorsqu’un agent ou un officier repère des signes de cyberattaque ou de virus sur votre serveur, il le relaie instantanément au Sysadmin Officer, qui appelle immédiatement le module ITDR, lequel élimine complètement la menace. Ensuite, le module Sysadmin efface toutes les traces de l’incident et restaure vos serveurs dans leur état sain d’origine. Vos utilisateurs ne remarqueront même pas qu’un problème est survenu — car tout cela prend des minutes, voire des secondes.',
-      'Le module Sysadmin pilote aussi chaque montée en gamme de vos serveurs. Vous voulez évoluer ? C’est fait. Le module réalise tout le travail et l’intégration des nouvelles fonctionnalités que vous avez en tête. Vous ne fixez que la vision ; le Sysadmin Officer conduit tout le processus : AI Studio écrit l’architecture et le code nécessaires, et le Sysadmin Officer teste le tout et l’intègre à vos serveurs. La validation est effectuée par GLM-5.2, notre cerveau principal auto-hébergé — il examine chaque ligne de code pour en vérifier la justesse et les vulnérabilités à l’intérieur du contour, et produit des recommandations que le Sysadmin Officer applique intégralement. Et vous obtenez le meilleur résultat possible.',
+      'Le module Sysadmin pilote aussi chaque montée en gamme de vos serveurs. Vous voulez évoluer ? C’est fait. Le module réalise tout le travail et l’intégration des nouvelles fonctionnalités que vous avez en tête. Vous ne fixez que la vision ; le Sysadmin Officer conduit tout le processus : AI Studio écrit l’architecture et le code nécessaires, et le Sysadmin Officer teste le tout et l’intègre à vos serveurs. La validation est effectuée par notre validateur, sur un modèle de pointe via API — il examine chaque ligne de code pour en vérifier la justesse et les vulnérabilités, et produit des recommandations que le Sysadmin Officer applique intégralement. Et vous obtenez le meilleur résultat possible.',
     ],
     diag: {
       input: 'Audit · Incident · Votre tâche',
@@ -220,7 +220,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: 'Spécialistes de plateforme',
       tAgents: 'Agents sur votre serveur',
       tConnected: 'Modules connectés',
-      validation: 'Validation AI Studio : GLM-5.2 (auto-hébergé)',
+      validation: 'Validation AI Studio : validateur (via API)',
     },
   },
   de: {
@@ -266,7 +266,7 @@ const ARCH: Record<string, Arch> = {
     roleH: 'Sysadmin — das Kontrollmodul der Plattform',
     role: [
       'Erkennt ein Agent oder Offizier Anzeichen eines Cyberangriffs oder Virus auf Ihrem Server, meldet er dies sofort an den Sysadmin Officer, der umgehend das ITDR-Modul ruft, das die Bedrohung vollständig beseitigt. Danach behebt das Sysadmin-Modul alle Nachwirkungen des Vorfalls und stellt Ihre Server in ihren ursprünglichen gesunden Zustand zurück. Ihre Nutzer werden nicht einmal bemerken, dass etwas nicht stimmte — denn das Ganze dauert Minuten, vielleicht Sekunden.',
-      'Das Sysadmin-Modul treibt auch jedes Upgrade Ihrer Server voran. Wollen Sie skalieren? Erledigt. Das Modul führt die gesamte Arbeit und Integration der von Ihnen anvisierten neuen Funktionen aus. Sie legen nur die Vision fest; der Sysadmin Officer steuert jeden Prozess: AI Studio schreibt die benötigte Architektur und den Code, und der Sysadmin Officer testet alles und integriert es in Ihre Server. Die Validierung erfolgt durch GLM-5.2, unser selbst gehostetes Haupt-Gehirn — es prüft jede Codezeile innerhalb des Konturs auf Korrektheit und Schwachstellen und erstellt Empfehlungen, die der Sysadmin Officer vollständig umsetzt. Und Sie erhalten das bestmögliche Ergebnis.',
+      'Das Sysadmin-Modul treibt auch jedes Upgrade Ihrer Server voran. Wollen Sie skalieren? Erledigt. Das Modul führt die gesamte Arbeit und Integration der von Ihnen anvisierten neuen Funktionen aus. Sie legen nur die Vision fest; der Sysadmin Officer steuert jeden Prozess: AI Studio schreibt die benötigte Architektur und den Code, und der Sysadmin Officer testet alles und integriert es in Ihre Server. Die Validierung erfolgt durch unseren Validator auf einem führenden Modell per API — es prüft jede Codezeile auf Korrektheit und Schwachstellen und erstellt Empfehlungen, die der Sysadmin Officer vollständig umsetzt. Und Sie erhalten das bestmögliche Ergebnis.',
     ],
     diag: {
       input: 'Audit · Vorfall · Ihre Aufgabe',
@@ -275,7 +275,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: 'Plattform-Spezialisten',
       tAgents: 'Agenten auf Ihrem Server',
       tConnected: 'Verbundene Module',
-      validation: 'AI-Studio-Validierung: GLM-5.2 (selbst gehostet)',
+      validation: 'AI-Studio-Validierung: Validator (per API)',
     },
   },
   es: {
@@ -321,7 +321,7 @@ const ARCH: Record<string, Arch> = {
     roleH: 'Sysadmin — el módulo de control de la plataforma',
     role: [
       'Cuando un agente u oficial detecta signos de un ciberataque o un virus en su servidor, lo transmite al instante al Sysadmin Officer, que llama de inmediato al módulo ITDR, el cual elimina por completo la amenaza. Después, el módulo Sysadmin borra todas las secuelas del incidente y restaura sus servidores a su estado saludable original. Sus usuarios ni siquiera notarán que algo estuvo mal, porque todo esto ocurre en minutos, quizá segundos.',
-      'El módulo Sysadmin también impulsa cada mejora de sus servidores. ¿Quiere escalar? Hecho. El módulo realiza todo el trabajo y la integración de las nuevas funciones que tenga en mente. Usted solo define la visión; el Sysadmin Officer dirige todo el proceso: AI Studio escribe la arquitectura y el código necesarios, y el Sysadmin Officer lo prueba todo y lo integra en sus servidores. La validación la realiza GLM-5.2, nuestro cerebro principal autoalojado, que revisa cada línea de código en busca de corrección y vulnerabilidades dentro del contorno y produce recomendaciones que el Sysadmin Officer implementa por completo. Y usted obtiene el mejor resultado posible.',
+      'El módulo Sysadmin también impulsa cada mejora de sus servidores. ¿Quiere escalar? Hecho. El módulo realiza todo el trabajo y la integración de las nuevas funciones que tenga en mente. Usted solo define la visión; el Sysadmin Officer dirige todo el proceso: AI Studio escribe la arquitectura y el código necesarios, y el Sysadmin Officer lo prueba todo y lo integra en sus servidores. La validación la realiza nuestro validador, sobre un modelo líder vía API, que revisa cada línea de código en busca de corrección y vulnerabilidades y produce recomendaciones que el Sysadmin Officer implementa por completo. Y usted obtiene el mejor resultado posible.',
     ],
     diag: {
       input: 'Auditoría · Incidente · Su tarea',
@@ -330,7 +330,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: 'Especialistas de plataforma',
       tAgents: 'Agentes en su servidor',
       tConnected: 'Módulos conectados',
-      validation: 'Validación de AI Studio: GLM-5.2 (autoalojado)',
+      validation: 'Validación de AI Studio: validador (vía API)',
     },
   },
   it: {
@@ -376,7 +376,7 @@ const ARCH: Record<string, Arch> = {
     roleH: 'Sysadmin — il modulo di controllo della piattaforma',
     role: [
       'Quando un agente o un ufficiale rileva segni di un attacco informatico o di un virus sul vostro server, li trasmette all’istante al Sysadmin Officer, che chiama immediatamente il modulo ITDR, il quale elimina completamente la minaccia. Dopodiché, il modulo Sysadmin cancella ogni conseguenza dell’incidente e riporta i vostri server al loro stato sano originale. I vostri utenti non si accorgeranno nemmeno che qualcosa non andava — perché tutto ciò richiede minuti, forse secondi.',
-      'Il modulo Sysadmin guida anche ogni aggiornamento dei vostri server. Volete scalare? Fatto. Il modulo esegue tutto il lavoro e l’integrazione delle nuove funzionalità che avete in mente. Voi definite solo la visione; il Sysadmin Officer gestisce ogni processo: AI Studio scrive l’architettura e il codice necessari, e il Sysadmin Officer testa tutto e lo integra nei vostri server. La validazione è eseguita da GLM-5.2, il nostro cervello principale self-hosted — che esamina ogni riga di codice per correttezza e vulnerabilità all’interno del contorno e produce raccomandazioni che il Sysadmin Officer applica integralmente. E voi ottenete il miglior risultato possibile.',
+      'Il modulo Sysadmin guida anche ogni aggiornamento dei vostri server. Volete scalare? Fatto. Il modulo esegue tutto il lavoro e l’integrazione delle nuove funzionalità che avete in mente. Voi definite solo la visione; il Sysadmin Officer gestisce ogni processo: AI Studio scrive l’architettura e il codice necessari, e il Sysadmin Officer testa tutto e lo integra nei vostri server. La validazione è eseguita dal nostro validatore, su un modello leader via API — che esamina ogni riga di codice per correttezza e vulnerabilità e produce raccomandazioni che il Sysadmin Officer applica integralmente. E voi ottenete il miglior risultato possibile.',
     ],
     diag: {
       input: 'Audit · Incidente · Il vostro compito',
@@ -385,7 +385,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: 'Specialisti di piattaforma',
       tAgents: 'Agenti sul vostro server',
       tConnected: 'Moduli collegati',
-      validation: 'Validazione AI Studio: GLM-5.2 (self-hosted)',
+      validation: 'Validazione AI Studio: validatore (via API)',
     },
   },
   ja: {
@@ -431,7 +431,7 @@ const ARCH: Record<string, Arch> = {
     roleH: 'Sysadmin——プラットフォームの制御モジュール',
     role: [
       'エージェントやオフィサーがあなたのサーバー上でサイバー攻撃やウイルスの兆候を検知すると、即座にSysadmin Officerに伝達され、すぐさまITDRモジュールを呼び出して脅威を完全に除去します。その後、Sysadminモジュールはインシデントのあらゆる影響を除去し、サーバーを元の健全な状態に復元します。ユーザーは何も異常があったことに気づくことすらありません——すべてが数分、場合によっては数秒で完了するからです。',
-      'Sysadminモジュールはまた、サーバーのあらゆるアップグレードを推進します。スケールしたいですか？お任せください。モジュールがあなたの構想する新機能のすべての作業と統合を実行します。あなたはビジョンを設定するだけで、Sysadmin Officerがすべてのプロセスを運用します：AI Studioが必要なアーキテクチャとコードを記述し、Sysadmin Officerがすべてをテストしてサーバーに統合します。検証は自社ホスティングの主脳であるGLM-5.2が行います——コンター内のすべてのコード行の正確性と脆弱性をレビューし、Sysadmin Officerが完全に実装する推奨事項を生成します。そして、あなたは最良の結果を得られます。',
+      'Sysadminモジュールはまた、サーバーのあらゆるアップグレードを推進します。スケールしたいですか？お任せください。モジュールがあなたの構想する新機能のすべての作業と統合を実行します。あなたはビジョンを設定するだけで、Sysadmin Officerがすべてのプロセスを運用します：AI Studioが必要なアーキテクチャとコードを記述し、Sysadmin Officerがすべてをテストしてサーバーに統合します。検証はAPI経由の主要モデルで動作する当社のバリデーターが行います——すべてのコード行の正確性と脆弱性をレビューし、Sysadmin Officerが完全に実装する推奨事項を生成します。そして、あなたは最良の結果を得られます。',
     ],
     diag: {
       input: '監査・インシデント・あなたのタスク',
@@ -440,7 +440,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: 'プラットフォーム専門officer',
       tAgents: 'サーバー上のエージェント',
       tConnected: '連携モジュール',
-      validation: 'AI Studio検証：GLM-5.2（自社ホスティング）',
+      validation: 'AI Studio検証：バリデーター（API経由）',
     },
   },
   uk: {
@@ -474,7 +474,7 @@ const ARCH: Record<string, Arch> = {
     roleH: 'Sysadmin — керуючий модуль платформи',
     role: [
       'Коли агент чи офіцер виявляє ознаки кібератаки або вірусу на вашому сервері, він миттєво передає це Sysadmin Officer, і той одразу викликає ITDR Module, який повністю усуває проблему. Після цього Sysadmin Module усуває всі наслідки інциденту і відновлює роботу ваших серверів у початковий стан. Ваші користувачі навіть не помітять, що були якісь проблеми, — бо це займе лічені хвилини, а можливо, і секунди.',
-      'Sysadmin Module веде й усі роботи з модернізації ваших серверів. Хочете масштабуватися? Будь ласка. Модуль повністю проведе всі роботи та інтеграцію нових функцій, які ви задумали. Ви задаєте лише ваше бачення, а Sysadmin Officer керує всіма процесами: AI Studio пише потрібну архітектуру та код, Sysadmin Officer усе тестує та інтегрує у ваші сервери. Валідацію виконує GLM-5.2, наш self-hosted головний мозок — він перевіряє кожен рядок коду на коректність та вразливості всередині контуру й видає рекомендації, які Sysadmin Officer реалізує повністю. І ви отримуєте найкращий результат.',
+      'Sysadmin Module веде й усі роботи з модернізації ваших серверів. Хочете масштабуватися? Будь ласка. Модуль повністю проведе всі роботи та інтеграцію нових функцій, які ви задумали. Ви задаєте лише ваше бачення, а Sysadmin Officer керує всіма процесами: AI Studio пише потрібну архітектуру та код, Sysadmin Officer усе тестує та інтегрує у ваші сервери. Валідацію виконує наш валідатор на провідній моделі через API — він перевіряє кожен рядок коду на коректність та вразливості й видає рекомендації, які Sysadmin Officer реалізує повністю. І ви отримуєте найкращий результат.',
     ],
     diag: {
       input: 'Аудит · Інцидент · Ваша задача',
@@ -483,7 +483,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: 'Платформні спеціалісти',
       tAgents: 'Агенти на вашому сервері',
       tConnected: 'Пов’язані модулі',
-      validation: 'Валідація AI Studio: GLM-5.2 (self-hosted)',
+      validation: 'Валідація AI Studio: валідатор (через API)',
     },
   },
   sr: {
@@ -517,7 +517,7 @@ const ARCH: Record<string, Arch> = {
     roleH: 'Sysadmin — kontrolni modul platforme',
     role: [
       'Kada agent ili oficir uoči znake sajber-napada ili virusa na vašem serveru, momentalno to prenosi Sysadmin Officer-u, koji odmah poziva ITDR modul, koji potpuno uklanja pretnju. Nakon toga, Sysadmin modul uklanja sve posledice incidenta i vraća vaše servere u prvobitno zdravo stanje. Vaši korisnici neće ni primetiti da je nešto bilo pogrešno — jer sve to traje minute, možda sekunde.',
-      'Sysadmin modul takođe vodi svaku nadogradnju vaših servera. Želite da skalirate? Gotovo. Modul obavlja sav posao i integraciju novih funkcija koje imate na umu. Vi samo postavljate viziju; Sysadmin Officer vodi sve procese: AI Studio piše potrebnu arhitekturu i kod, a Sysadmin Officer sve to testira i integriše u vaše servere. Validaciju sprovodi GLM-5.2, naš samostalno hostovan glavni mozak — pregleda svaku liniju koda radi ispravnosti i ranjivosti unutar konture i daje preporuke koje Sysadmin Officer u potpunosti sprovodi. I vi dobijate najbolji mogući rezultat.',
+      'Sysadmin modul takođe vodi svaku nadogradnju vaših servera. Želite da skalirate? Gotovo. Modul obavlja sav posao i integraciju novih funkcija koje imate na umu. Vi samo postavljate viziju; Sysadmin Officer vodi sve procese: AI Studio piše potrebnu arhitekturu i kod, a Sysadmin Officer sve to testira i integriše u vaše servere. Validaciju sprovodi naš validator na vodećem modelu preko API-ja — pregleda svaku liniju koda radi ispravnosti i ranjivosti i daje preporuke koje Sysadmin Officer u potpunosti sprovodi. I vi dobijate najbolji mogući rezultat.',
     ],
     diag: {
       input: 'Revizija · Incident · Vaš zadatak',
@@ -526,7 +526,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: 'Platformski specijalisti',
       tAgents: 'Agenti na vašem serveru',
       tConnected: 'Povezani moduli',
-      validation: 'Validacija AI Studio: GLM-5.2 (samostalno hostovan)',
+      validation: 'Validacija AI Studio: validator (preko API-ja)',
     },
   },
   pt: {
@@ -572,7 +572,7 @@ const ARCH: Record<string, Arch> = {
     roleH: 'Sysadmin — o módulo de controlo da plataforma',
     role: [
       'Quando um agente ou oficial deteta sinais de um ciberataque ou de um vírus no seu servidor, transmite-o instantaneamente ao Sysadmin Officer, que chama de imediato o módulo ITDR, o qual elimina completamente a ameaça. Depois, o módulo Sysadmin apaga todos os efeitos do incidente e restaura os seus servidores ao seu estado saudável original. Os seus utilizadores nem sequer notarão que algo estava errado — porque tudo isto demora minutos, talvez segundos.',
-      'O módulo Sysadmin também conduz todas as melhorias dos seus servidores. Quer escalar? Está feito. O módulo realiza todo o trabalho e a integração das novas funcionalidades que tem em mente. Você apenas define a visão; o Sysadmin Officer gere todos os processos: o AI Studio escreve a arquitetura e o código necessários, e o Sysadmin Officer testa tudo e integra-o nos seus servidores. A validação é feita pelo GLM-5.2, o nosso cérebro principal autoalojado — que revê cada linha de código quanto à correção e vulnerabilidades dentro do contorno e produz recomendações que o Sysadmin Officer implementa na totalidade. E obtém o melhor resultado possível.',
+      'O módulo Sysadmin também conduz todas as melhorias dos seus servidores. Quer escalar? Está feito. O módulo realiza todo o trabalho e a integração das novas funcionalidades que tem em mente. Você apenas define a visão; o Sysadmin Officer gere todos os processos: o AI Studio escreve a arquitetura e o código necessários, e o Sysadmin Officer testa tudo e integra-o nos seus servidores. A validação é feita pelo nosso validador, num modelo líder via API — que revê cada linha de código quanto à correção e vulnerabilidades e produz recomendações que o Sysadmin Officer implementa na totalidade. E obtém o melhor resultado possível.',
     ],
     diag: {
       input: 'Auditoria · Incidente · A sua tarefa',
@@ -581,7 +581,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: 'Especialistas de plataforma',
       tAgents: 'Agentes no seu servidor',
       tConnected: 'Módulos ligados',
-      validation: 'Validação AI Studio: GLM-5.2 (autoalojado)',
+      validation: 'Validação AI Studio: validador (via API)',
     },
   },
   hi: {
@@ -627,7 +627,7 @@ const ARCH: Record<string, Arch> = {
     roleH: 'Sysadmin — प्लेटफ़ॉर्म का नियंत्रण मॉड्यूल',
     role: [
       'जब कोई एजेंट या ऑफिसर आपके सर्वर पर साइबर हमले या वायरस के संकेत देखता है, तो वह तुरंत इसे Sysadmin Officer तक पहुँचाता है, और यह तुरंत ITDR मॉड्यूल को बुलाता है, जो खतरे को पूरी तरह हटा देता है। इसके बाद, Sysadmin मॉड्यूल घटना के हर प्रभाव को साफ करता है और आपके सर्वरों को उनकी मूल स्वस्थ स्थिति में बहाल करता है। आपके उपयोगकर्ताओं को कुछ गलत होने का एहसास तक नहीं होगा — क्योंकि पूरी प्रक्रिया मिनटों, शायद सेकंडों में पूरी हो जाती है।',
-      'Sysadmin मॉड्यूल आपके सर्वरों के हर अपग्रेड को भी संचालित करता है। स्केल करना चाहते हैं? हो गया। मॉड्यूल आपकी सोची हुई नई सुविधाओं का सारा काम और एकीकरण करता है। आप केवल दृष्टिकोण तय करते हैं; Sysadmin Officer हर प्रक्रिया चलाता है: AI Studio आवश्यक आर्किटेक्चर और कोड लिखता है, और Sysadmin Officer सब कुछ टेस्ट करके आपके सर्वरों में एकीकृत करता है। सत्यापन हमारे सेल्फ-होस्टेड मुख्य मस्तिष्क GLM-5.2 द्वारा किया जाता है — यह कॉन्टूर के भीतर कोड की हर पंक्ति की शुद्धता और कमजोरियों की समीक्षा करता है और सिफारिशें देता है जिन्हें Sysadmin Officer पूरी तरह लागू करता है। और आपको सर्वोत्तम संभव परिणाम मिलता है।',
+      'Sysadmin मॉड्यूल आपके सर्वरों के हर अपग्रेड को भी संचालित करता है। स्केल करना चाहते हैं? हो गया। मॉड्यूल आपकी सोची हुई नई सुविधाओं का सारा काम और एकीकरण करता है। आप केवल दृष्टिकोण तय करते हैं; Sysadmin Officer हर प्रक्रिया चलाता है: AI Studio आवश्यक आर्किटेक्चर और कोड लिखता है, और Sysadmin Officer सब कुछ टेस्ट करके आपके सर्वरों में एकीकृत करता है। सत्यापन हमारे वैलिडेटर द्वारा किया जाता है, जो API के ज़रिए अग्रणी मॉडल पर चलता है — यह कोड की हर पंक्ति की शुद्धता और कमजोरियों की समीक्षा करता है और सिफारिशें देता है जिन्हें Sysadmin Officer पूरी तरह लागू करता है। और आपको सर्वोत्तम संभव परिणाम मिलता है।',
     ],
     diag: {
       input: 'ऑडिट · घटना · आपका कार्य',
@@ -636,7 +636,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: 'प्लेटफ़ॉर्म विशेषज्ञ',
       tAgents: 'आपके सर्वर पर एजेंट',
       tConnected: 'जुड़े हुए मॉड्यूल',
-      validation: 'AI Studio सत्यापन: GLM-5.2 (सेल्फ-होस्टेड)',
+      validation: 'AI Studio सत्यापन: वैलिडेटर (API के ज़रिए)',
     },
   },
   tr: {
@@ -682,7 +682,7 @@ const ARCH: Record<string, Arch> = {
     roleH: 'Sysadmin — platformun kontrol modülü',
     role: [
       'Bir ajan veya subay sunucunuzda bir siber saldırı veya virüs belirtisi tespit ettiğinde, bunu anında Sysadmin Officer’a iletir ve o da tehdidi tamamen ortadan kaldıran ITDR modülünü hemen çağırır. Bundan sonra, Sysadmin modülü olayın tüm etkilerini temizler ve sunucularınızı orijinal sağlıklı durumuna geri döndürür. Kullanıcılarınız bir şeylerin yanlış gittiğini fark bile etmeyecek — çünkü tüm bunlar dakikalar, belki saniyeler içinde gerçekleşir.',
-      'Sysadmin modülü ayrıca sunucularınızın her yükseltmesini yürütür. Ölçeklenmek mi istiyorsunuz? Tamamdır. Modül, aklınızdaki yeni özelliklerin tüm işini ve entegrasyonunu gerçekleştirir. Siz yalnızca vizyonu belirlersiniz; Sysadmin Officer her süreci yürütür: AI Studio gerekli mimariyi ve kodu yazar, Sysadmin Officer ise her şeyi test eder ve sunucularınıza entegre eder. Doğrulama, kendi barındırdığımız ana beynimiz GLM-5.2 tarafından yapılır — kontur içindeki her kod satırını doğruluk ve zafiyet açısından inceler ve Sysadmin Officer’ın tamamen uyguladığı öneriler üretir. Ve siz mümkün olan en iyi sonucu elde edersiniz.',
+      'Sysadmin modülü ayrıca sunucularınızın her yükseltmesini yürütür. Ölçeklenmek mi istiyorsunuz? Tamamdır. Modül, aklınızdaki yeni özelliklerin tüm işini ve entegrasyonunu gerçekleştirir. Siz yalnızca vizyonu belirlersiniz; Sysadmin Officer her süreci yürütür: AI Studio gerekli mimariyi ve kodu yazar, Sysadmin Officer ise her şeyi test eder ve sunucularınıza entegre eder. Doğrulama, API üzerinden öncü bir modelle çalışan doğrulayıcımız tarafından yapılır — her kod satırını doğruluk ve zafiyet açısından inceler ve Sysadmin Officer’ın tamamen uyguladığı öneriler üretir. Ve siz mümkün olan en iyi sonucu elde edersiniz.',
     ],
     diag: {
       input: 'Denetim · Olay · Göreviniz',
@@ -691,7 +691,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: 'Platform uzmanları',
       tAgents: 'Sunucunuzdaki ajanlar',
       tConnected: 'Bağlı modüller',
-      validation: 'AI Studio doğrulaması: GLM-5.2 (kendi barındırılan)',
+      validation: 'AI Studio doğrulaması: doğrulayıcı (API üzerinden)',
     },
   },
   ar: {
@@ -737,7 +737,7 @@ const ARCH: Record<string, Arch> = {
     roleH: 'Sysadmin — وحدة التحكم في المنصة',
     role: [
       'عندما يرصد عميل أو ضابط علامات هجوم إلكتروني أو فيروس على خادمك، ينقل ذلك فورًا إلى Sysadmin Officer، الذي يستدعي على الفور وحدة ITDR التي تزيل التهديد بالكامل. بعد ذلك، تزيل وحدة Sysadmin كل آثار الحادث وتعيد خوادمك إلى حالتها السليمة الأصلية. لن يلاحظ مستخدموك حتى أن شيئًا كان خاطئًا — لأن كل ذلك يستغرق دقائق، وربما ثوانٍ.',
-      'تقود وحدة Sysadmin أيضًا كل ترقية لخوادمك. تريد التوسّع؟ تم. تنفّذ الوحدة كل العمل ودمج الميزات الجديدة التي تفكر فيها. أنت تحدد فقط الرؤية؛ ويدير Sysadmin Officer كل عملية: يكتب AI Studio البنية والكود اللازمين، ويختبر Sysadmin Officer كل شيء ويدمجه في خوادمك. يتم التحقق بواسطة GLM-5.2، عقلنا الرئيسي المستضاف ذاتيًا — يراجع كل سطر من الكود من حيث الصحة والثغرات داخل الكنتور، وينتج توصيات ينفّذها Sysadmin Officer بالكامل. وتحصل أنت على أفضل نتيجة ممكنة.',
+      'تقود وحدة Sysadmin أيضًا كل ترقية لخوادمك. تريد التوسّع؟ تم. تنفّذ الوحدة كل العمل ودمج الميزات الجديدة التي تفكر فيها. أنت تحدد فقط الرؤية؛ ويدير Sysadmin Officer كل عملية: يكتب AI Studio البنية والكود اللازمين، ويختبر Sysadmin Officer كل شيء ويدمجه في خوادمك. يتم التحقق بواسطة المدقق لدينا، العامل على نموذج رائد عبر API — يراجع كل سطر من الكود من حيث الصحة والثغرات، وينتج توصيات ينفّذها Sysadmin Officer بالكامل. وتحصل أنت على أفضل نتيجة ممكنة.',
     ],
     diag: {
       input: 'تدقيق · حادث · مهمتك',
@@ -746,7 +746,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: 'متخصصو المنصة',
       tAgents: 'العملاء على خادمك',
       tConnected: 'الوحدات المتصلة',
-      validation: 'تحقق AI Studio: GLM-5.2 (مستضاف ذاتيًا)',
+      validation: 'تحقق AI Studio: المدقق (عبر API)',
     },
   },
   el: {
@@ -792,7 +792,7 @@ const ARCH: Record<string, Arch> = {
     roleH: 'Sysadmin — το module ελέγχου της πλατφόρμας',
     role: [
       'Όταν ένας πράκτορας ή αξιωματικός εντοπίσει ενδείξεις κυβερνοεπίθεσης ή ιού στον διακομιστή σας, το μεταφέρει άμεσα στον Sysadmin Officer, ο οποίος καλεί αμέσως το module ITDR, που εξαλείφει πλήρως την απειλή. Στη συνέχεια, το module Sysadmin καθαρίζει κάθε συνέπεια του περιστατικού και επαναφέρει τους διακομιστές σας στην αρχική τους υγιή κατάσταση. Οι χρήστες σας δεν θα αντιληφθούν καν ότι κάτι πήγε στραβά — γιατί όλο αυτό διαρκεί λεπτά, ίσως δευτερόλεπτα.',
-      'Το module Sysadmin καθοδηγεί επίσης κάθε αναβάθμιση των διακομιστών σας. Θέλετε να κλιμακωθείτε; Έγινε. Το module εκτελεί όλη την εργασία και την ενσωμάτωση των νέων λειτουργιών που έχετε κατά νου. Εσείς ορίζετε μόνο το όραμα· ο Sysadmin Officer διαχειρίζεται κάθε διαδικασία: το AI Studio γράφει την απαραίτητη αρχιτεκτονική και τον κώδικα, και ο Sysadmin Officer τα δοκιμάζει όλα και τα ενσωματώνει στους διακομιστές σας. Η επικύρωση γίνεται από το GLM-5.2, τον κύριο εγκέφαλό μας που φιλοξενείται αυτόνομα — εξετάζει κάθε γραμμή κώδικα για ορθότητα και τρωτά σημεία εντός του περιγράμματος και παράγει συστάσεις που ο Sysadmin Officer εφαρμόζει πλήρως. Και εσείς λαμβάνετε το καλύτερο δυνατό αποτέλεσμα.',
+      'Το module Sysadmin καθοδηγεί επίσης κάθε αναβάθμιση των διακομιστών σας. Θέλετε να κλιμακωθείτε; Έγινε. Το module εκτελεί όλη την εργασία και την ενσωμάτωση των νέων λειτουργιών που έχετε κατά νου. Εσείς ορίζετε μόνο το όραμα· ο Sysadmin Officer διαχειρίζεται κάθε διαδικασία: το AI Studio γράφει την απαραίτητη αρχιτεκτονική και τον κώδικα, και ο Sysadmin Officer τα δοκιμάζει όλα και τα ενσωματώνει στους διακομιστές σας. Η επικύρωση γίνεται από τον επικυρωτή μας, σε κορυφαίο μοντέλο μέσω API — εξετάζει κάθε γραμμή κώδικα για ορθότητα και τρωτά σημεία και παράγει συστάσεις που ο Sysadmin Officer εφαρμόζει πλήρως. Και εσείς λαμβάνετε το καλύτερο δυνατό αποτέλεσμα.',
     ],
     diag: {
       input: 'Έλεγχος · Περιστατικό · Η εργασία σας',
@@ -801,7 +801,7 @@ const ARCH: Record<string, Arch> = {
       tSpec: 'Ειδικοί πλατφόρμας',
       tAgents: 'Πράκτορες στον διακομιστή σας',
       tConnected: 'Συνδεδεμένα modules',
-      validation: 'Επικύρωση AI Studio: GLM-5.2 (αυτοφιλοξενούμενο)',
+      validation: 'Επικύρωση AI Studio: επικυρωτής (μέσω API)',
     },
   },
 };

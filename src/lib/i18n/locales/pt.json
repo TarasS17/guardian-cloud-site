@@ -115,7 +115,7 @@
       "jurisdiction": "Jurisdição britânica, normas de segurança rigorosas e total conformidade com o que o segmento B2B exige de um parceiro corporativo.",
       "experience": "A empresa assenta em décadas de gestão prática de riscos, de logística conduzida em situações de crise e de construção de sistemas de considerável complexidade.",
       "mission": "Construímos sistemas autónomos para ambientes em que a falha custa mais do que o desenvolvimento: infraestrutura cloud, administração de sistemas, ciberdefesa e processos industriais e económicos.",
-      "contract_lead": "Tudo isto decorre dentro de um perímetro protegido, e isso fica estabelecido em contrato, não prometido numa brochura: os seus dados permanecem seus, e nós processamo-los apenas com um objetivo, que é prestar o serviço.",
+      "contract_lead": "Tudo é definido em contrato, e não prometido em um folheto: seus dados continuam sendo seus e os tratamos para um único fim, prestar o serviço. Os dados enviados aos provedores de modelos se limitam ao que a tarefa precisa.",
       "contract_cta": "Contrato de serviço",
       "points": [
         {
@@ -124,7 +124,7 @@
         },
         {
           "title": "Especialista e IA em simbiose",
-          "text": "Treinamos os nossos próprios modelos e servimo-los dentro de um perímetro protegido, do desenvolvimento e teste até à implementação de ambientes fechados, cloud privada e air-gapped por igual. O engenheiro define a tarefa e toma a decisão; o sistema executa o trabalho."
+          "text": "Treinamos nossos próprios modelos e escolhemos o certo para cada tarefa: o nosso onde mais importa (o officer ITDR) e modelos líderes via API no restante. O engenheiro define a tarefa e toma a decisão; o sistema faz o trabalho."
         }
       ]
     },
@@ -137,11 +137,11 @@
         },
         {
           "title": "Um único operador que administra e defende",
-          "text": "O mercado vende isto separadamente: um produto mantém a infraestrutura, outro protege-a, e ambos exigem pessoas em turnos. Connosco é um único sistema autónomo. Administra, cobrindo auditoria, atualizações e correção de falhas, e investiga incidentes e responde a ataques. Dentro do seu perímetro, com um humano no ciclo, e um registo completo de tudo o que é feito."
+          "text": "O mercado vende essas funções separadas: um produto mantém a infraestrutura, outro a protege, e ambos exigem pessoas de plantão. Conosco é um único sistema autônomo. Ele administra (auditoria, atualizações, correção de falhas), investiga incidentes e responde a ataques. Sob o seu controle, com um humano no circuito e um registro completo de tudo o que foi feito."
         },
         {
           "title": "Controlo absoluto do acesso",
-          "text": "O utilizador determina os direitos, os papéis e a visibilidade dos módulos para cada colaborador. Isolamento lógico entre tenants, acesso baseado em papéis, e um contorno air-gapped para implementações fechadas."
+          "text": "Você define direitos, papéis e a visibilidade dos módulos para cada funcionário. Isolamento lógico entre locatários, acesso baseado em papéis e, no Enterprise, o nosso módulo dentro do seu próprio perímetro."
         },
         {
           "title": "Engenharia pragmática",

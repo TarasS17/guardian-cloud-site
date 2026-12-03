@@ -1,20 +1,20 @@
 import { DefsSheen, SvgNode, SvgLink } from '@/components/diagramParts';
 
-/** ITDR deployment topology — inside your perimeter (SVG). English labels. */
+/** ITDR deployment topology (SVG). English labels. */
 export default function ItdrTopologyMap() {
   return (
     <div className="mb-12 overflow-x-auto rounded-2xl border border-cyan-500/25 bg-gray-950/60 p-4">
       <p className="mb-1 px-2 pt-2 text-center text-xs uppercase tracking-widest text-white/40">
-        Deployment topology — inside your perimeter
+        Deployment topology — ITDR contour
       </p>
       <svg viewBox="0 0 1000 380" className="h-auto w-full min-w-[760px]" role="img" aria-label="ITDR deployment topology">
         <DefsSheen />
         <rect x="0" y="0" width="1000" height="380" rx="16" fill="#070a12" />
 
-        {/* air-gap boundary around the in-region contour */}
+        {/* boundary of our ITDR contour */}
         <rect x="300" y="40" width="320" height="300" rx="18" fill="#22d3ee" fillOpacity="0.04" stroke="#22d3ee" strokeOpacity="0.35" strokeDasharray="6 6" />
         <text x="460" y="62" textAnchor="middle" fill="rgba(34,211,238,0.75)" fontSize="12" fontWeight={700}>
-          Inside your perimeter · your region
+          Our ITDR contour · AWS
         </text>
 
         {/* links */}
