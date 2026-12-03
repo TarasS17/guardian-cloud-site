@@ -8,7 +8,7 @@ import LaunchBanner from '@/components/LaunchBanner';
 export const metadata = {
   title: 'α-Cloud — Tariffs & Billing',
   description:
-    'Per-server subscription plans (Monitor / Server / Cluster / Platform / Enterprise) — every plan includes ITDR, SIEM and RAG — with a hard, fully-audited connect-time billing gate.',
+    'Pay-as-you-go per node: Monitoring and Automation modes at Sysadmin, ITDR and Full levels, Kubernetes, attack and incident pricing, and a hard, fully-audited connect-time billing gate.',
 };
 
 export default function BillingPage() {

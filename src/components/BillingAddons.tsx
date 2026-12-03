@@ -3,189 +3,475 @@
 import { useLocale } from '@/lib/i18n/LocaleContext';
 
 type Addon = { name: string; desc: string; price: string };
-type Data = { h: string; lead: string; addons: Addon[]; note: string };
+type Data = { h: string; lead: string; addons: Addon[] };
 
+// On-request checks (α-Tester on a working node) and Enterprise. Prices are constant across locales.
 const DATA: Record<string, Data> = {
-  en: {
-    h: 'Add-ons',
-    lead: 'Scale any plan à la carte — pay only for the extra capacity you actually use.',
-    addons: [
-      { name: '+1 monitoring server', desc: 'Another server in monitoring mode — alerts and advice, no automated changes.', price: '$20 /mo' },
-      { name: '+1 automated server', desc: 'Another fully-automated server — audit, fixes and ITDR active response; adds 2 cyber-attack responses/mo.', price: '$350 /mo' },
-      { name: "α-Coder hours pack", desc: "50 hours of AI development in α-Coder, valid 45 days; −10% on paid Cloud plans.", price: '$25' },
-      { name: 'Extra cyber-attack response', desc: 'Beyond the included quota of 2 per automated server / month.', price: '$500 each' },
-      { name: 'One-time audit & fix', desc: 'A one-off audit of the server state and remediation of what it finds, for monitoring-mode servers (automated servers get this continuously). Full vulnerability testing is priced by the α-Tester menu, minus 10% as a α-Cloud client.', price: '$100' },
-    ],
-    note: 'The add-on catalog rolls out with launch (Phase 2).',
+  "en": {
+    "h": "On request",
+    "lead": "Checks you run when you decide, and Enterprise.",
+    "addons": [
+      {
+        "name": "Server audit",
+        "desc": "α-Tester checks on a working node",
+        "price": "$105 one-off"
+      },
+      {
+        "name": "Vulnerability test",
+        "desc": "α-Tester checks on a working node",
+        "price": "$525 one-off"
+      },
+      {
+        "name": "Full package",
+        "desc": "α-Tester checks on a working node",
+        "price": "$1,715 one-off"
+      },
+      {
+        "name": "Audit storage, 12 months",
+        "desc": "",
+        "price": "$1 /node/mo"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "Our module inside your perimeter.",
+        "price": "by contract"
+      }
+    ]
   },
-  ru: {
-    h: 'Дополнения (add-on)',
-    lead: 'Масштабируйте любой тариф по выбору — платите только за реально нужную ёмкость.',
-    addons: [
-      { name: '+1 сервер мониторинга', desc: 'Ещё один сервер в режиме мониторинга — алерты и советы, без автоматических изменений.', price: '$20 /мес' },
-      { name: '+1 автоматизированный сервер', desc: 'Ещё один полностью автоматизированный сервер — аудит, фиксы и активная реакция ITDR; даёт +2 квоты кибер-атак/мес.', price: '$350 /мес' },
-      { name: "Пакет часов α-Coder", desc: "50 часов ИИ-разработки в α-Coder, действует 45 дней; −10% на платных тарифах Cloud.", price: '$25' },
-      { name: 'Доп. отражение кибер-атаки', desc: 'Сверх включённой квоты — 2 на 1 автомат-сервер в месяц.', price: '$500 за раз' },
-      { name: 'Разовый аудит и фикс', desc: 'Разовый аудит состояния сервера и устранение найденного, для режима мониторинга (на автомате это идёт постоянно). Полное тестирование на уязвимости считается по расценкам α-Tester, за вычетом 10% как клиенту α-Cloud.', price: '$100' },
-    ],
-    note: 'Каталог дополнений выкатывается с запуском (Phase 2).',
+  "ru": {
+    "h": "По заказу",
+    "lead": "Проверки, которые вы запускаете, когда решите, и Enterprise.",
+    "addons": [
+      {
+        "name": "Аудит сервера",
+        "desc": "Проверки α-Tester на рабочем ноде",
+        "price": "$105 разово"
+      },
+      {
+        "name": "Тест на уязвимости",
+        "desc": "Проверки α-Tester на рабочем ноде",
+        "price": "$525 разово"
+      },
+      {
+        "name": "Полный пакет",
+        "desc": "Проверки α-Tester на рабочем ноде",
+        "price": "$1,715 разово"
+      },
+      {
+        "name": "Хранение аудита, 12 месяцев",
+        "desc": "",
+        "price": "$1 /нод/мес"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "Наш модуль внутри вашего периметра.",
+        "price": "по договору"
+      }
+    ]
   },
-  zh: {
-    h: '加購項目',
-    lead: '依需求彈性擴充任一方案——只為您實際使用的額外容量付費。',
-    addons: [
-      { name: '+1 台監控伺服器', desc: '再增加一台監控模式伺服器——告警與建議，不做自動變更。', price: '$20 /月' },
-      { name: '+1 台自動伺服器', desc: '再增加一台全自動伺服器——稽核、修復與 ITDR 主動回應；額外提供 2 次/月網路攻擊防禦。', price: '$350 /月' },
-      { name: "α-Coder 時數方案", desc: "α-Coder 50 小時 AI 開發時數，有效期 45 天；Cloud 付費方案享 10% 折扣。", price: '$25' },
-      { name: '額外網路攻擊防禦', desc: '超出內含額度——每台自動伺服器每月 2 次——之後。', price: '每次 $500' },
-      { name: '一次性稽核與修復', desc: '針對監控模式伺服器，一次性稽核其狀態並修復所發現的問題（自動化伺服器則持續進行）。完整的漏洞測試依 α-Tester 價目計算，作為 α-Cloud 客戶可享 10% 折扣。', price: '$100' },
-    ],
-    note: '加購目錄將隨正式發布推出（第二階段）。',
+  "zh": {
+    "h": "依訂單",
+    "lead": "由您決定何時執行的檢查，以及 Enterprise。",
+    "addons": [
+      {
+        "name": "伺服器稽核",
+        "desc": "在運行節點上的 α-Tester 檢查",
+        "price": "$105 一次性"
+      },
+      {
+        "name": "漏洞測試",
+        "desc": "在運行節點上的 α-Tester 檢查",
+        "price": "$525 一次性"
+      },
+      {
+        "name": "完整套餐",
+        "desc": "在運行節點上的 α-Tester 檢查",
+        "price": "$1,715 一次性"
+      },
+      {
+        "name": "稽核資料保存 12 個月",
+        "desc": "",
+        "price": "$1 /節點/月"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "我們的模組部署在您的內部網路邊界之內。",
+        "price": "依合約"
+      }
+    ]
   },
-  fr: {
-    h: 'Modules complémentaires',
-    lead: "Faites évoluer n'importe quel forfait à la carte — ne payez que pour la capacité supplémentaire que vous utilisez réellement.",
-    addons: [
-      { name: '+1 serveur de supervision', desc: "Un serveur supplémentaire en mode supervision — alertes et recommandations, sans modification automatisée.", price: '$20 /mois' },
-      { name: '+1 serveur automatisé', desc: "Un serveur entièrement automatisé de plus — audit, correctifs et réponse active ITDR ; ajoute 2 réponses aux cyberattaques/mois.", price: '$350 /mois' },
-      { name: "Pack d'heures α-Coder", desc: "50 heures de développement IA dans α-Coder, valables 45 jours ; −10 % sur les forfaits Cloud payants.", price: '$25' },
-      { name: 'Réponse à cyberattaque supplémentaire', desc: "Au-delà du quota inclus de 2 par serveur automatisé / mois.", price: "$500 l'unité" },
-      { name: 'Audit et correction ponctuels', desc: "Un audit ponctuel de l'état du serveur et la correction des problèmes détectés, pour les serveurs en mode supervision (les serveurs automatisés en bénéficient en continu). Les tests de vulnérabilité complets sont facturés selon le tarif α-Tester, moins 10 % en tant que client α-Cloud.", price: '$100' },
-    ],
-    note: 'Le catalogue de modules complémentaires sera déployé au lancement (Phase 2).',
+  "fr": {
+    "h": "Sur commande",
+    "lead": "Des vérifications que vous lancez quand vous le décidez, et Enterprise.",
+    "addons": [
+      {
+        "name": "Audit du serveur",
+        "desc": "Vérifications α-Tester sur un nœud en production",
+        "price": "$105 unique"
+      },
+      {
+        "name": "Test de vulnérabilités",
+        "desc": "Vérifications α-Tester sur un nœud en production",
+        "price": "$525 unique"
+      },
+      {
+        "name": "Pack complet",
+        "desc": "Vérifications α-Tester sur un nœud en production",
+        "price": "$1,715 unique"
+      },
+      {
+        "name": "Conservation de l'audit, 12 mois",
+        "desc": "",
+        "price": "$1 /nœud/mois"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "Notre module à l'intérieur de votre périmètre.",
+        "price": "sur contrat"
+      }
+    ]
   },
-  de: {
-    h: 'Add-ons',
-    lead: 'Erweitern Sie jeden Plan nach Bedarf — zahlen Sie nur für die zusätzliche Kapazität, die Sie tatsächlich nutzen.',
-    addons: [
-      { name: '+1 Monitoring-Server', desc: 'Ein weiterer Server im Monitoring-Modus — Warnungen und Empfehlungen, keine automatisierten Änderungen.', price: '$20 /Monat' },
-      { name: '+1 automatisierter Server', desc: 'Ein weiterer vollautomatisierter Server — Audit, Fixes und aktive ITDR-Reaktion; fügt 2 Cyberangriff-Reaktionen/Monat hinzu.', price: '$350 /Monat' },
-      { name: "α-Coder-Stundenpaket", desc: "50 Stunden KI-Entwicklung in α-Coder, 45 Tage gültig; −10 % bei kostenpflichtigen Cloud-Plänen.", price: '$25' },
-      { name: 'Zusätzliche Cyberangriff-Reaktion', desc: 'Über das enthaltene Kontingent von 2 pro automatisiertem Server / Monat hinaus.', price: '$500 pro Stück' },
-      { name: 'Einmaliges Audit & Fix', desc: 'Ein einmaliges Audit des Serverzustands und die Behebung der gefundenen Probleme, für Server im Monitoring-Modus (automatisierte Server erhalten dies fortlaufend). Vollständige Schwachstellentests werden nach dem α-Tester-Menü berechnet, abzüglich 10 % als Guardian-Cloud-Kunde.', price: '$100' },
-    ],
-    note: 'Der Add-on-Katalog wird mit dem Launch eingeführt (Phase 2).',
+  "de": {
+    "h": "Auf Bestellung",
+    "lead": "Prüfungen, die Sie starten, wann Sie wollen — und Enterprise.",
+    "addons": [
+      {
+        "name": "Server-Audit",
+        "desc": "α-Tester-Prüfungen auf einem laufenden Node",
+        "price": "$105 einmalig"
+      },
+      {
+        "name": "Schwachstellentest",
+        "desc": "α-Tester-Prüfungen auf einem laufenden Node",
+        "price": "$525 einmalig"
+      },
+      {
+        "name": "Komplettpaket",
+        "desc": "α-Tester-Prüfungen auf einem laufenden Node",
+        "price": "$1,715 einmalig"
+      },
+      {
+        "name": "Audit-Aufbewahrung, 12 Monate",
+        "desc": "",
+        "price": "$1 /Node/Monat"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "Unser Modul innerhalb Ihres Perimeters.",
+        "price": "nach Vertrag"
+      }
+    ]
   },
-  es: {
-    h: 'Complementos',
-    lead: 'Escale cualquier plan a la carta — pague solo por la capacidad adicional que realmente utilice.',
-    addons: [
-      { name: '+1 servidor de monitoreo', desc: 'Otro servidor en modo monitoreo — alertas y recomendaciones, sin cambios automatizados.', price: '$20 /mes' },
-      { name: '+1 servidor automatizado', desc: 'Otro servidor totalmente automatizado — auditoría, correcciones y respuesta activa ITDR; añade 2 respuestas a ciberataques/mes.', price: '$350 /mes' },
-      { name: "Paquete de horas de α-Coder", desc: "50 horas de desarrollo con IA en α-Coder, válidas 45 días; −10 % en los planes Cloud de pago.", price: '$25' },
-      { name: 'Respuesta adicional a ciberataque', desc: 'Más allá de la cuota incluida de 2 por servidor automatizado / mes.', price: '$500 cada una' },
-      { name: 'Auditoría y corrección puntual', desc: 'Una auditoría puntual del estado del servidor y la corrección de lo que se encuentre, para servidores en modo monitoreo (los servidores automatizados lo reciben de forma continua). Las pruebas completas de vulnerabilidades se cobran según el menú de α-Tester, menos un 10 % como cliente de α-Cloud.', price: '$100' },
-    ],
-    note: 'El catálogo de complementos se lanzará con el lanzamiento (Fase 2).',
+  "es": {
+    "h": "Por encargo",
+    "lead": "Comprobaciones que usted lanza cuando decide, y Enterprise.",
+    "addons": [
+      {
+        "name": "Auditoría del servidor",
+        "desc": "Comprobaciones de α-Tester en un nodo en producción",
+        "price": "$105 único"
+      },
+      {
+        "name": "Prueba de vulnerabilidades",
+        "desc": "Comprobaciones de α-Tester en un nodo en producción",
+        "price": "$525 único"
+      },
+      {
+        "name": "Paquete completo",
+        "desc": "Comprobaciones de α-Tester en un nodo en producción",
+        "price": "$1,715 único"
+      },
+      {
+        "name": "Conservación de la auditoría, 12 meses",
+        "desc": "",
+        "price": "$1 /nodo/mes"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "Nuestro módulo dentro de su perímetro.",
+        "price": "por contrato"
+      }
+    ]
   },
-  it: {
-    h: 'Componenti aggiuntivi',
-    lead: 'Amplia qualsiasi piano a la carte — paghi solo per la capacità extra che utilizzi davvero.',
-    addons: [
-      { name: '+1 server di monitoraggio', desc: 'Un altro server in modalità monitoraggio — avvisi e consigli, senza modifiche automatizzate.', price: '$20 /mese' },
-      { name: '+1 server automatizzato', desc: 'Un altro server completamente automatizzato — audit, correzioni e risposta attiva ITDR; aggiunge 2 risposte agli attacchi informatici/mese.', price: '$350 /mese' },
-      { name: "Pacchetto ore α-Coder", desc: "50 ore di sviluppo con IA in α-Coder, valide 45 giorni; −10% sui piani Cloud a pagamento.", price: '$25' },
-      { name: 'Risposta extra a un attacco informatico', desc: 'Oltre alla quota inclusa di 2 per server automatizzato / mese.', price: '$500 cadauna' },
-      { name: 'Audit e correzione una tantum', desc: 'Un audit una tantum dello stato del server e la correzione di quanto rilevato, per i server in modalità monitoraggio (i server automatizzati lo ricevono in continuo). I test di vulnerabilità completi sono tariffati secondo il listino α-Tester, meno il 10% come cliente α-Cloud.', price: '$100' },
-    ],
-    note: 'Il catalogo dei componenti aggiuntivi verrà pubblicato al lancio (Fase 2).',
+  "it": {
+    "h": "Su ordinazione",
+    "lead": "Verifiche che avviate quando decidete voi, ed Enterprise.",
+    "addons": [
+      {
+        "name": "Audit del server",
+        "desc": "Verifiche α-Tester su un nodo in produzione",
+        "price": "$105 una tantum"
+      },
+      {
+        "name": "Test di vulnerabilità",
+        "desc": "Verifiche α-Tester su un nodo in produzione",
+        "price": "$525 una tantum"
+      },
+      {
+        "name": "Pacchetto completo",
+        "desc": "Verifiche α-Tester su un nodo in produzione",
+        "price": "$1,715 una tantum"
+      },
+      {
+        "name": "Conservazione dell'audit, 12 mesi",
+        "desc": "",
+        "price": "$1 /nodo/mese"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "Il nostro modulo all'interno del vostro perimetro.",
+        "price": "a contratto"
+      }
+    ]
   },
-  ja: {
-    h: 'アドオン',
-    lead: 'どのプランでもアラカルトで拡張可能 — 実際に使用する追加容量分のみ料金が発生します。',
-    addons: [
-      { name: '+1 監視サーバー', desc: 'もう1台のサーバーを監視モードで追加 — アラートとアドバイスのみ、自動変更は行いません。', price: '$20 /月' },
-      { name: '+1 自動化サーバー', desc: 'もう1台の完全自動化サーバー — 監査、修正、ITDRによる能動的対応。サイバー攻撃対応を月2件追加。', price: '$350 /月' },
-      { name: "α-Coder 時間パック", desc: "α-Coder での AI 開発 50 時間、有効期間 45 日。有料 Cloud プランは 10% 割引。", price: '$25' },
-      { name: '追加のサイバー攻撃対応', desc: '自動化サーバー1台あたり月2件の含有クォータを超えた分。', price: '$500 / 件' },
-      { name: '単発の監査と修正', desc: '監視モードのサーバーに対する単発の状態監査と、発見事項の是正（自動化サーバーには継続的に提供されます）。完全な脆弱性テストはα-Testerのメニューに基づき、α-Cloudのお客様は10%割引となります。', price: '$100' },
-    ],
-    note: 'アドオンカタログはローンチ（フェーズ2）で公開されます。',
+  "ja": {
+    "h": "オーダー対応",
+    "lead": "お客様の判断で実施するチェックと、Enterprise です。",
+    "addons": [
+      {
+        "name": "サーバー監査",
+        "desc": "稼働ノードでの α-Tester チェック",
+        "price": "$105 1回のみ"
+      },
+      {
+        "name": "脆弱性テスト",
+        "desc": "稼働ノードでの α-Tester チェック",
+        "price": "$525 1回のみ"
+      },
+      {
+        "name": "フルパッケージ",
+        "desc": "稼働ノードでの α-Tester チェック",
+        "price": "$1,715 1回のみ"
+      },
+      {
+        "name": "監査の保管（12か月）",
+        "desc": "",
+        "price": "$1 /ノード/月"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "当社のモジュールをお客様の境界内に設置します。",
+        "price": "契約による"
+      }
+    ]
   },
-  uk: {
-    h: 'Додаткові опції',
-    lead: 'Масштабуйте будь-який тариф на власний розсуд — платіть лише за додаткову ємність, яку реально використовуєте.',
-    addons: [
-      { name: '+1 сервер моніторингу', desc: 'Ще один сервер у режимі моніторингу — сповіщення та рекомендації, без автоматичних змін.', price: '$20 /міс' },
-      { name: '+1 автоматизований сервер', desc: 'Ще один повністю автоматизований сервер — аудит, виправлення та активна реакція ITDR; додає 2 реагування на кібератаки/міс.', price: '$350 /міс' },
-      { name: "Пакет годин α-Coder", desc: "50 годин ШІ-розробки в α-Coder, діє 45 днів; −10% на платних тарифах Cloud.", price: '$25' },
-      { name: 'Додаткове реагування на кібератаку', desc: 'Понад включену квоту — 2 на автоматизований сервер на місяць.', price: '$500 за раз' },
-      { name: 'Разовий аудит і виправлення', desc: 'Разовий аудит стану сервера та усунення знайденого, для серверів у режимі моніторингу (автоматизовані сервери отримують це постійно). Повне тестування на вразливості тарифікується за прайсом α-Tester, мінус 10% як клієнту α-Cloud.', price: '$100' },
-    ],
-    note: 'Каталог додаткових опцій запускається разом із запуском (Фаза 2).',
+  "uk": {
+    "h": "За замовленням",
+    "lead": "Перевірки, які ви запускаєте, коли вирішите, та Enterprise.",
+    "addons": [
+      {
+        "name": "Аудит сервера",
+        "desc": "Перевірки α-Tester на робочому ноді",
+        "price": "$105 разово"
+      },
+      {
+        "name": "Тест на вразливості",
+        "desc": "Перевірки α-Tester на робочому ноді",
+        "price": "$525 разово"
+      },
+      {
+        "name": "Повний пакет",
+        "desc": "Перевірки α-Tester на робочому ноді",
+        "price": "$1,715 разово"
+      },
+      {
+        "name": "Зберігання аудиту, 12 місяців",
+        "desc": "",
+        "price": "$1 /нод/міс"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "Наш модуль усередині вашого периметра.",
+        "price": "за договором"
+      }
+    ]
   },
-  sr: {
-    h: 'Dodaci',
-    lead: 'Proširite bilo koji plan po meri — platite samo za dodatni kapacitet koji zaista koristite.',
-    addons: [
-      { name: '+1 server za nadzor', desc: 'Još jedan server u režimu nadzora — upozorenja i preporuke, bez automatizovanih izmena.', price: '$20 /mes' },
-      { name: '+1 automatizovani server', desc: 'Još jedan potpuno automatizovani server — revizija, ispravke i aktivan ITDR odgovor; dodaje 2 odgovora na sajber napade/mes.', price: '$350 /mes' },
-      { name: "α-Coder paket sati", desc: "50 sati AI razvoja u α-Coder-u, važi 45 dana; −10% na plaćenim Cloud planovima.", price: '$25' },
-      { name: 'Dodatni odgovor na sajber napad', desc: 'Preko uključene kvote od 2 po automatizovanom serveru mesečno.', price: '$500 po komadu' },
-      { name: 'Jednokratna revizija i ispravka', desc: 'Jednokratna revizija stanja servera i otklanjanje uočenih problema, za servere u režimu nadzora (automatizovani serveri ovo dobijaju kontinuirano). Kompletno testiranje ranjivosti se naplaćuje po cenovniku α-Tester, umanjeno za 10% kao klijentu α-Cloud.', price: '$100' },
-    ],
-    note: 'Katalog dodataka se pokreće sa lansiranjem (Faza 2).',
+  "sr": {
+    "h": "Po porudžbini",
+    "lead": "Provere koje pokrećete kada odlučite, i Enterprise.",
+    "addons": [
+      {
+        "name": "Revizija servera",
+        "desc": "α-Tester provere na radnom nodu",
+        "price": "$105 jednokratno"
+      },
+      {
+        "name": "Test ranjivosti",
+        "desc": "α-Tester provere na radnom nodu",
+        "price": "$525 jednokratno"
+      },
+      {
+        "name": "Kompletan paket",
+        "desc": "α-Tester provere na radnom nodu",
+        "price": "$1,715 jednokratno"
+      },
+      {
+        "name": "Čuvanje revizije, 12 meseci",
+        "desc": "",
+        "price": "$1 /nod/mes"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "Naš modul unutar vašeg perimetra.",
+        "price": "po ugovoru"
+      }
+    ]
   },
-  pt: {
-    h: 'Complementos',
-    lead: 'Amplie qualquer plano à la carte — pague apenas pela capacidade extra que realmente utilizar.',
-    addons: [
-      { name: '+1 servidor de monitoramento', desc: 'Mais um servidor em modo de monitoramento — alertas e recomendações, sem alterações automatizadas.', price: '$20 /mês' },
-      { name: '+1 servidor automatizado', desc: 'Mais um servidor totalmente automatizado — auditoria, correções e resposta ativa do ITDR; adiciona 2 respostas a ciberataques/mês.', price: '$350 /mês' },
-      { name: "Pacote de horas α-Coder", desc: "50 horas de desenvolvimento com IA no α-Coder, válidas por 45 dias; −10% nos planos Cloud pagos.", price: '$25' },
-      { name: 'Resposta extra a ciberataque', desc: 'Além da cota incluída de 2 por servidor automatizado / mês.', price: '$500 cada' },
-      { name: 'Auditoria e correção pontual', desc: 'Uma auditoria pontual do estado do servidor e a correção do que for encontrado, para servidores em modo de monitoramento (servidores automatizados recebem isso continuamente). Testes completos de vulnerabilidade são cobrados conforme a tabela do α-Tester, menos 10% como cliente α-Cloud.', price: '$100' },
-    ],
-    note: 'O catálogo de complementos será lançado com o lançamento (Fase 2).',
+  "pt": {
+    "h": "Sob encomenda",
+    "lead": "Verificações que você executa quando decidir, e o Enterprise.",
+    "addons": [
+      {
+        "name": "Auditoria do servidor",
+        "desc": "Verificações do α-Tester em um nó em produção",
+        "price": "$105 único"
+      },
+      {
+        "name": "Teste de vulnerabilidades",
+        "desc": "Verificações do α-Tester em um nó em produção",
+        "price": "$525 único"
+      },
+      {
+        "name": "Pacote completo",
+        "desc": "Verificações do α-Tester em um nó em produção",
+        "price": "$1,715 único"
+      },
+      {
+        "name": "Armazenamento da auditoria, 12 meses",
+        "desc": "",
+        "price": "$1 /nó/mês"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "Nosso módulo dentro do seu perímetro.",
+        "price": "por contrato"
+      }
+    ]
   },
-  hi: {
-    h: 'ऐड-ऑन',
-    lead: 'किसी भी योजना को अपनी ज़रूरत के अनुसार बढ़ाएँ — केवल उतनी अतिरिक्त क्षमता के लिए भुगतान करें जितनी आप वास्तव में उपयोग करते हैं।',
-    addons: [
-      { name: '+1 मॉनिटरिंग सर्वर', desc: 'मॉनिटरिंग मोड में एक और सर्वर — अलर्ट और सलाह, बिना किसी स्वचालित बदलाव के।', price: '$20 /माह' },
-      { name: '+1 स्वचालित सर्वर', desc: 'एक और पूर्णतः स्वचालित सर्वर — ऑडिट, फिक्स और सक्रिय ITDR प्रतिक्रिया; प्रति माह 2 साइबर-अटैक रिस्पॉन्स जोड़ता है।', price: '$350 /माह' },
-      { name: "α-Coder घंटे पैक", desc: "α-Coder में 50 घंटे AI डेवलपमेंट, 45 दिन तक मान्य; भुगतान वाले Cloud प्लान पर 10% छूट।", price: '$25' },
-      { name: 'अतिरिक्त साइबर-अटैक प्रतिक्रिया', desc: 'प्रति स्वचालित सर्वर / माह शामिल 2 कोटा से अधिक।', price: '$500 प्रत्येक' },
-      { name: 'एक बार का ऑडिट और फिक्स', desc: 'मॉनिटरिंग-मोड सर्वरों के लिए सर्वर की स्थिति का एक बार का ऑडिट और पाई गई समस्याओं का समाधान (स्वचालित सर्वरों को यह निरंतर मिलता है)। पूर्ण भेद्यता परीक्षण α-Tester मेनू के अनुसार, α-Cloud ग्राहक के रूप में 10% छूट के साथ, चार्ज किया जाता है।', price: '$100' },
-    ],
-    note: 'ऐड-ऑन कैटलॉग लॉन्च (फेज़ 2) के साथ उपलब्ध होगा।',
+  "hi": {
+    "h": "ऑर्डर पर",
+    "lead": "जाँचें जो आप अपने निर्णय पर चलाते हैं, और Enterprise।",
+    "addons": [
+      {
+        "name": "सर्वर ऑडिट",
+        "desc": "चालू नोड पर α-Tester जाँचें",
+        "price": "$105 एक बार"
+      },
+      {
+        "name": "भेद्यता परीक्षण",
+        "desc": "चालू नोड पर α-Tester जाँचें",
+        "price": "$525 एक बार"
+      },
+      {
+        "name": "पूर्ण पैकेज",
+        "desc": "चालू नोड पर α-Tester जाँचें",
+        "price": "$1,715 एक बार"
+      },
+      {
+        "name": "ऑडिट का भंडारण, 12 माह",
+        "desc": "",
+        "price": "$1 /नोड/माह"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "हमारा मॉड्यूल आपके परिधि के भीतर।",
+        "price": "अनुबंध के अनुसार"
+      }
+    ]
   },
-  tr: {
-    h: 'Eklentiler',
-    lead: 'Herhangi bir planı ihtiyacınıza göre genişletin — yalnızca gerçekten kullandığınız ek kapasite için ödeme yapın.',
-    addons: [
-      { name: '+1 izleme sunucusu', desc: 'İzleme modunda bir sunucu daha — uyarılar ve öneriler, otomatik değişiklik yok.', price: '$20 /ay' },
-      { name: '+1 otomatik sunucu', desc: 'Tamamen otomatik bir sunucu daha — denetim, düzeltmeler ve aktif ITDR yanıtı; ayda 2 siber saldırı yanıtı ekler.', price: '$350 /ay' },
-      { name: "α-Coder saat paketi", desc: "α-Coder'da 50 saat yapay zekâ ile geliştirme, 45 gün geçerli; ücretli Cloud planlarında %10 indirim.", price: '$25' },
-      { name: 'Ek siber saldırı yanıtı', desc: 'Otomatik sunucu başına ayda dahil olan 2 kotanın ötesinde.', price: '$500 / adet' },
-      { name: 'Tek seferlik denetim ve düzeltme', desc: 'İzleme modundaki sunucular için sunucu durumunun tek seferlik denetimi ve tespit edilenlerin giderilmesi (otomatik sunucularda bu sürekli sağlanır). Tam güvenlik açığı testi, α-Cloud müşterisi olarak %10 indirimle α-Tester fiyat listesine göre ücretlendirilir.', price: '$100' },
-    ],
-    note: 'Eklenti kataloğu lansmanla (Faz 2) birlikte kullanıma sunulacak.',
+  "tr": {
+    "h": "Sipariş üzerine",
+    "lead": "Siz karar verdiğinizde çalıştırdığınız kontroller ve Enterprise.",
+    "addons": [
+      {
+        "name": "Sunucu denetimi",
+        "desc": "Çalışan düğümde α-Tester kontrolleri",
+        "price": "$105 tek seferlik"
+      },
+      {
+        "name": "Güvenlik açığı testi",
+        "desc": "Çalışan düğümde α-Tester kontrolleri",
+        "price": "$525 tek seferlik"
+      },
+      {
+        "name": "Tam paket",
+        "desc": "Çalışan düğümde α-Tester kontrolleri",
+        "price": "$1,715 tek seferlik"
+      },
+      {
+        "name": "Denetim saklama, 12 ay",
+        "desc": "",
+        "price": "$1 /düğüm/ay"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "Modülümüz sizin çevrenizin içinde.",
+        "price": "sözleşmeyle"
+      }
+    ]
   },
-  ar: {
-    h: 'الإضافات',
-    lead: 'وسّع أي خطة حسب الطلب — وادفع فقط مقابل السعة الإضافية التي تستخدمها فعليًا.',
-    addons: [
-      { name: '+1 خادم مراقبة', desc: 'خادم إضافي في وضع المراقبة — تنبيهات وتوصيات، دون أي تغييرات آلية.', price: '$20 /شهريًا' },
-      { name: '+1 خادم آلي', desc: 'خادم آخر آلي بالكامل — تدقيق وإصلاحات واستجابة نشطة من ITDR؛ يضيف استجابتين لهجمات سيبرانية شهريًا.', price: '$350 /شهريًا' },
-      { name: "باقة ساعات α-Coder", desc: "50 ساعة تطوير بالذكاء الاصطناعي في α-Coder، صالحة لمدة 45 يومًا؛ خصم 10% على خطط Cloud المدفوعة.", price: '$25' },
-      { name: 'استجابة إضافية لهجوم سيبراني', desc: 'زيادة عن الحصة المشمولة البالغة 2 لكل خادم آلي / شهريًا.', price: '$500 لكل استجابة' },
-      { name: 'تدقيق وإصلاح لمرة واحدة', desc: 'تدقيق لمرة واحدة لحالة الخادم وإصلاح ما يتم اكتشافه، للخوادم في وضع المراقبة (الخوادم الآلية تحصل على ذلك بشكل مستمر). يُحتسب اختبار الثغرات الكامل وفق قائمة أسعار α-Tester، مع خصم 10% كعميل لدى α-Cloud.', price: '$100' },
-    ],
-    note: 'سيتم إطلاق كتالوج الإضافات مع الإطلاق (المرحلة 2).',
+  "ar": {
+    "h": "حسب الطلب",
+    "lead": "فحوص تشغّلها متى شئت، وEnterprise.",
+    "addons": [
+      {
+        "name": "تدقيق الخادم",
+        "desc": "فحوص α-Tester على عقدة عاملة",
+        "price": "$105 مرة واحدة"
+      },
+      {
+        "name": "اختبار الثغرات",
+        "desc": "فحوص α-Tester على عقدة عاملة",
+        "price": "$525 مرة واحدة"
+      },
+      {
+        "name": "الحزمة الكاملة",
+        "desc": "فحوص α-Tester على عقدة عاملة",
+        "price": "$1,715 مرة واحدة"
+      },
+      {
+        "name": "تخزين التدقيق، 12 شهرًا",
+        "desc": "",
+        "price": "$1 /عقدة/شهر"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "وحدتنا داخل محيطك.",
+        "price": "بموجب عقد"
+      }
+    ]
   },
-  el: {
-    h: 'Πρόσθετα',
-    lead: "Επεκτείνετε οποιοδήποτε πλάνο κατ' επιλογήν — πληρώνετε μόνο για την επιπλέον χωρητικότητα που πραγματικά χρησιμοποιείτε.",
-    addons: [
-      { name: '+1 διακομιστής παρακολούθησης', desc: 'Ένας ακόμη διακομιστής σε λειτουργία παρακολούθησης — ειδοποιήσεις και συστάσεις, χωρίς αυτοματοποιημένες αλλαγές.', price: '$20 /μήνα' },
-      { name: '+1 αυτοματοποιημένος διακομιστής', desc: 'Ένας ακόμη πλήρως αυτοματοποιημένος διακομιστής — έλεγχος, διορθώσεις και ενεργή απόκριση ITDR· προσθέτει 2 αποκρίσεις σε κυβερνοεπιθέσεις/μήνα.', price: '$350 /μήνα' },
-      { name: "Πακέτο ωρών α-Coder", desc: "50 ώρες ανάπτυξης με ΤΝ στο α-Coder, ισχύει 45 ημέρες· −10% στα επί πληρωμή πλάνα Cloud.", price: '$25' },
-      { name: 'Επιπλέον απόκριση σε κυβερνοεπίθεση', desc: 'Πέρα από την περιλαμβανόμενη ποσόστωση των 2 ανά αυτοματοποιημένο διακομιστή / μήνα.', price: '$500 ανά περίπτωση' },
-      { name: 'Εφάπαξ έλεγχος & διόρθωση', desc: 'Ένας εφάπαξ έλεγχος της κατάστασης του διακομιστή και διόρθωση των ευρημάτων, για διακομιστές σε λειτουργία παρακολούθησης (οι αυτοματοποιημένοι διακομιστές το λαμβάνουν συνεχώς). Ο πλήρης έλεγχος τρωτότητας χρεώνεται βάσει του τιμοκαταλόγου α-Tester, μείον 10% ως πελάτης α-Cloud.', price: '$100' },
-    ],
-    note: 'Ο κατάλογος πρόσθετων θα κυκλοφορήσει με την κυκλοφορία (Φάση 2).',
-  },
+  "el": {
+    "h": "Κατόπιν παραγγελίας",
+    "lead": "Έλεγχοι που εκτελείτε όταν αποφασίσετε, και Enterprise.",
+    "addons": [
+      {
+        "name": "Έλεγχος διακομιστή",
+        "desc": "Έλεγχοι α-Tester σε λειτουργικό κόμβο",
+        "price": "$105 εφάπαξ"
+      },
+      {
+        "name": "Έλεγχος ευπαθειών",
+        "desc": "Έλεγχοι α-Tester σε λειτουργικό κόμβο",
+        "price": "$525 εφάπαξ"
+      },
+      {
+        "name": "Πλήρες πακέτο",
+        "desc": "Έλεγχοι α-Tester σε λειτουργικό κόμβο",
+        "price": "$1,715 εφάπαξ"
+      },
+      {
+        "name": "Αποθήκευση ελέγχου, 12 μήνες",
+        "desc": "",
+        "price": "$1 /κόμβο/μήνα"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "Η μονάδα μας εντός της περιμέτρου σας.",
+        "price": "βάσει σύμβασης"
+      }
+    ]
+  }
 };
 
 export default function BillingAddons() {
@@ -200,16 +486,15 @@ export default function BillingAddons() {
 
         <div className="grid gap-3 md:grid-cols-2">
           {d.addons.map((a) => (
-            <div key={a.name} className="rounded-xl border border-white/10 bg-white/5 px-5 py-4">
-              <div className="flex items-baseline justify-between gap-3">
-                <span className="font-semibold text-white">{a.name}</span>
-                <span className="flex-none text-sm font-bold text-cyan-300">{a.price}</span>
+            <div key={a.name} className="min-w-0 rounded-xl border border-white/10 bg-white/5 px-4 py-4 sm:px-5">
+              <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+                <span className="min-w-0 break-words font-semibold text-white">{a.name}</span>
+                <span className="text-sm font-bold text-cyan-300">{a.price}</span>
               </div>
-              <p className="mt-1 text-sm text-white/55">{a.desc}</p>
+              {a.desc && <p className="mt-1 text-sm text-white/55">{a.desc}</p>}
             </div>
           ))}
         </div>
-        <p className="mt-4 text-sm text-white/45">{d.note}</p>
       </div>
     </section>
   );

@@ -9,8 +9,8 @@ const INTRO: Record<string, Intro> = {
   en: {
     sub: 'one platform, sized to your fleet',
     paras: [
-      'A per-server subscription with a hard billing gate: capacity is onboarded only when it is paid for, and every gate decision is written to your service history.',
-      'Five plans — from a single server to a data center. Every plan includes ITDR, SIEM and RAG; plans differ by how many servers you monitor and automate.',
+      "Pay per node, per month. Two modes — Monitoring and Automation — and three levels: Sysadmin, ITDR and Full.",
+      "Capacity is onboarded only when it is paid for, and every billing-gate decision is written to your service history.",
     ],
     trialLabel: 'Free trial',
     trial: 'After you register — 10 days free: 1 automated + 1 monitoring server to get to know the platform. When the trial ends, choose and connect your plan right in your dashboard.',
@@ -18,8 +18,8 @@ const INTRO: Record<string, Intro> = {
   ru: {
     sub: 'одна платформа под размер вашего парка',
     paras: [
-      'Подписка по числу серверов с жёстким billing-гейтом: мощность подключается только когда оплачена, и каждое решение гейта пишется в вашу Историю обслуживания.',
-      'Пять тарифов — от одного сервера до дата-центра. На каждом тарифе включены ITDR, SIEM и RAG; тарифы различаются числом серверов на мониторинге и автоматизации.',
+      "Оплата за нод в месяц. Два режима — мониторинг и автоматизация — и три уровня: Sysadmin, ITDR и Full.",
+      "Мощность подключается только когда оплачена, и каждое решение billing-гейта пишется в вашу Историю обслуживания.",
     ],
     trialLabel: 'Бесплатный период',
     trial: 'После регистрации — 10 дней бесплатно: 1 автоматизированный + 1 мониторинговый сервер, чтобы познакомиться с работой платформы. По окончании пробного периода выберите и подключите свой тариф прямо в своём дашборде.',
@@ -27,8 +27,8 @@ const INTRO: Record<string, Intro> = {
   zh: {
     sub: '一個平台，依您的規模量身而設',
     paras: [
-      '按伺服器數計費，並設有硬性計費閘門：唯有付費後才會接入相應容量，且每一次閘門決策都會寫入您的維運歷史。',
-      '五種方案——從單一伺服器到資料中心。每一種方案皆包含 ITDR、SIEM 與 RAG；方案之間的差異在於可監控與自動化的伺服器數量。',
+      "按節點按月計費。兩種模式——監控與自動化——三個等級：Sysadmin、ITDR 與 Full。",
+      "唯有付費後才會接入相應容量，且每一次計費閘門的決策都會寫入您的維運歷史。",
     ],
     trialLabel: '免費試用',
     trial: '註冊後——10 天免費：1 台自動 + 1 台監控伺服器，讓您熟悉平台運作。試用期結束後，直接在您的儀表板中選擇並開通方案。',
@@ -36,8 +36,8 @@ const INTRO: Record<string, Intro> = {
   fr: {
     sub: 'une plateforme, adaptée à votre parc',
     paras: [
-      'Un abonnement par serveur avec un billing gate strict : la capacité n\'est activée que si elle est payée, et chaque décision du gate est consignée dans votre historique de service.',
-      'Cinq plans — d\'un seul serveur à un data center entier. Chaque plan inclut ITDR, SIEM et RAG ; les plans diffèrent par le nombre de serveurs surveillés et automatisés.',
+      "Un prix par nœud et par mois. Deux modes — surveillance et automatisation — et trois niveaux : Sysadmin, ITDR et Full.",
+      "La capacité n'est activée que si elle est payée, et chaque décision du billing gate est consignée dans votre historique de service.",
     ],
     trialLabel: 'Essai gratuit',
     trial: 'Après inscription — 10 jours gratuits : 1 serveur automatisé + 1 serveur en surveillance pour découvrir la plateforme. À la fin de l\'essai, choisissez et activez votre plan directement depuis votre tableau de bord.',
@@ -45,8 +45,8 @@ const INTRO: Record<string, Intro> = {
   de: {
     sub: 'eine Plattform, passend zu Ihrer Flotte',
     paras: [
-      'Ein Abonnement pro Server mit einem strikten Billing-Gate: Kapazität wird nur freigeschaltet, wenn sie bezahlt ist, und jede Gate-Entscheidung wird in Ihrer Service-Historie protokolliert.',
-      'Fünf Pläne — von einem einzelnen Server bis zum Rechenzentrum. Jeder Plan enthält ITDR, SIEM und RAG; die Pläne unterscheiden sich in der Anzahl überwachter und automatisierter Server.',
+      "Preis pro Node und Monat. Zwei Modi — Monitoring und Automatisierung — und drei Stufen: Sysadmin, ITDR und Full.",
+      "Kapazität wird nur freigeschaltet, wenn sie bezahlt ist, und jede Entscheidung des Billing-Gates wird in Ihrer Service-Historie protokolliert.",
     ],
     trialLabel: 'Kostenlose Testphase',
     trial: 'Nach der Registrierung — 10 Tage kostenlos: 1 automatisierter + 1 überwachter Server, um die Plattform kennenzulernen. Nach Ablauf der Testphase wählen und aktivieren Sie Ihren Plan direkt im Dashboard.',
@@ -54,8 +54,8 @@ const INTRO: Record<string, Intro> = {
   es: {
     sub: 'una plataforma, a la medida de su flota',
     paras: [
-      'Una suscripción por servidor con un billing gate estricto: la capacidad solo se habilita cuando está pagada, y cada decisión del gate queda registrada en su historial de servicio.',
-      'Cinco planes — desde un único servidor hasta un centro de datos. Todos los planes incluyen ITDR, SIEM y RAG; los planes difieren en cuántos servidores monitoriza y automatiza.',
+      "Un precio por nodo y mes. Dos modos — monitorización y automatización — y tres niveles: Sysadmin, ITDR y Full.",
+      "La capacidad solo se habilita cuando está pagada, y cada decisión del billing gate queda registrada en su historial de servicio.",
     ],
     trialLabel: 'Prueba gratuita',
     trial: 'Tras registrarse — 10 días gratis: 1 servidor automatizado + 1 servidor en monitorización para conocer la plataforma. Al finalizar la prueba, elija y active su plan directamente desde su panel.',
@@ -63,8 +63,8 @@ const INTRO: Record<string, Intro> = {
   it: {
     sub: 'una piattaforma, su misura per la vostra flotta',
     paras: [
-      'Un abbonamento per server con un billing gate rigoroso: la capacità viene attivata solo se pagata, e ogni decisione del gate viene scritta nella cronologia del servizio.',
-      'Cinque piani — da un singolo server a un data center. Ogni piano include ITDR, SIEM e RAG; i piani differiscono per il numero di server monitorati e automatizzati.',
+      "Un prezzo per nodo e per mese. Due modalità — monitoraggio e automazione — e tre livelli: Sysadmin, ITDR e Full.",
+      "La capacità viene attivata solo se pagata, e ogni decisione del billing gate viene scritta nella cronologia del servizio.",
     ],
     trialLabel: 'Prova gratuita',
     trial: 'Dopo la registrazione — 10 giorni gratis: 1 server automatizzato + 1 server in monitoraggio per conoscere la piattaforma. Al termine della prova, scegliete e attivate il vostro piano direttamente dalla dashboard.',
@@ -72,8 +72,8 @@ const INTRO: Record<string, Intro> = {
   ja: {
     sub: '規模に合わせた1つのプラットフォーム',
     paras: [
-      'サーバー単位のサブスクリプションと厳格な課金ゲート——容量は支払われた分だけオンボードされ、すべてのゲート判断はサービス履歴に記録されます。',
-      '5つのプラン——単一サーバーからデータセンターまで。すべてのプランに ITDR、SIEM、RAG が含まれ、監視・自動化するサーバー台数で差別化されます。',
+      "料金はノードごとの月額です。2つのモード（監視と自動化）と3つのレベル（Sysadmin、ITDR、Full）があります。",
+      "容量は支払われた分だけオンボードされ、課金ゲートのすべての判断はサービス履歴に記録されます。",
     ],
     trialLabel: '無料トライアル',
     trial: '登録後——10日間無料：自動化サーバー1台＋監視サーバー1台でプラットフォームをお試しいただけます。トライアル終了後は、ダッシュボードから直接プランを選択・接続できます。',
@@ -81,8 +81,8 @@ const INTRO: Record<string, Intro> = {
   uk: {
     sub: 'одна платформа під розмір вашого парку',
     paras: [
-      'Підписка за кількістю серверів із жорстким billing-гейтом: потужність підключається лише коли оплачена, і кожне рішення гейта записується у вашу Історію обслуговування.',
-      'П\'ять тарифів — від одного сервера до дата-центру. У кожному тарифі включені ITDR, SIEM та RAG; тарифи різняться кількістю серверів на моніторингу та автоматизації.',
+      "Оплата за нод на місяць. Два режими — моніторинг і автоматизація — та три рівні: Sysadmin, ITDR і Full.",
+      "Потужність підключається лише коли оплачена, і кожне рішення billing-гейта записується у вашу Історію обслуговування.",
     ],
     trialLabel: 'Безкоштовний період',
     trial: 'Після реєстрації — 10 днів безкоштовно: 1 автоматизований + 1 моніторинговий сервер, щоб познайомитися з роботою платформи. Після завершення пробного періоду оберіть і підключіть свій тариф прямо у своєму дашборді.',
@@ -90,8 +90,8 @@ const INTRO: Record<string, Intro> = {
   sr: {
     sub: 'jedna platforma, prilagođena vašoj floti',
     paras: [
-      'Pretplata po serveru sa strogim billing gate-om: kapacitet se aktivira tek kada je plaćen, a svaka odluka gate-a se upisuje u vašu istoriju servisa.',
-      'Pet planova — od jednog servera do čitavog data centra. Svaki plan uključuje ITDR, SIEM i RAG; planovi se razlikuju po broju servera koje pratite i automatizujete.',
+      "Cena po nodu mesečno. Dva režima — monitoring i automatizacija — i tri nivoa: Sysadmin, ITDR i Full.",
+      "Kapacitet se aktivira tek kada je plaćen, a svaka odluka billing gate-a se upisuje u vašu istoriju servisa.",
     ],
     trialLabel: 'Besplatan probni period',
     trial: 'Nakon registracije — 10 dana besplatno: 1 automatizovan + 1 server u monitoringu da upoznate platformu. Kada probni period istekne, izaberite i povežite svoj plan direktno u dashboard-u.',
@@ -99,8 +99,8 @@ const INTRO: Record<string, Intro> = {
   pt: {
     sub: 'uma plataforma, dimensionada para sua frota',
     paras: [
-      'Uma assinatura por servidor com um billing gate rígido: a capacidade só é ativada quando está paga, e cada decisão do gate é registrada no seu histórico de serviço.',
-      'Cinco planos — de um único servidor a um data center. Todo plano inclui ITDR, SIEM e RAG; os planos diferem pelo número de servidores monitorados e automatizados.',
+      "Preço por nó, por mês. Dois modos — monitoramento e automação — e três níveis: Sysadmin, ITDR e Full.",
+      "A capacidade só é ativada quando está paga, e cada decisão do billing gate é registrada no seu histórico de serviço.",
     ],
     trialLabel: 'Teste gratuito',
     trial: 'Após o registro — 10 dias grátis: 1 servidor automatizado + 1 servidor em monitoramento para conhecer a plataforma. Ao final do teste, escolha e conecte seu plano diretamente no painel.',
@@ -108,8 +108,8 @@ const INTRO: Record<string, Intro> = {
   hi: {
     sub: 'एक प्लेटफ़ॉर्म, आपके फ़्लीट के अनुरूप',
     paras: [
-      'सख़्त बिलिंग गेट के साथ प्रति-सर्वर सब्सक्रिप्शन: क्षमता केवल भुगतान होने पर ही ऑनबोर्ड होती है, और हर गेट निर्णय आपके सर्विस इतिहास में दर्ज होता है।',
-      'पाँच योजनाएँ — एक सर्वर से लेकर पूरे डेटा सेंटर तक। हर योजना में ITDR, SIEM और RAG शामिल हैं; योजनाएँ मॉनिटर व ऑटोमेट किए गए सर्वरों की संख्या में भिन्न होती हैं।',
+      "कीमत प्रति नोड, प्रति माह। दो मोड — मॉनिटरिंग और ऑटोमेशन — और तीन स्तर: Sysadmin, ITDR और Full।",
+      "क्षमता केवल भुगतान होने पर ही ऑनबोर्ड होती है, और बिलिंग गेट का हर निर्णय आपके सर्विस इतिहास में दर्ज होता है।",
     ],
     trialLabel: 'मुफ़्त ट्रायल',
     trial: 'पंजीकरण के बाद — 10 दिन मुफ़्त: 1 ऑटोमेटेड + 1 मॉनिटरिंग सर्वर, प्लेटफ़ॉर्म को जानने के लिए। ट्रायल समाप्त होने पर, अपने डैशबोर्ड से सीधे अपनी योजना चुनें और जोड़ें।',
@@ -117,8 +117,8 @@ const INTRO: Record<string, Intro> = {
   tr: {
     sub: 'filonuzun boyutuna göre tek platform',
     paras: [
-      "Sıkı bir billing gate ile sunucu başına abonelik: kapasite yalnızca ödendiğinde etkinleştirilir ve her gate kararı hizmet geçmişinize yazılır.",
-      'Beş plan — tek bir sunucudan veri merkezine kadar. Her plan ITDR, SIEM ve RAG içerir; planlar izlenen ve otomatikleştirilen sunucu sayısına göre farklılaşır.',
+      "Düğüm başına, aylık fiyat. İki mod — izleme ve otomasyon — ve üç seviye: Sysadmin, ITDR ve Full.",
+      "Kapasite yalnızca ödendiğinde etkinleştirilir ve her billing gate kararı hizmet geçmişinize yazılır.",
     ],
     trialLabel: 'Ücretsiz deneme',
     trial: "Kayıttan sonra — 10 gün ücretsiz: platformu tanımak için 1 otomatik + 1 izleme sunucusu. Deneme süresi bitince, planınızı doğrudan panonuzdan seçip bağlayın.",
@@ -126,8 +126,8 @@ const INTRO: Record<string, Intro> = {
   ar: {
     sub: 'منصة واحدة، بحجم أسطولك',
     paras: [
-      'اشتراك لكل خادم مع بوابة فوترة صارمة: يتم تفعيل السعة فقط عند الدفع، ويتم تسجيل كل قرار للبوابة في سجل الخدمة الخاص بك.',
-      'خمس خطط — من خادم واحد إلى مركز بيانات كامل. تتضمن كل خطة ITDR وSIEM وRAG؛ تختلف الخطط في عدد الخوادم التي تراقبها وتؤتمتها.',
+      "السعر لكل عقدة في الشهر. وضعان — المراقبة والأتمتة — وثلاثة مستويات: Sysadmin وITDR وFull.",
+      "يتم تفعيل السعة فقط عند الدفع، ويُسجَّل كل قرار لبوابة الفوترة في سجل الخدمة الخاص بك.",
     ],
     trialLabel: 'تجربة مجانية',
     trial: 'بعد التسجيل — 10 أيام مجانية: خادم آلي واحد + خادم مراقبة واحد للتعرف على المنصة. عند انتهاء التجربة، اختر وصل خطتك مباشرة من لوحة التحكم.',
@@ -135,8 +135,8 @@ const INTRO: Record<string, Intro> = {
   el: {
     sub: 'μία πλατφόρμα, στο μέγεθος του στόλου σας',
     paras: [
-      'Συνδρομή ανά διακομιστή με αυστηρή πύλη χρέωσης: η χωρητικότητα ενεργοποιείται μόνο όταν πληρωθεί, και κάθε απόφαση της πύλης καταγράφεται στο ιστορικό υπηρεσίας σας.',
-      'Πέντε πλάνα — από έναν διακομιστή έως ολόκληρο data center. Κάθε πλάνο περιλαμβάνει ITDR, SIEM και RAG· τα πλάνα διαφέρουν στον αριθμό διακομιστών που παρακολουθείτε και αυτοματοποιείτε.',
+      "Τιμή ανά κόμβο, ανά μήνα. Δύο λειτουργίες — παρακολούθηση και αυτοματοποίηση — και τρία επίπεδα: Sysadmin, ITDR και Full.",
+      "Η χωρητικότητα ενεργοποιείται μόνο όταν πληρωθεί, και κάθε απόφαση της πύλης χρέωσης καταγράφεται στο ιστορικό υπηρεσίας σας.",
     ],
     trialLabel: 'Δωρεάν δοκιμή',
     trial: 'Μετά την εγγραφή — 10 ημέρες δωρεάν: 1 αυτοματοποιημένος + 1 διακομιστής παρακολούθησης για να γνωρίσετε την πλατφόρμα. Όταν λήξει η δοκιμή, επιλέξτε και συνδέστε το πλάνο σας απευθείας από τον πίνακα ελέγχου.',
