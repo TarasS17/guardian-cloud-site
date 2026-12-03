@@ -414,7 +414,7 @@ const MODULES: Module[] = [
           'The fleet of specialised models behind the platform — audit officer, ITDR officer, detection shields, cloud specialists, coding models and the doctrine embedder.',
         points: [
           'A model per job',
-          'Cloud specialists validated at 97% / 94% / 91%',
+          'Cloud specialists validated at 97% / 94% / 91% (early estimate)',
           'Data sent to model providers is limited to what the task needs',
         ],
       },
@@ -423,7 +423,7 @@ const MODULES: Module[] = [
           'Флот специализированных моделей за платформой — офицер аудита, офицер ITDR, щиты-детекторы, облачные специалисты, кодинг-модели и эмбеддер доктрины.',
         points: [
           'Своя модель под каждую задачу',
-          'Облачные специалисты с точностью 97% / 94% / 91%',
+          'Облачные специалисты с точностью 97% / 94% / 91% (ранняя оценка)',
           'Провайдерам моделей уходит только то, что нужно для задачи',
         ],
       },
@@ -432,7 +432,7 @@ const MODULES: Module[] = [
           '平台背後的專用模型艦隊——稽核安全官、ITDR 安全官、偵測護盾、雲端專家、編碼模型與知識庫嵌入模型。',
         points: [
           '每項任務專屬一個模型',
-          '雲端專家經驗證達 97%／94%／91%',
+          '雲端專家經驗證達 97%／94%／91%（初步評估）',
           '傳送給模型供應商的資料僅限於任務所需',
         ],
       },
@@ -441,7 +441,7 @@ const MODULES: Module[] = [
           'La flotte de modèles spécialisés derrière la plateforme — officier d\'audit, officier ITDR, boucliers de détection, spécialistes cloud, modèles de codage et l\'embedder de doctrine.',
         points: [
           'Un modèle par tâche',
-          'Spécialistes cloud validés à 97 % / 94 % / 91 %',
+          'Spécialistes cloud validés à 97 % / 94 % / 91 % (estimation préliminaire)',
           'Les données envoyées aux fournisseurs de modèles se limitent à ce que la tâche exige',
         ],
       },
@@ -450,7 +450,7 @@ const MODULES: Module[] = [
           'Die Flotte spezialisierter Modelle hinter der Plattform — Audit-Offizier, ITDR-Offizier, Erkennungsschilde, Cloud-Spezialisten, Coding-Modelle und der Doktrin-Embedder.',
         points: [
           'Ein Modell pro Aufgabe',
-          'Cloud-Spezialisten validiert mit 97 % / 94 % / 91 %',
+          'Cloud-Spezialisten validiert mit 97 % / 94 % / 91 % (erste Schätzung)',
           'An Modellanbieter gehen nur die Daten, die die Aufgabe braucht',
         ],
       },
@@ -459,7 +459,7 @@ const MODULES: Module[] = [
           'La flota de modelos especializados detrás de la plataforma — oficial de auditoría, oficial ITDR, escudos de detección, especialistas de nube, modelos de programación y el embedder de doctrina.',
         points: [
           'Un modelo por tarea',
-          'Especialistas en la nube validados con 97 % / 94 % / 91 %',
+          'Especialistas en la nube validados con 97 % / 94 % / 91 % (estimación preliminar)',
           'Los datos enviados a los proveedores de modelos se limitan a lo que la tarea necesita',
         ],
       },
@@ -468,7 +468,7 @@ const MODULES: Module[] = [
           "La flotta di modelli specializzati dietro la piattaforma — ufficiale di audit, ufficiale ITDR, scudi di rilevamento, specialisti cloud, modelli di coding e l'embedder della dottrina.",
         points: [
           'Un modello per ogni compito',
-          'Specialisti cloud validati al 97% / 94% / 91%',
+          'Specialisti cloud validati al 97% / 94% / 91% (stima preliminare)',
           'I dati inviati ai fornitori dei modelli sono limitati a ciò che serve al compito',
         ],
       },
@@ -477,7 +477,7 @@ const MODULES: Module[] = [
           'プラットフォームを支える専門モデル群 — 監査オフィサー、ITDRオフィサー、検知シールド、クラウドスペシャリスト、コーディングモデル、ドクトリン埋め込みモデル。',
         points: [
           'タスクごとに専用モデル',
-          'クラウドスペシャリストは97%／94%／91%の精度で検証済み',
+          'クラウドスペシャリストは97%／94%／91%の精度で検証済み（初期評価）',
           'モデル提供元に送るデータはタスクに必要なものに限定',
         ],
       },
@@ -486,7 +486,7 @@ const MODULES: Module[] = [
           'Флот спеціалізованих моделей за платформою — офіцер аудиту, офіцер ITDR, щити виявлення, хмарні спеціалісти, кодинг-моделі та ембедер доктрини.',
         points: [
           'Окрема модель під кожну задачу',
-          'Хмарні спеціалісти з підтвердженою точністю 97% / 94% / 91%',
+          'Хмарні спеціалісти з підтвердженою точністю 97% / 94% / 91% (рання оцінка)',
           'Постачальникам моделей передається лише те, що потрібно для завдання',
         ],
       },
@@ -495,7 +495,7 @@ const MODULES: Module[] = [
           'Flota specijalizovanih modela iza platforme — oficir za reviziju, ITDR oficir, detekcioni štitovi, cloud specijalisti, modeli za kodiranje i embedder doktrine.',
         points: [
           'Po jedan model za svaki zadatak',
-          'Cloud specijalisti validirani sa 97% / 94% / 91%',
+          'Cloud specijalisti validirani sa 97% / 94% / 91% (rana procena)',
           'Provajderima modela šalju se samo podaci potrebni za zadatak',
         ],
       },
@@ -504,7 +504,7 @@ const MODULES: Module[] = [
           'A frota de modelos especializados por trás da plataforma — oficial de auditoria, oficial ITDR, escudos de detecção, especialistas de nuvem, modelos de codificação e o embedder de doutrina.',
         points: [
           'Um modelo por tarefa',
-          'Especialistas de nuvem validados em 97% / 94% / 91%',
+          'Especialistas de nuvem validados em 97% / 94% / 91% (estimativa preliminar)',
           'Os dados enviados aos provedores de modelos se limitam ao que a tarefa precisa',
         ],
       },
@@ -513,7 +513,7 @@ const MODULES: Module[] = [
           'प्लेटफ़ॉर्म के पीछे विशेष मॉडलों का बेड़ा — ऑडिट ऑफिसर, ITDR ऑफिसर, डिटेक्शन शील्ड, क्लाउड स्पेशलिस्ट, कोडिंग मॉडल और डॉक्ट्रिन एम्बेडर।',
         points: [
           'हर कार्य के लिए एक मॉडल',
-          'क्लाउड स्पेशलिस्ट 97% / 94% / 91% पर मान्य',
+          'क्लाउड स्पेशलिस्ट 97% / 94% / 91% पर मान्य (प्रारंभिक अनुमान)',
           'मॉडल प्रदाताओं को केवल वही डेटा भेजा जाता है जो काम के लिए ज़रूरी है',
         ],
       },
@@ -522,7 +522,7 @@ const MODULES: Module[] = [
           'Platformun arkasındaki uzman modeller filosu — denetim subayı, ITDR subayı, tespit kalkanları, bulut uzmanları, kodlama modelleri ve doktrin gömme modeli.',
         points: [
           'Her görev için ayrı bir model',
-          'Bulut uzmanları %97 / %94 / %91 doğrulukla doğrulandı',
+          'Bulut uzmanları %97 / %94 / %91 doğrulukla doğrulandı (ilk tahmin)',
           'Model sağlayıcılarına yalnızca görevin ihtiyaç duyduğu veri gönderilir',
         ],
       },
@@ -531,7 +531,7 @@ const MODULES: Module[] = [
           'أسطول من النماذج المتخصصة وراء المنصة — ضابط التدقيق، ضابط ITDR، دروع الكشف، متخصصو السحابة، نماذج البرمجة، ومُضمّن العقيدة.',
         points: [
           'نموذج لكل مهمة',
-          'تم التحقق من متخصصي السحابة بدقة 97% / 94% / 91%',
+          'تم التحقق من متخصصي السحابة بدقة 97% / 94% / 91% (تقدير أولي)',
           'البيانات المرسلة إلى مزوّدي النماذج تقتصر على ما تحتاجه المهمة',
         ],
       },
@@ -540,7 +540,7 @@ const MODULES: Module[] = [
           'Ο στόλος εξειδικευμένων μοντέλων πίσω από την πλατφόρμα — αξιωματικός ελέγχου, αξιωματικός ITDR, ασπίδες ανίχνευσης, ειδικοί cloud, μοντέλα κώδικα και ο embedder δόγματος.',
         points: [
           'Ένα μοντέλο ανά εργασία',
-          'Οι ειδικοί cloud επικυρωμένοι στο 97% / 94% / 91%',
+          'Οι ειδικοί cloud επικυρωμένοι στο 97% / 94% / 91% (πρώιμη εκτίμηση)',
           'Στους παρόχους μοντέλων στέλνονται μόνο όσα χρειάζεται η εργασία',
         ],
       },
