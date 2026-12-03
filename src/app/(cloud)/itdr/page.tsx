@@ -4,6 +4,7 @@ import ItdrContourMap from '@/components/ItdrContourMap';
 import ItdrValidation from '@/components/ItdrValidation';
 import ItdrHowItWorks from '@/components/ItdrHowItWorks';
 import ItdrAdvantages from '@/components/ItdrAdvantages';
+import LaunchBanner from '@/components/LaunchBanner';
 
 export const metadata = {
   title: 'α-Cloud — ITDR',
@@ -20,6 +21,7 @@ export default function ItdrPage() {
       <ItdrValidation />
       <ItdrHowItWorks />
       <ItdrAdvantages />
+      <LaunchBanner />
     </div>
   );
 }

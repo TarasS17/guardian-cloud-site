@@ -4,6 +4,7 @@ import WalkthroughVideo from '@/components/WalkthroughVideo';
 import SysadminHowItWorks from '@/components/SysadminHowItWorks';
 import SysadminValidation from '@/components/SysadminValidation';
 import SysadminAdvantages from '@/components/SysadminAdvantages';
+import LaunchBanner from '@/components/LaunchBanner';
 
 export const metadata = {
   title: 'α-Cloud — Sysadmin Module',
@@ -20,6 +21,7 @@ export default function SysadminPage() {
       <SysadminValidation />
       <SysadminHowItWorks />
       <SysadminAdvantages />
+      <LaunchBanner />
     </div>
   );
 }

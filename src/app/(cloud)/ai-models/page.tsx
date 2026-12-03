@@ -2,6 +2,7 @@ import AiModelsIntro from '@/components/AiModelsIntro';
 import AiModelsFleetMap from '@/components/AiModelsFleetMap';
 import AiModelsValidation from '@/components/AiModelsValidation';
 import AiModelsWhyFleet from '@/components/AiModelsWhyFleet';
+import LaunchBanner from '@/components/LaunchBanner';
 import ModelCredits from '@/components/ModelCredits';
 
 export const metadata = {
@@ -17,6 +18,7 @@ export default function AiModelsPage() {
       <AiModelsFleetMap />
       <AiModelsValidation />
       <AiModelsWhyFleet />
+      <LaunchBanner />
       <ModelCredits />
     </div>
   );

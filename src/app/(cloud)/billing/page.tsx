@@ -3,6 +3,7 @@ import BillingModes from '@/components/BillingModes';
 import BillingTariffs from '@/components/BillingTariffs';
 import BillingAddons from '@/components/BillingAddons';
 import BillingGate from '@/components/BillingGate';
+import LaunchBanner from '@/components/LaunchBanner';
 
 export const metadata = {
   title: 'α-Cloud — Tariffs & Billing',
@@ -18,6 +19,7 @@ export default function BillingPage() {
       <BillingTariffs />
       <BillingAddons />
       <BillingGate />
+      <LaunchBanner />
     </div>
   );
 }
